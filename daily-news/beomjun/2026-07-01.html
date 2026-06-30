@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily News — 2026-07-01</title>
+<link rel="stylesheet" href="/stylesheet.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/earlyaccess/notosanskr.css">
+<style>
+.daily-news { max-width: 760px; margin: 2em auto; padding: 0 1.2em; }
+.daily-news h1 { font-size: 1.6em; margin-bottom: 0.5em; }
+.daily-news h2 { font-size: 1.15em; margin-top: 1.8em; border-bottom: 1px solid #ddd; padding-bottom: 0.3em; }
+.daily-news h3 { font-size: 1em; margin-top: 1em; }
+.daily-news ul { padding-left: 1.4em; }
+.daily-news li { margin-bottom: 1em; line-height: 1.5; }
+.daily-news .item-row { display: flex; align-items: center; gap: 0.4em; }
+.daily-news .item-title { font-weight: 500; flex: 1; min-width: 0; }
+.daily-news .item-meta { color: #888; font-size: 0.85em; display: block; margin-top: 0.15em; }
+.daily-news .item-desc { color: #555; font-size: 0.95em; display: block; margin-top: 0.25em; }
+.daily-news .item-keywords { color: #d4a017; }
+.daily-news .page-meta { color: #888; font-size: 0.85em; }
+.daily-news .user-banner { text-align: center; margin: 0 0 1.6em 0; line-height: 1.55; }
+.daily-news .user-handle { font-weight: 600; font-size: 1.15em; margin-bottom: 0.5em; }
+.daily-news .user-categories { color: #d4a017; font-size: 0.95em; font-weight: 600; margin-bottom: 0.5em; letter-spacing: 0.02em; }
+.daily-news .user-kws { color: #d4a017; font-size: 0.88em; line-height: 1.45; }
+.daily-news .archive { margin-top: 3em; border-top: 1px solid #ddd; padding-top: 1em; font-size: 0.9em; }
+.daily-news .archive ul { list-style: none; padding-left: 0; }
+.daily-news .archive li { margin-bottom: 0.3em; }
+.daily-news .archive-more { margin-top: 0.5em; }
+.daily-news .feedback { margin-top: 2.5em; border-top: 1px solid #ddd; padding-top: 1.2em; }
+.daily-news .feedback-row { display: flex; align-items: center; gap: 0.6em; flex-wrap: wrap; }
+.daily-news .fb-action { border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.4em; font-size: 0.88em; font-family: inherit; background: #fff; cursor: pointer; }
+.daily-news .fb-value { flex: 1; min-width: 160px; border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.6em; font-size: 0.9em; font-family: inherit; }
+.daily-news .fb-submit { background: #333; color: #fff; border: none; border-radius: 4px; padding: 0.4em 1em; font-size: 0.9em; font-family: inherit; cursor: pointer; }
+.daily-news .fb-submit:hover { background: #555; }
+.daily-news .fb-submit:disabled { background: #aaa; cursor: default; }
+.daily-news .fb-thanks { color: #888; font-size: 0.9em; }
+.daily-news .vote-btn { background: none; border: 1px solid #aaa; border-radius: 3px; padding: 0.3em 0.4em; cursor: pointer; color: #888; font-family: inherit; line-height: 0; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.daily-news .vote-btn .tri { display: block; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 8px solid currentColor; pointer-events: none; }
+@media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+.daily-news .vote-btn.voted { border-color: #d4a017; color: #d4a017; background: rgba(212,160,23,0.1); }
+@media (prefers-color-scheme: dark) {
+  .daily-news { color: #f0f0f0; }
+  .daily-news h1 { color: #f5f5f5; }
+  .daily-news h2 { color: #f0f0f0; border-bottom-color: #444; }
+  .daily-news .item-title a { color: #64b5f6; }
+  .daily-news .item-title a:hover { color: #f09228; }
+  .daily-news .item-desc { color: #ccc; }
+  .daily-news .item-meta { color: #aaa; }
+  .daily-news .page-meta { color: #aaa; }
+  .daily-news .archive { border-top-color: #444; }
+  .daily-news .archive a { color: #64b5f6; }
+  .daily-news .archive a:hover { color: #f09228; }
+  .daily-news .feedback { border-top-color: #444; }
+  .daily-news .fb-action { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-value { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-submit { background: #555; }
+  .daily-news .vote-btn { border-color: #888; color: #aaa; }
+  @media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+  .daily-news .vote-btn.voted { background: rgba(212,160,23,0.15); }
+}
+@media (max-width: 600px) {
+  .daily-news .vote-btn { padding: 0.25em 0.35em; }
+}
+</style>
+</head>
+<body>
+<div class="daily-news" data-feedback-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="beomjun" data-date="2026-07-01">
+<h1>Daily News — 2026-07-01</h1>
+<div class="user-banner"><div class="user-handle">Beomjun</div><div class="user-categories">Robotics · Language</div><div class="user-kws">VLA · robot foundation model · robot learning · dexterous manipulation · point-based policy · sim-to-real RL · embodied MLLM · world model · world-action model · LLM · VLM</div></div>
+<p class="page-meta">12 items · last 7 days · <a href="../">← all users</a> · <a href="list/">archive</a></p>
+<h2>News</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://www.figure.ai/news/f-03-at-bmw">Figure F.03 Arrives at BMW</a></span> <button class="vote-btn" data-id="f43923bfcf" data-link="https://www.figure.ai/news/f-03-at-bmw" data-source="https://www.figure.ai/news/f-03-at-bmw" data-title="Figure F.03 Arrives at BMW" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Figure AI · 2026-06-30</span><span class="item-desc">Figure AI&#x27;s third-generation humanoid robot has begun deployment at BMW&#x27;s manufacturing facilities, marking the next phase of their production partnership following F.02&#x27;s contribution to 30,000 car production runs last year.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/Etched/status/2071972062202343590">Etched comes out of stealth: custom inference ASIC with $1B+ in contracts</a></span> <button class="vote-btn" data-id="3f8ea1d7d5" data-link="https://x.com/Etched/status/2071972062202343590" data-source="https://x.com/Etched/status/2071972062202343590" data-title="Etched comes out of stealth: custom inference ASIC with $1B+ in contracts" title="upvote"><span class="tri"></span></button></div><span class="item-meta">@Etched · 2026-06-30</span><span class="item-desc">Etched revealed its purpose-built inference chip after a successful A0 tapeout, $800M raised, and over $1B in customer contracts. Early benchmarks show SOTA throughput, latency, and power efficiency on inference workloads. Tri Dao notes the 2-year design-to-silicon timeline could bring inference cost down 10x.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/a16z/status/2070637485932339617">a16z: VC interest in robotics is surging</a></span> <button class="vote-btn" data-id="612e64e88f" data-link="https://www.a16z.news/p/charts-of-the-week-cycles-different" data-source="https://x.com/a16z/status/2070637485932339617" data-title="a16z: VC interest in robotics is surging" title="upvote"><span class="tri"></span></button></div><span class="item-meta">@a16z · 2026-06-26</span><span class="item-desc">Andreessen Horowitz released Charts of the Week showing a steep rise in venture capital flowing into robotics, reflecting broader industry momentum as humanoid and manipulation startups attract unprecedented funding.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/FlexionRobotics/status/2071609635971408077">Flexion Robotics: autonomous humanoid completes multi-floor retrieval task</a></span> <button class="vote-btn" data-id="11905fac21" data-link="https://x.com/FlexionRobotics/status/2071609635971408077" data-source="https://x.com/FlexionRobotics/status/2071609635971408077" data-title="Flexion Robotics: autonomous humanoid completes multi-floor retrieval task" title="upvote"><span class="tri"></span></button></div><span class="item-meta">@FlexionRobotics · 2026-06-29<span class="item-keywords"> · robot learning</span></span><span class="item-desc">From a single natural-language instruction (&quot;retrieve the snack parcel using the stairs, come up via the elevator, unpack and shelve&quot;), Flexion&#x27;s humanoid autonomously navigated stairs, operated an elevator, unpacked items, and placed them in a drawer — no human operator involved.</span></li>
+</ul>
+<h2>Releases</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/DrJimFan/status/2072004190856212902">ASPIRE: self-evolving robot skill library via coding agents</a></span> <button class="vote-btn" data-id="c2780df7e5" data-link="https://x.com/DrJimFan/status/2072004190856212902" data-source="https://x.com/DrJimFan/status/2072004190856212902" data-title="ASPIRE: self-evolving robot skill library via coding agents" title="upvote"><span class="tri"></span></button></div><span class="item-meta">NVIDIA GEAR Lab · 2026-06-30<span class="item-keywords"> · robot learning</span></span><span class="item-desc">NVIDIA introduces ASPIRE, where coding agents observe multimodal sensory traces from simulation and real robots to autonomously discover, compose, and refine a skills library that compounds over time. A robot solving its 100th task is no longer as clueless as its first. Collaboration with UMich, Berkeley, and CMU.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/AntonioSitongLi/status/2072026687169323274">Nori L2: most capable robot under $1,288, shipping now</a></span> <button class="vote-btn" data-id="35ec06b9fa" data-link="https://x.com/AntonioSitongLi/status/2072026687169323274" data-source="https://x.com/AntonioSitongLi/status/2072026687169323274" data-title="Nori L2: most capable robot under $1,288, shipping now" title="upvote"><span class="tri"></span></button></div><span class="item-meta">@AntonioSitongLi · 2026-06-30</span><span class="item-desc">Nori L2 launches as a sub-$1,300 robot platform made in America and available for immediate purchase, targeting researchers and hobbyists looking for an affordable manipulation-capable platform.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/_fracapuano/status/2071970782792868243">Orca: open-source software stack for dexterous robot hands</a></span> <button class="vote-btn" data-id="0690987312" data-link="https://x.com/_fracapuano/status/2071970782792868243" data-source="https://x.com/_fracapuano/status/2071970782792868243" data-title="Orca: open-source software stack for dexterous robot hands" title="upvote"><span class="tri"></span></button></div><span class="item-meta">@_fracapuano · 2026-06-30<span class="item-keywords"> · dexterous manipulation</span></span><span class="item-desc">A fully open-source software stack built on top of the OrcaHand, an open-source 3D-printable robot hand (~€3k). Designed to move dexterity research beyond grippers and lower the barrier to entry for dexterous manipulation.</span></li>
+</ul>
+<h2>Papers</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/Dr_YanChang/status/2071419505767858381">CHORD: Learning Dexterous Manipulation Using Contact Wrench Guidance From Human Demonstration</a></span> <button class="vote-btn" data-id="375723eab4" data-link="https://x.com/Dr_YanChang/status/2071419505767858381" data-source="https://x.com/Dr_YanChang/status/2071419505767858381" data-title="CHORD: Learning Dexterous Manipulation Using Contact Wrench Guidance From Human Demonstration" title="upvote"><span class="tri"></span></button></div><span class="item-meta">@Dr_YanChang · 2026-06-29<span class="item-keywords"> · dexterous manipulation</span></span><span class="item-desc">CHORD learns from human demonstrations by capturing not just where contact happens but how force is applied, using contact wrench guidance. This force-aware approach enables robots to acquire dexterous manipulation skills that prior methods — which only track positions — miss entirely.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/Runyi_Ingrid_Yu/status/2071961140880707958">OmniContact: generalizable loco-manipulation via Contact Flow</a></span> <button class="vote-btn" data-id="401edccced" data-link="https://omnicontact.github.io/" data-source="https://x.com/Runyi_Ingrid_Yu/status/2071961140880707958" data-title="OmniContact: generalizable loco-manipulation via Contact Flow" title="upvote"><span class="tri"></span></button></div><span class="item-meta">@Runyi_Ingrid_Yu · 2026-06-30<span class="item-keywords"> · robot learning</span></span><span class="item-desc">A framework built on &quot;Contact Flow&quot; that tackles generalizable loco-manipulation and long-horizon task planning for legged manipulators. Code, models, and dataset are all publicly available.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/eric_srchen/status/2071608281827782955">SceneBot: unified RL framework for humanoid free-space locomotion, terrain traversal, and object interaction</a></span> <button class="vote-btn" data-id="7ba7b85172" data-link="https://x.com/eric_srchen/status/2071608281827782955" data-source="https://x.com/eric_srchen/status/2071608281827782955" data-title="SceneBot: unified RL framework for humanoid free-space locomotion, terrain traversal, and object interaction" title="upvote"><span class="tri"></span></button></div><span class="item-meta">@eric_srchen · 2026-06-29<span class="item-keywords"> · sim-to-real RL</span></span><span class="item-desc">The first unified RL framework covering ALL humanoid locomotion modes — free-space movement, terrain traversal, and contact-rich object interaction — in a single policy. Conditions on per-link contact labels to master complex tasks like pushing, pulling, and climbing.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.29089">TAP-VLA: Tactile Annotation Prompting for Vision Language Action Models</a></span> <button class="vote-btn" data-id="9cffc93559" data-link="https://arxiv.org/abs/2606.29089" data-source="https://arxiv.org/abs/2606.29089" data-title="TAP-VLA: Tactile Annotation Prompting for Vision Language Action Models" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-01<span class="item-keywords"> · VLA</span></span><span class="item-desc">Introduces tactile annotations as visual prompts for VLA models, enabling them to reason about contact-rich manipulation using touch information without requiring specialized tactile hardware at inference time.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.29501">Learning Transferable Dynamics Priors from Action to World Modeling</a></span> <button class="vote-btn" data-id="ecca5c6b10" data-link="https://arxiv.org/abs/2606.29501" data-source="https://arxiv.org/abs/2606.29501" data-title="Learning Transferable Dynamics Priors from Action to World Modeling" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-01<span class="item-keywords"> · world model</span></span><span class="item-desc">Proposes learning dynamics priors from action-conditioned experience that transfer to world model training, bridging the gap between policy learning and environment prediction for more sample-efficient robot learning.</span></li>
+</ul>
+
+<div class="feedback" data-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="beomjun" data-date="2026-07-01"><div class="feedback-row"><select class="fb-action"><option value="feedback">Feedback</option><option value="edit_keyword">Edit keyword</option><option value="edit_watchlist">Edit watchlist</option><option value="tune_interest">Tune interest</option></select><input class="fb-value" type="text" placeholder="e.g. Papers section was great / too many LLM items" maxlength="500"><button class="fb-submit">Send</button></div></div>
+
+</div>
+
+<script>
+(function(){
+  var dn=document.querySelector('.daily-news');if(!dn)return;
+  var url=dn.dataset.feedbackUrl,user=dn.dataset.user,date=dn.dataset.date;
+  if(!url||!user)return;
+  var proxy='https://daily-news-api.bullbum1126.workers.dev/';
+  var myVotes={};
+  fetch(proxy+'?action=votes&user='+user)
+    .then(function(r){return r.json()})
+    .then(function(d){
+      myVotes=d.my_votes||{};
+      Object.keys(myVotes).forEach(function(id){
+        var b=document.querySelector('.vote-btn[data-id="'+id+'"]');
+        if(b)b.classList.add('voted');
+      });
+    }).catch(function(){});
+  dn.addEventListener('click',function(e){
+    var btn=e.target.closest('.vote-btn');if(!btn)return;
+    var id=btn.dataset.id,link=btn.dataset.link,source=btn.dataset.source||'',title=btn.dataset.title;
+    var wasVoted=!!myVotes[id];
+    if(wasVoted){delete myVotes[id];btn.classList.remove('voted');}
+    else{myVotes[id]=1;btn.classList.add('voted');}
+    fetch(proxy,{method:'POST',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:wasVoted?'unvote':'upvote',
+        value:link,source:source,item_id:id,title:title})
+    }).catch(function(){});
+  });
+})();
+</script>
+
+
+<script>
+(function(){
+  var w=document.querySelector('.feedback');if(!w)return;
+  var url=w.dataset.url,user=w.dataset.user,date=w.dataset.date;
+  var sel=w.querySelector('.fb-action'),val=w.querySelector('.fb-value'),
+      sub=w.querySelector('.fb-submit');
+  var ph={feedback:'e.g. Papers section was great / too many LLM items',
+    edit_keyword:'e.g. add VLA / remove quantum computing',
+    edit_watchlist:'e.g. watch Qwen3.7 release at github.com/QwenLM / unwatch Orca Hand opensource release',
+    tune_interest:'e.g. more open-source hardware / not interested in simulation-only papers'};
+  sel.addEventListener('change',function(){val.placeholder=ph[sel.value]||'';});
+  sub.addEventListener('click',function(){
+    var v=val.value.trim();if(!v)return;
+    sub.disabled=true;sub.textContent='...';
+    fetch(url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:sel.value,value:v})
+    }).then(function(){
+      w.innerHTML='<p class="fb-thanks">Received — takes effect tomorrow.</p>';
+    }).catch(function(){
+      w.innerHTML='<p class="fb-thanks">Received — thanks!</p>';
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
