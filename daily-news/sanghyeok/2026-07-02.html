@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily News — 2026-07-02</title>
+<link rel="stylesheet" href="/stylesheet.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/earlyaccess/notosanskr.css">
+<style>
+.daily-news { max-width: 760px; margin: 2em auto; padding: 0 1.2em; }
+.daily-news h1 { font-size: 1.6em; margin-bottom: 0.5em; }
+.daily-news h2 { font-size: 1.15em; margin-top: 1.8em; border-bottom: 1px solid #ddd; padding-bottom: 0.3em; }
+.daily-news h3 { font-size: 1em; margin-top: 1em; }
+.daily-news ul { padding-left: 1.4em; }
+.daily-news li { margin-bottom: 1em; line-height: 1.5; }
+.daily-news .item-row { display: flex; align-items: center; gap: 0.4em; }
+.daily-news .item-title { font-weight: 500; flex: 1; min-width: 0; }
+.daily-news .item-meta { color: #888; font-size: 0.85em; display: block; margin-top: 0.15em; }
+.daily-news .item-desc { color: #555; font-size: 0.95em; display: block; margin-top: 0.25em; }
+.daily-news .item-keywords { color: #d4a017; }
+.daily-news .page-meta { color: #888; font-size: 0.85em; }
+.daily-news .user-banner { text-align: center; margin: 0 0 1.6em 0; line-height: 1.55; }
+.daily-news .user-handle { font-weight: 600; font-size: 1.15em; margin-bottom: 0.5em; }
+.daily-news .user-categories { color: #d4a017; font-size: 0.95em; font-weight: 600; margin-bottom: 0.5em; letter-spacing: 0.02em; }
+.daily-news .user-kws { color: #d4a017; font-size: 0.88em; line-height: 1.45; }
+.daily-news .archive { margin-top: 3em; border-top: 1px solid #ddd; padding-top: 1em; font-size: 0.9em; }
+.daily-news .archive ul { list-style: none; padding-left: 0; }
+.daily-news .archive li { margin-bottom: 0.3em; }
+.daily-news .archive-more { margin-top: 0.5em; }
+.daily-news .feedback { margin-top: 2.5em; border-top: 1px solid #ddd; padding-top: 1.2em; }
+.daily-news .feedback-row { display: flex; align-items: center; gap: 0.6em; flex-wrap: wrap; }
+.daily-news .fb-action { border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.4em; font-size: 0.88em; font-family: inherit; background: #fff; cursor: pointer; }
+.daily-news .fb-value { flex: 1; min-width: 160px; border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.6em; font-size: 0.9em; font-family: inherit; }
+.daily-news .fb-submit { background: #333; color: #fff; border: none; border-radius: 4px; padding: 0.4em 1em; font-size: 0.9em; font-family: inherit; cursor: pointer; }
+.daily-news .fb-submit:hover { background: #555; }
+.daily-news .fb-submit:disabled { background: #aaa; cursor: default; }
+.daily-news .fb-thanks { color: #888; font-size: 0.9em; }
+.daily-news .vote-btn { background: none; border: 1px solid #aaa; border-radius: 3px; padding: 0.3em 0.4em; cursor: pointer; color: #888; font-family: inherit; line-height: 0; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.daily-news .vote-btn .tri { display: block; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 8px solid currentColor; pointer-events: none; }
+@media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+.daily-news .vote-btn.voted { border-color: #d4a017; color: #d4a017; background: rgba(212,160,23,0.1); }
+@media (prefers-color-scheme: dark) {
+  .daily-news { color: #f0f0f0; }
+  .daily-news h1 { color: #f5f5f5; }
+  .daily-news h2 { color: #f0f0f0; border-bottom-color: #444; }
+  .daily-news .item-title a { color: #64b5f6; }
+  .daily-news .item-title a:hover { color: #f09228; }
+  .daily-news .item-desc { color: #ccc; }
+  .daily-news .item-meta { color: #aaa; }
+  .daily-news .page-meta { color: #aaa; }
+  .daily-news .archive { border-top-color: #444; }
+  .daily-news .archive a { color: #64b5f6; }
+  .daily-news .archive a:hover { color: #f09228; }
+  .daily-news .feedback { border-top-color: #444; }
+  .daily-news .fb-action { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-value { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-submit { background: #555; }
+  .daily-news .vote-btn { border-color: #888; color: #aaa; }
+  @media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+  .daily-news .vote-btn.voted { background: rgba(212,160,23,0.15); }
+}
+@media (max-width: 600px) {
+  .daily-news .vote-btn { padding: 0.25em 0.35em; }
+}
+</style>
+</head>
+<body>
+<div class="daily-news" data-feedback-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="sanghyeok" data-date="2026-07-02">
+<h1>Daily News — 2026-07-02</h1>
+<div class="user-banner"><div class="user-handle">Sanghyeok</div><div class="user-categories">Language · Robotics</div><div class="user-kws">Gui agent · on policy rl · LLM · Gui world model</div></div>
+<p class="page-meta">10 items · last 7 days · <a href="../">← all users</a> · <a href="list/">archive</a></p>
+
+<h2>Releases</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/papers/2606.24597">Qwen-AgentWorld: Language World Models for General Agents</a></span> <button class="vote-btn" data-id="2406602e3e" data-link="https://huggingface.co/papers/2606.24597" data-source="https://huggingface.co/papers/2606.24597" data-title="Qwen-AgentWorld: Language World Models for General Agents" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Qwen Team · 2026-06-25<span class="item-keywords"> · Gui world model</span></span><span class="item-desc">First language world models that simulate agentic environments across 7 domains (MCP, Search, Terminal, SWE, Android, Web, OS). Two model sizes (35B-A3B, 397B-A17B) trained on 10M+ interaction trajectories via a CPT → SFT → RL pipeline; the agent-world paradigm enables scalable RL training that outperforms real-environment training alone.</span></li>
+</ul>
+<h2>Papers</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/papers/2606.30534">Orca: The World is in Your Mind</a></span> <button class="vote-btn" data-id="afe1def3f3" data-link="https://huggingface.co/papers/2606.30534" data-source="https://huggingface.co/papers/2606.30534" data-title="Orca: The World is in Your Mind" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Peking University · 2026-07-01<span class="item-keywords"> · Gui world model</span></span><span class="item-desc">General world foundation model that learns a unified world latent space via Next-State-Prediction, pre-trained on 125K hours of video and 160M event annotations. Supports text generation, image prediction, and embodied action through lightweight frozen-backbone decoders — stronger world latent yields stronger downstream readouts.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/papers/2606.30626">DOPD: Dual On-policy Distillation</a></span> <button class="vote-btn" data-id="8202b7a526" data-link="https://huggingface.co/papers/2606.30626" data-source="https://huggingface.co/papers/2606.30626" data-title="DOPD: Dual On-policy Distillation" title="upvote"><span class="tri"></span></button></div><span class="item-meta">NUS, CUHK, JD · 2026-07-01<span class="item-keywords"> · on policy rl</span></span><span class="item-desc">Identifies &quot;privilege illusion&quot; in on-policy distillation where information asymmetry is conflated with the capability gap. Proposes advantage-aware dual distillation that dynamically routes token-level supervision between privileged teacher and student, consistently outperforming vanilla OPD across LLM and VLM settings.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/papers/2606.31315">BlockPilot: Instance-Adaptive Policy Learning for Diffusion-based Speculative Decoding</a></span> <button class="vote-btn" data-id="7105c8f030" data-link="https://huggingface.co/papers/2606.31315" data-source="https://huggingface.co/papers/2606.31315" data-title="BlockPilot: Instance-Adaptive Policy Learning for Diffusion-based Speculative Decoding" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv · 2026-07-01<span class="item-keywords"> · LLM</span></span><span class="item-desc">Learns to predict optimal draft block sizes per instance for diffusion-based speculative decoding from prefilling representations. Enables instance-adaptive LLM inference acceleration without the fixed-size overhead of standard speculative approaches.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.31410">Xiaomi-GUI-0 Technical Report</a></span> <button class="vote-btn" data-id="219bf0d1da" data-link="https://arxiv.org/abs/2606.31410" data-source="https://arxiv.org/abs/2606.31410" data-title="Xiaomi-GUI-0 Technical Report" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Xiaomi · 2026-07-01<span class="item-keywords"> · Gui agent</span></span><span class="item-desc">GUI agent built on vision-language models that completes user tasks end-to-end through tapping, swiping, text entry, and navigation. Unlike existing agents trained on offline trajectories, Xiaomi-GUI-0 is trained and evaluated on online real-application interactions, closing the gap between static benchmarks and live GUI environments.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/papers/2606.19297">Does VLA Even Know the Basics? Measuring Commonsense and World Knowledge Retention in Vision-Language-Action Models</a></span> <button class="vote-btn" data-id="3cf7854302" data-link="https://huggingface.co/papers/2606.19297" data-source="https://huggingface.co/papers/2606.19297" data-title="Does VLA Even Know the Basics? Measuring Commonsense and World Knowledge Retention in Vision-Language-Action Models" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv · 2026-07-01<span class="item-keywords"> · LLM</span></span><span class="item-desc">Benchmarks whether VLA models retain commonsense and world knowledge after action fine-tuning. Reveals systematic knowledge degradation during VLA training, highlighting a fundamental tension between acquiring action capabilities and preserving general understanding.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.31392">ReGRPO: Reflection-Augmented Policy Optimization for Tool-Using Agents</a></span> <button class="vote-btn" data-id="16c3476588" data-link="https://arxiv.org/abs/2606.31392" data-source="https://arxiv.org/abs/2606.31392" data-title="ReGRPO: Reflection-Augmented Policy Optimization for Tool-Using Agents" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv · 2026-07-01<span class="item-keywords"> · on policy rl</span></span><span class="item-desc">Extends GRPO with reflection-augmented learning for tool-augmented VLM agents. Unlike SFT-only approaches built on successful trajectories, ReGRPO provides recovery signals from failures, improving robustness on multimodal multi-step agentic tasks.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.31232">Delta-JEPA: Learning Action-Sensitive World Models via Latent Difference Decoding</a></span> <button class="vote-btn" data-id="412b5b78db" data-link="https://arxiv.org/abs/2606.31232" data-source="https://arxiv.org/abs/2606.31232" data-title="Delta-JEPA: Learning Action-Sensitive World Models via Latent Difference Decoding" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv · 2026-07-01<span class="item-keywords"> · Gui world model</span></span><span class="item-desc">Reconstruction-free world model that augments joint-embedding architectures with latent difference decoding to maintain action sensitivity. Solves the key collapse problem where JEPA representations ignore control inputs, enabling action-conditioned planning.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.31551">AutoTrainess: Teaching Language Models to Improve Language Models Autonomously</a></span> <button class="vote-btn" data-id="a677ba0cf3" data-link="https://arxiv.org/abs/2606.31551" data-source="https://arxiv.org/abs/2606.31551" data-title="AutoTrainess: Teaching Language Models to Improve Language Models Autonomously" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv · 2026-07-01<span class="item-keywords"> · LLM</span></span><span class="item-desc">Autonomous LLM post-training system where an agent manages data curation, hyperparameter selection, and evaluation end-to-end. Demonstrates that autonomous post-training requires the agent to reason about training dynamics, not just write code.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.31399">World-Model Collapse as a Phase Transition</a></span> <button class="vote-btn" data-id="e73daf57cd" data-link="https://arxiv.org/abs/2606.31399" data-source="https://arxiv.org/abs/2606.31399" data-title="World-Model Collapse as a Phase Transition" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv · 2026-07-01<span class="item-keywords"> · Gui world model</span></span><span class="item-desc">Analyzes long-horizon language agent world models through the lens of phase transitions: small increases in state load or horizon length can cause sudden behavioral collapse. Formalizes the phenomenon as a critical transition, providing theoretical tools for predicting when world models will fail.</span></li>
+</ul>
+
+<div class="feedback" data-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="sanghyeok" data-date="2026-07-02"><div class="feedback-row"><select class="fb-action"><option value="feedback">Feedback</option><option value="edit_keyword">Edit keyword</option><option value="edit_watchlist">Edit watchlist</option><option value="tune_interest">Tune interest</option></select><input class="fb-value" type="text" placeholder="e.g. Papers section was great / too many LLM items" maxlength="500"><button class="fb-submit">Send</button></div></div>
+
+</div>
+
+<script>
+(function(){
+  var dn=document.querySelector('.daily-news');if(!dn)return;
+  var url=dn.dataset.feedbackUrl,user=dn.dataset.user,date=dn.dataset.date;
+  if(!url||!user)return;
+  var proxy='https://daily-news-api.bullbum1126.workers.dev/';
+  var myVotes={};
+  fetch(proxy+'?action=votes&user='+user)
+    .then(function(r){return r.json()})
+    .then(function(d){
+      myVotes=d.my_votes||{};
+      Object.keys(myVotes).forEach(function(id){
+        var b=document.querySelector('.vote-btn[data-id="'+id+'"]');
+        if(b)b.classList.add('voted');
+      });
+    }).catch(function(){});
+  dn.addEventListener('click',function(e){
+    var btn=e.target.closest('.vote-btn');if(!btn)return;
+    var id=btn.dataset.id,link=btn.dataset.link,source=btn.dataset.source||'',title=btn.dataset.title;
+    var wasVoted=!!myVotes[id];
+    if(wasVoted){delete myVotes[id];btn.classList.remove('voted');}
+    else{myVotes[id]=1;btn.classList.add('voted');}
+    fetch(proxy,{method:'POST',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:wasVoted?'unvote':'upvote',
+        value:link,source:source,item_id:id,title:title})
+    }).catch(function(){});
+  });
+})();
+</script>
+
+
+<script>
+(function(){
+  var w=document.querySelector('.feedback');if(!w)return;
+  var url=w.dataset.url,user=w.dataset.user,date=w.dataset.date;
+  var sel=w.querySelector('.fb-action'),val=w.querySelector('.fb-value'),
+      sub=w.querySelector('.fb-submit');
+  var ph={feedback:'e.g. Papers section was great / too many LLM items',
+    edit_keyword:'e.g. add VLA / remove quantum computing',
+    edit_watchlist:'e.g. watch Qwen3.7 release at github.com/QwenLM / unwatch Orca Hand opensource release',
+    tune_interest:'e.g. more open-source hardware / not interested in simulation-only papers'};
+  sel.addEventListener('change',function(){val.placeholder=ph[sel.value]||'';});
+  sub.addEventListener('click',function(){
+    var v=val.value.trim();if(!v)return;
+    sub.disabled=true;sub.textContent='...';
+    fetch(url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:sel.value,value:v})
+    }).then(function(){
+      w.innerHTML='<p class="fb-thanks">Received — takes effect tomorrow.</p>';
+    }).catch(function(){
+      w.innerHTML='<p class="fb-thanks">Received — thanks!</p>';
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
