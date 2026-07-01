@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily News — 2026-07-02</title>
+<link rel="stylesheet" href="/stylesheet.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/earlyaccess/notosanskr.css">
+<style>
+.daily-news { max-width: 760px; margin: 2em auto; padding: 0 1.2em; }
+.daily-news h1 { font-size: 1.6em; margin-bottom: 0.5em; }
+.daily-news h2 { font-size: 1.15em; margin-top: 1.8em; border-bottom: 1px solid #ddd; padding-bottom: 0.3em; }
+.daily-news h3 { font-size: 1em; margin-top: 1em; }
+.daily-news ul { padding-left: 1.4em; }
+.daily-news li { margin-bottom: 1em; line-height: 1.5; }
+.daily-news .item-row { display: flex; align-items: center; gap: 0.4em; }
+.daily-news .item-title { font-weight: 500; flex: 1; min-width: 0; }
+.daily-news .item-meta { color: #888; font-size: 0.85em; display: block; margin-top: 0.15em; }
+.daily-news .item-desc { color: #555; font-size: 0.95em; display: block; margin-top: 0.25em; }
+.daily-news .item-keywords { color: #d4a017; }
+.daily-news .page-meta { color: #888; font-size: 0.85em; }
+.daily-news .user-banner { text-align: center; margin: 0 0 1.6em 0; line-height: 1.55; }
+.daily-news .user-handle { font-weight: 600; font-size: 1.15em; margin-bottom: 0.5em; }
+.daily-news .user-categories { color: #d4a017; font-size: 0.95em; font-weight: 600; margin-bottom: 0.5em; letter-spacing: 0.02em; }
+.daily-news .user-kws { color: #d4a017; font-size: 0.88em; line-height: 1.45; }
+.daily-news .archive { margin-top: 3em; border-top: 1px solid #ddd; padding-top: 1em; font-size: 0.9em; }
+.daily-news .archive ul { list-style: none; padding-left: 0; }
+.daily-news .archive li { margin-bottom: 0.3em; }
+.daily-news .archive-more { margin-top: 0.5em; }
+.daily-news .feedback { margin-top: 2.5em; border-top: 1px solid #ddd; padding-top: 1.2em; }
+.daily-news .feedback-row { display: flex; align-items: center; gap: 0.6em; flex-wrap: wrap; }
+.daily-news .fb-action { border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.4em; font-size: 0.88em; font-family: inherit; background: #fff; cursor: pointer; }
+.daily-news .fb-value { flex: 1; min-width: 160px; border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.6em; font-size: 0.9em; font-family: inherit; }
+.daily-news .fb-submit { background: #333; color: #fff; border: none; border-radius: 4px; padding: 0.4em 1em; font-size: 0.9em; font-family: inherit; cursor: pointer; }
+.daily-news .fb-submit:hover { background: #555; }
+.daily-news .fb-submit:disabled { background: #aaa; cursor: default; }
+.daily-news .fb-thanks { color: #888; font-size: 0.9em; }
+.daily-news .vote-btn { background: none; border: 1px solid #aaa; border-radius: 3px; padding: 0.3em 0.4em; cursor: pointer; color: #888; font-family: inherit; line-height: 0; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.daily-news .vote-btn .tri { display: block; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 8px solid currentColor; pointer-events: none; }
+@media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+.daily-news .vote-btn.voted { border-color: #d4a017; color: #d4a017; background: rgba(212,160,23,0.1); }
+@media (prefers-color-scheme: dark) {
+  .daily-news { color: #f0f0f0; }
+  .daily-news h1 { color: #f5f5f5; }
+  .daily-news h2 { color: #f0f0f0; border-bottom-color: #444; }
+  .daily-news .item-title a { color: #64b5f6; }
+  .daily-news .item-title a:hover { color: #f09228; }
+  .daily-news .item-desc { color: #ccc; }
+  .daily-news .item-meta { color: #aaa; }
+  .daily-news .page-meta { color: #aaa; }
+  .daily-news .archive { border-top-color: #444; }
+  .daily-news .archive a { color: #64b5f6; }
+  .daily-news .archive a:hover { color: #f09228; }
+  .daily-news .feedback { border-top-color: #444; }
+  .daily-news .fb-action { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-value { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-submit { background: #555; }
+  .daily-news .vote-btn { border-color: #888; color: #aaa; }
+  @media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+  .daily-news .vote-btn.voted { background: rgba(212,160,23,0.15); }
+}
+@media (max-width: 600px) {
+  .daily-news .vote-btn { padding: 0.25em 0.35em; }
+}
+</style>
+</head>
+<body>
+<div class="daily-news" data-feedback-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="woomin" data-date="2026-07-02">
+<h1>Daily News — 2026-07-02</h1>
+<div class="user-banner"><div class="user-handle">Woomin</div><div class="user-categories">Language · Robotics</div><div class="user-kws">Inference efficiency · per-layer embeddings · speculative decoding · inference algorithms · long context · multi-agent systems · gui agents · reasoning · LLM agents · Inference Efficiency · LLM · World Models</div></div>
+<p class="page-meta">12 items · last 7 days · <a href="../">← all users</a> · <a href="list/">archive</a></p>
+<h2>News</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/AnthropicAI/status/2072106151890809341">Anthropic lifts export controls on Fable 5 and Mythos 5</a></span> <button class="vote-btn" data-id="c386798d23" data-link="https://x.com/AnthropicAI/status/2072106151890809341" data-source="https://x.com/AnthropicAI/status/2072106151890809341" data-title="Anthropic lifts export controls on Fable 5 and Mythos 5" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Anthropic · 2026-06-30</span><span class="item-desc">The Department of Commerce has lifted export controls on Claude Fable 5 and Mythos 5 after weeks of negotiation. Fable 5 is redeploying globally with a new set of classifiers targeting cybersecurity tasks; Anthropic notes some routine coding tasks may see temporary false positives during the rollout period.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/OpenAI/status/2070555272230384038">OpenAI introduces GPT-5.6 Sol, Terra, and Luna</a></span> <button class="vote-btn" data-id="c85de16be3" data-link="https://t.co/OoM83SyISN" data-source="https://x.com/OpenAI/status/2070555272230384038" data-title="OpenAI introduces GPT-5.6 Sol, Terra, and Luna" title="upvote"><span class="tri"></span></button></div><span class="item-meta">OpenAI · 2026-06-26<span class="item-keywords"> · reasoning</span></span><span class="item-desc">Limited preview of OpenAI&#x27;s next-generation model family: Sol (frontier-tier, cybersecurity-optimized), Terra (balanced everyday work), and Luna (fast, high-volume). Sol sets new SOTA on Terminal-Bench 2.1 for complex command-line workflows requiring planning, iteration, and tool coordination.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/vipulved/status/2072321276094673083">Together Compute raises $800M Series C at $8.3B valuation</a></span> <button class="vote-btn" data-id="459042a428" data-link="https://x.com/vipulved/status/2072321276094673083" data-source="https://x.com/vipulved/status/2072321276094673083" data-title="Together Compute raises $800M Series C at $8.3B valuation" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Together AI · 2026-07-01<span class="item-keywords"> · Inference efficiency</span></span><span class="item-desc">The open-source AI inference provider now serves 400T tokens per month. CEO Vipul Ved Prakash frames the raise as a bet on making intelligence &quot;abundant, not expensive,&quot; positioning Together as the production inference layer for the modular open-model stack.</span></li>
+</ul>
+<h2>Releases</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/NVIDIAAI/status/2072395532316889497">NVIDIA Nemotron-3-Nano-30B-A3B on HuggingFace</a></span> <button class="vote-btn" data-id="a9b93848e7" data-link="https://huggingface.co/nvidia/Nemotron-Labs-TwoTower-30B-A3B-Base-BF16" data-source="https://x.com/NVIDIAAI/status/2072395532316889497" data-title="NVIDIA Nemotron-3-Nano-30B-A3B on HuggingFace" title="upvote"><span class="tri"></span></button></div><span class="item-meta">NVIDIA · 2026-07-01<span class="item-keywords"> · Inference efficiency</span></span><span class="item-desc">A 30B-parameter model with only 3B active parameters via sparse MoE architecture, now available on HuggingFace. Early community comparisons against Qwen 3.6 35B in agentic workflows are underway, testing whether the efficiency tradeoff holds for multi-step agent tasks.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/nickfrosst/status/2070564967279894948">Cohere North-Mini-Code 1.0 — Apache 2.0 local coding model</a></span> <button class="vote-btn" data-id="f12b981f43" data-link="https://huggingface.co/CohereLabs/North-Mini-Code-1.0-w4a16" data-source="https://x.com/nickfrosst/status/2070564967279894948" data-title="Cohere North-Mini-Code 1.0 — Apache 2.0 local coding model" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Cohere · 2026-06-26</span><span class="item-desc">A fully open (Apache 2.0) coding model that runs locally with just 20GB of RAM. The 4-bit quantized version retains over 99% of original performance — notable timing as access restrictions on frontier models push developers toward locally-runnable alternatives.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/ornith_/status/2072102759990800577">Ornith-1.0-35B available in Claude Code via hf-claude</a></span> <button class="vote-btn" data-id="aba8ee1179" data-link="https://huggingface.co/docs/inference-providers/en/integrations/claude-code" data-source="https://x.com/ornith_/status/2072102759990800577" data-title="Ornith-1.0-35B available in Claude Code via hf-claude" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Ornith / HuggingFace · 2026-06-30</span><span class="item-desc">The open-source 35B model is now usable inside Claude Code through HuggingFace&#x27;s inference providers. On SWE-bench_pro for sub-128B models, Ornith closely trails Qwen 3.6 27B, making it a competitive open alternative for agentic coding workflows.</span></li>
+</ul>
+<h2>Papers</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.31315">BlockPilot: Instance-Adaptive Policy Learning for Diffusion-based Speculative Decoding</a></span> <button class="vote-btn" data-id="9c47e5a6ef" data-link="https://arxiv.org/abs/2606.31315" data-source="https://arxiv.org/abs/2606.31315" data-title="BlockPilot: Instance-Adaptive Policy Learning for Diffusion-based Speculative Decoding" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv · 2026-07-01<span class="item-keywords"> · speculative decoding</span></span><span class="item-desc">Learns to predict optimal draft block sizes per instance from prefilling representations, adapting the aggressiveness of diffusion-based speculative decoding on the fly. Avoids the fixed block-size bottleneck that wastes compute on easy tokens and under-drafts hard ones. Also trending on HF (67 upvotes).</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.31145">SeKV: Resolution-Adaptive KV Cache with Hierarchical Semantic Memory</a></span> <button class="vote-btn" data-id="a88b458ac3" data-link="https://arxiv.org/abs/2606.31145" data-source="https://arxiv.org/abs/2606.31145" data-title="SeKV: Resolution-Adaptive KV Cache with Hierarchical Semantic Memory" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv · 2026-07-01<span class="item-keywords"> · long context</span></span><span class="item-desc">Compresses the KV cache for long-context LLM inference by maintaining a hierarchical semantic memory that adaptively adjusts resolution — high-resolution for recent/salient tokens, coarser for older context. Addresses the linear memory growth bottleneck without full recomputation.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.31410">Xiaomi-GUI-0 Technical Report</a></span> <button class="vote-btn" data-id="219bf0d1da" data-link="https://arxiv.org/abs/2606.31410" data-source="https://arxiv.org/abs/2606.31410" data-title="Xiaomi-GUI-0 Technical Report" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Xiaomi · 2026-07-01<span class="item-keywords"> · gui agents</span></span><span class="item-desc">An end-to-end GUI agent built on a vision-language model that handles tapping, swiping, text entry, and navigation in real applications. Unlike most prior GUI agents trained and evaluated on offline trajectories, this one is tested in live interactive environments with real app feedback loops.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/papers/2606.30534">Orca: The World is in Your Mind</a></span> <button class="vote-btn" data-id="afe1def3f3" data-link="https://huggingface.co/papers/2606.30534" data-source="https://huggingface.co/papers/2606.30534" data-title="Orca: The World is in Your Mind" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HuggingFace Papers · 2026-07-01<span class="item-keywords"> · World Models</span></span><span class="item-desc">Top-voted paper on HF daily (176 upvotes). A large-scale world modeling project (57 authors) exploring mind-centric simulation — building internal world representations that can be queried and reasoned over without external environment interaction.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/papers/2606.29537">OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks</a></span> <button class="vote-btn" data-id="43274c4bb8" data-link="https://huggingface.co/papers/2606.29537" data-source="https://huggingface.co/papers/2606.29537" data-title="OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv · 2026-06-30<span class="item-keywords"> · gui agents</span></span><span class="item-desc">Extends the original OSWorld benchmark to long-horizon, real-world desktop tasks. Tests sustained multi-step interaction chains rather than single-action accuracy, exposing failure modes in planning and error recovery that shorter benchmarks miss.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.30852">When Does Learning to Stop Help? A Cost-Aware Study of Early Exits in Reasoning Models</a></span> <button class="vote-btn" data-id="89586992ab" data-link="https://arxiv.org/abs/2606.30852" data-source="https://arxiv.org/abs/2606.30852" data-title="When Does Learning to Stop Help? A Cost-Aware Study of Early Exits in Reasoning Models" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv · 2026-07-01<span class="item-keywords"> · reasoning</span></span><span class="item-desc">Studies when a learned stopping rule for reasoning models actually outperforms simple confidence or convergence thresholds. Introduces LearnStop, a hidden-state-free checkpoint stopper, and finds that learned exits help most when compute budgets are tight and instance difficulty varies widely.</span></li>
+</ul>
+
+<div class="feedback" data-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="woomin" data-date="2026-07-02"><div class="feedback-row"><select class="fb-action"><option value="feedback">Feedback</option><option value="edit_keyword">Edit keyword</option><option value="edit_watchlist">Edit watchlist</option><option value="tune_interest">Tune interest</option></select><input class="fb-value" type="text" placeholder="e.g. Papers section was great / too many LLM items" maxlength="500"><button class="fb-submit">Send</button></div></div>
+
+</div>
+
+<script>
+(function(){
+  var dn=document.querySelector('.daily-news');if(!dn)return;
+  var url=dn.dataset.feedbackUrl,user=dn.dataset.user,date=dn.dataset.date;
+  if(!url||!user)return;
+  var proxy='https://daily-news-api.bullbum1126.workers.dev/';
+  var myVotes={};
+  fetch(proxy+'?action=votes&user='+user)
+    .then(function(r){return r.json()})
+    .then(function(d){
+      myVotes=d.my_votes||{};
+      Object.keys(myVotes).forEach(function(id){
+        var b=document.querySelector('.vote-btn[data-id="'+id+'"]');
+        if(b)b.classList.add('voted');
+      });
+    }).catch(function(){});
+  dn.addEventListener('click',function(e){
+    var btn=e.target.closest('.vote-btn');if(!btn)return;
+    var id=btn.dataset.id,link=btn.dataset.link,source=btn.dataset.source||'',title=btn.dataset.title;
+    var wasVoted=!!myVotes[id];
+    if(wasVoted){delete myVotes[id];btn.classList.remove('voted');}
+    else{myVotes[id]=1;btn.classList.add('voted');}
+    fetch(proxy,{method:'POST',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:wasVoted?'unvote':'upvote',
+        value:link,source:source,item_id:id,title:title})
+    }).catch(function(){});
+  });
+})();
+</script>
+
+
+<script>
+(function(){
+  var w=document.querySelector('.feedback');if(!w)return;
+  var url=w.dataset.url,user=w.dataset.user,date=w.dataset.date;
+  var sel=w.querySelector('.fb-action'),val=w.querySelector('.fb-value'),
+      sub=w.querySelector('.fb-submit');
+  var ph={feedback:'e.g. Papers section was great / too many LLM items',
+    edit_keyword:'e.g. add VLA / remove quantum computing',
+    edit_watchlist:'e.g. watch Qwen3.7 release at github.com/QwenLM / unwatch Orca Hand opensource release',
+    tune_interest:'e.g. more open-source hardware / not interested in simulation-only papers'};
+  sel.addEventListener('change',function(){val.placeholder=ph[sel.value]||'';});
+  sub.addEventListener('click',function(){
+    var v=val.value.trim();if(!v)return;
+    sub.disabled=true;sub.textContent='...';
+    fetch(url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:sel.value,value:v})
+    }).then(function(){
+      w.innerHTML='<p class="fb-thanks">Received — takes effect tomorrow.</p>';
+    }).catch(function(){
+      w.innerHTML='<p class="fb-thanks">Received — thanks!</p>';
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
