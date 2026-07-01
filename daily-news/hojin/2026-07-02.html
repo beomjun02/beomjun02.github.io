@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily News — 2026-07-02</title>
+<link rel="stylesheet" href="/stylesheet.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/earlyaccess/notosanskr.css">
+<style>
+.daily-news { max-width: 760px; margin: 2em auto; padding: 0 1.2em; }
+.daily-news h1 { font-size: 1.6em; margin-bottom: 0.5em; }
+.daily-news h2 { font-size: 1.15em; margin-top: 1.8em; border-bottom: 1px solid #ddd; padding-bottom: 0.3em; }
+.daily-news h3 { font-size: 1em; margin-top: 1em; }
+.daily-news ul { padding-left: 1.4em; }
+.daily-news li { margin-bottom: 1em; line-height: 1.5; }
+.daily-news .item-row { display: flex; align-items: center; gap: 0.4em; }
+.daily-news .item-title { font-weight: 500; flex: 1; min-width: 0; }
+.daily-news .item-meta { color: #888; font-size: 0.85em; display: block; margin-top: 0.15em; }
+.daily-news .item-desc { color: #555; font-size: 0.95em; display: block; margin-top: 0.25em; }
+.daily-news .item-keywords { color: #d4a017; }
+.daily-news .page-meta { color: #888; font-size: 0.85em; }
+.daily-news .user-banner { text-align: center; margin: 0 0 1.6em 0; line-height: 1.55; }
+.daily-news .user-handle { font-weight: 600; font-size: 1.15em; margin-bottom: 0.5em; }
+.daily-news .user-categories { color: #d4a017; font-size: 0.95em; font-weight: 600; margin-bottom: 0.5em; letter-spacing: 0.02em; }
+.daily-news .user-kws { color: #d4a017; font-size: 0.88em; line-height: 1.45; }
+.daily-news .archive { margin-top: 3em; border-top: 1px solid #ddd; padding-top: 1em; font-size: 0.9em; }
+.daily-news .archive ul { list-style: none; padding-left: 0; }
+.daily-news .archive li { margin-bottom: 0.3em; }
+.daily-news .archive-more { margin-top: 0.5em; }
+.daily-news .feedback { margin-top: 2.5em; border-top: 1px solid #ddd; padding-top: 1.2em; }
+.daily-news .feedback-row { display: flex; align-items: center; gap: 0.6em; flex-wrap: wrap; }
+.daily-news .fb-action { border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.4em; font-size: 0.88em; font-family: inherit; background: #fff; cursor: pointer; }
+.daily-news .fb-value { flex: 1; min-width: 160px; border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.6em; font-size: 0.9em; font-family: inherit; }
+.daily-news .fb-submit { background: #333; color: #fff; border: none; border-radius: 4px; padding: 0.4em 1em; font-size: 0.9em; font-family: inherit; cursor: pointer; }
+.daily-news .fb-submit:hover { background: #555; }
+.daily-news .fb-submit:disabled { background: #aaa; cursor: default; }
+.daily-news .fb-thanks { color: #888; font-size: 0.9em; }
+.daily-news .vote-btn { background: none; border: 1px solid #aaa; border-radius: 3px; padding: 0.3em 0.4em; cursor: pointer; color: #888; font-family: inherit; line-height: 0; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.daily-news .vote-btn .tri { display: block; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 8px solid currentColor; pointer-events: none; }
+@media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+.daily-news .vote-btn.voted { border-color: #d4a017; color: #d4a017; background: rgba(212,160,23,0.1); }
+@media (prefers-color-scheme: dark) {
+  .daily-news { color: #f0f0f0; }
+  .daily-news h1 { color: #f5f5f5; }
+  .daily-news h2 { color: #f0f0f0; border-bottom-color: #444; }
+  .daily-news .item-title a { color: #64b5f6; }
+  .daily-news .item-title a:hover { color: #f09228; }
+  .daily-news .item-desc { color: #ccc; }
+  .daily-news .item-meta { color: #aaa; }
+  .daily-news .page-meta { color: #aaa; }
+  .daily-news .archive { border-top-color: #444; }
+  .daily-news .archive a { color: #64b5f6; }
+  .daily-news .archive a:hover { color: #f09228; }
+  .daily-news .feedback { border-top-color: #444; }
+  .daily-news .fb-action { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-value { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-submit { background: #555; }
+  .daily-news .vote-btn { border-color: #888; color: #aaa; }
+  @media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+  .daily-news .vote-btn.voted { background: rgba(212,160,23,0.15); }
+}
+@media (max-width: 600px) {
+  .daily-news .vote-btn { padding: 0.25em 0.35em; }
+}
+</style>
+</head>
+<body>
+<div class="daily-news" data-feedback-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="hojin" data-date="2026-07-02">
+<h1>Daily News — 2026-07-02</h1>
+<div class="user-banner"><div class="user-handle">Hojin</div><div class="user-categories">Robotics · Vision</div><div class="user-kws">VLA · WAM · robot foundation model · robot learning · embodied MLLM · dexterous manipulation · sim-to real RL · VLM · benchmark · perception · video understanding</div></div>
+<p class="page-meta">8 items · last 7 days · <a href="../">← all users</a> · <a href="list/">archive</a></p>
+
+
+<h2>Papers</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.31723">UniTacVLA: Unified Tactile Understanding and Prediction in Vision Language Action Models</a></span> <button class="vote-btn" data-id="409c55c849" data-link="https://arxiv.org/abs/2606.31723" data-source="https://arxiv.org/abs/2606.31723" data-title="UniTacVLA: Unified Tactile Understanding and Prediction in Vision Language Action Models" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-02<span class="item-keywords"> · VLA · dexterous manipulation</span></span><span class="item-desc">Integrates tactile sensing into VLA models not as passive input but as an active prediction target — the model learns to understand current tactile signals and predict future contact outcomes. This unified approach improves contact-rich dexterous manipulation where conventional VLAs struggle, by enabling the model to anticipate physical interactions before they occur.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.30686">Position: Vision-Language-Action Models Cannot Be Verified to Perform Physical Reasoning</a></span> <button class="vote-btn" data-id="afc82e4561" data-link="https://arxiv.org/abs/2606.30686" data-source="https://arxiv.org/abs/2606.30686" data-title="Position: Vision-Language-Action Models Cannot Be Verified to Perform Physical Reasoning" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-02<span class="item-keywords"> · VLA</span></span><span class="item-desc">Argues that current VLA benchmarks cannot distinguish whether models are performing genuine physical reasoning or merely exploiting semantic shortcuts from VLM pretraining. The position is that semantic generalization alone is insufficient for physical action decisions, and existing evaluation protocols fail to isolate the physical reasoning component that would make VLAs truly reliable.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.31382">Revisiting Parameter Redundancy in Vision-Language-Action Models: Insights from VLM-to-VLA Adaptation</a></span> <button class="vote-btn" data-id="2fb345c4b4" data-link="https://arxiv.org/abs/2606.31382" data-source="https://arxiv.org/abs/2606.31382" data-title="Revisiting Parameter Redundancy in Vision-Language-Action Models: Insights from VLM-to-VLA Adaptation" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-02<span class="item-keywords"> · VLA</span></span><span class="item-desc">Challenges the assumption that VLA pruning sensitivity is inevitable by analyzing how redundancy patterns change during VLM-to-VLA adaptation. Finds that certain parameter subsets become disproportionately important during fine-tuning while others remain dispensable, suggesting that targeted pruning strategies informed by the adaptation process can substantially reduce VLA compute without the usual performance degradation.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/papers/2606.19297">Does VLA Even Know the Basics? Measuring Commonsense and World Knowledge Retention in Vision-Language-Action Models</a></span> <button class="vote-btn" data-id="3cf7854302" data-link="https://huggingface.co/papers/2606.19297" data-source="https://huggingface.co/papers/2606.19297" data-title="Does VLA Even Know the Basics? Measuring Commonsense and World Knowledge Retention in Vision-Language-Action Models" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF papers · 2026-07-01<span class="item-keywords"> · VLA</span></span><span class="item-desc">Introduces Act2Answer, a protocol where VLAs answer knowledge questions through object-placement actions rather than text. Evaluating 7 VLAs against 9 VLM baselines reveals that robotics fine-tuning degrades semantic knowledge — simple concepts survive but richer categories show larger gaps relative to source VLMs. VQA co-training helps, and answer-relevant signals peak in middle layers but attenuate in upper ones.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.31232">Delta-JEPA: Learning Action-Sensitive World Models via Latent Difference Decoding</a></span> <button class="vote-btn" data-id="412b5b78db" data-link="https://arxiv.org/abs/2606.31232" data-source="https://arxiv.org/abs/2606.31232" data-title="Delta-JEPA: Learning Action-Sensitive World Models via Latent Difference Decoding" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.AI · 2026-07-02<span class="item-keywords"> · WAM</span></span><span class="item-desc">Addresses the action-insensitivity collapse problem in reconstruction-free world models (JEPA-style) by introducing a Latent Difference Action Decoder that reconstructs executed actions from latent state transitions rather than concatenated endpoints. This ensures the learned dynamics remain sensitive to control inputs — a critical requirement for planning — without falling back to pixel reconstruction.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.31043">Warp RL: Reshaping Base Policy Distributions for Dynamics Adaptation</a></span> <button class="vote-btn" data-id="a5377fd77c" data-link="https://arxiv.org/abs/2606.31043" data-source="https://arxiv.org/abs/2606.31043" data-title="Warp RL: Reshaping Base Policy Distributions for Dynamics Adaptation" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.LG · 2026-07-02<span class="item-keywords"> · sim-to real RL</span></span><span class="item-desc">Shows that residual RL&#x27;s additive corrections are fundamentally limited under dynamics shift — they can shift the base policy&#x27;s distribution but cannot change its shape, scale, or state-dependent geometry. Formalizes three failure modes (wrong variance, miscalibrated confidence, non-uniform correction) and proposes distribution warping to handle the geometric mismatch that arises in sim-to-real transfer.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.31160">Reasoning-aware Speculative Decoding for Efficient Vision-Language-Action Models in Autonomous Driving</a></span> <button class="vote-btn" data-id="ae0b3fc821" data-link="https://arxiv.org/abs/2606.31160" data-source="https://arxiv.org/abs/2606.31160" data-title="Reasoning-aware Speculative Decoding for Efficient Vision-Language-Action Models in Autonomous Driving" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CV · 2026-07-02<span class="item-keywords"> · VLA</span></span><span class="item-desc">Targets the inference bottleneck in chain-of-causation VLA planners where autoregressive reasoning dominates latency while the trajectory head is parallel and cheap. Proposes reasoning-aware speculative decoding that distinguishes routine setup tokens (draftable) from critical causal reasoning tokens, accelerating VLA inference for real-time driving without sacrificing planning quality.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.31200">Agentic RAG-VLM: Affordance-Aware Retrieval-Augmented Generation with Self-Reflective Planning for Robotic Grasping</a></span> <button class="vote-btn" data-id="ebe8453589" data-link="https://arxiv.org/abs/2606.31200" data-source="https://arxiv.org/abs/2606.31200" data-title="Agentic RAG-VLM: Affordance-Aware Retrieval-Augmented Generation with Self-Reflective Planning for Robotic Grasping" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.AI · 2026-07-02<span class="item-keywords"> · VLM</span></span><span class="item-desc">Moves beyond visual-similarity matching for robotic grasping in clutter by grounding VLM reasoning in physical affordances — handle graspability, material fragility, spatial accessibility. Adds closed-loop self-reflective planning with failure recovery, addressing the open-loop limitation of current VLM-based grasping where densely packed or physically diverse objects cause failures.</span></li>
+</ul>
+
+<div class="feedback" data-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="hojin" data-date="2026-07-02"><div class="feedback-row"><select class="fb-action"><option value="feedback">Feedback</option><option value="edit_keyword">Edit keyword</option><option value="edit_watchlist">Edit watchlist</option><option value="tune_interest">Tune interest</option></select><input class="fb-value" type="text" placeholder="e.g. Papers section was great / too many LLM items" maxlength="500"><button class="fb-submit">Send</button></div></div>
+
+</div>
+
+<script>
+(function(){
+  var dn=document.querySelector('.daily-news');if(!dn)return;
+  var url=dn.dataset.feedbackUrl,user=dn.dataset.user,date=dn.dataset.date;
+  if(!url||!user)return;
+  var proxy='https://daily-news-api.bullbum1126.workers.dev/';
+  var myVotes={};
+  fetch(proxy+'?action=votes&user='+user)
+    .then(function(r){return r.json()})
+    .then(function(d){
+      myVotes=d.my_votes||{};
+      Object.keys(myVotes).forEach(function(id){
+        var b=document.querySelector('.vote-btn[data-id="'+id+'"]');
+        if(b)b.classList.add('voted');
+      });
+    }).catch(function(){});
+  dn.addEventListener('click',function(e){
+    var btn=e.target.closest('.vote-btn');if(!btn)return;
+    var id=btn.dataset.id,link=btn.dataset.link,source=btn.dataset.source||'',title=btn.dataset.title;
+    var wasVoted=!!myVotes[id];
+    if(wasVoted){delete myVotes[id];btn.classList.remove('voted');}
+    else{myVotes[id]=1;btn.classList.add('voted');}
+    fetch(proxy,{method:'POST',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:wasVoted?'unvote':'upvote',
+        value:link,source:source,item_id:id,title:title})
+    }).catch(function(){});
+  });
+})();
+</script>
+
+
+<script>
+(function(){
+  var w=document.querySelector('.feedback');if(!w)return;
+  var url=w.dataset.url,user=w.dataset.user,date=w.dataset.date;
+  var sel=w.querySelector('.fb-action'),val=w.querySelector('.fb-value'),
+      sub=w.querySelector('.fb-submit');
+  var ph={feedback:'e.g. Papers section was great / too many LLM items',
+    edit_keyword:'e.g. add VLA / remove quantum computing',
+    edit_watchlist:'e.g. watch Qwen3.7 release at github.com/QwenLM / unwatch Orca Hand opensource release',
+    tune_interest:'e.g. more open-source hardware / not interested in simulation-only papers'};
+  sel.addEventListener('change',function(){val.placeholder=ph[sel.value]||'';});
+  sub.addEventListener('click',function(){
+    var v=val.value.trim();if(!v)return;
+    sub.disabled=true;sub.textContent='...';
+    fetch(url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:sel.value,value:v})
+    }).then(function(){
+      w.innerHTML='<p class="fb-thanks">Received — takes effect tomorrow.</p>';
+    }).catch(function(){
+      w.innerHTML='<p class="fb-thanks">Received — thanks!</p>';
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
