@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily News — 2026-07-03</title>
+<link rel="stylesheet" href="/stylesheet.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/earlyaccess/notosanskr.css">
+<style>
+.daily-news { max-width: 760px; margin: 2em auto; padding: 0 1.2em; }
+.daily-news h1 { font-size: 1.6em; margin-bottom: 0.5em; }
+.daily-news h2 { font-size: 1.15em; margin-top: 1.8em; border-bottom: 1px solid #ddd; padding-bottom: 0.3em; }
+.daily-news h3 { font-size: 1em; margin-top: 1em; }
+.daily-news ul { padding-left: 1.4em; }
+.daily-news li { margin-bottom: 1em; line-height: 1.5; }
+.daily-news .item-row { display: flex; align-items: center; gap: 0.4em; }
+.daily-news .item-title { font-weight: 500; flex: 1; min-width: 0; }
+.daily-news .item-meta { color: #888; font-size: 0.85em; display: block; margin-top: 0.15em; }
+.daily-news .item-desc { color: #555; font-size: 0.95em; display: block; margin-top: 0.25em; }
+.daily-news .item-keywords { color: #d4a017; }
+.daily-news .page-meta { color: #888; font-size: 0.85em; }
+.daily-news .user-banner { text-align: center; margin: 0 0 1.6em 0; line-height: 1.55; }
+.daily-news .user-handle { font-weight: 600; font-size: 1.15em; margin-bottom: 0.5em; }
+.daily-news .user-categories { color: #d4a017; font-size: 0.95em; font-weight: 600; margin-bottom: 0.5em; letter-spacing: 0.02em; }
+.daily-news .user-kws { color: #d4a017; font-size: 0.88em; line-height: 1.45; }
+.daily-news .archive { margin-top: 3em; border-top: 1px solid #ddd; padding-top: 1em; font-size: 0.9em; }
+.daily-news .archive ul { list-style: none; padding-left: 0; }
+.daily-news .archive li { margin-bottom: 0.3em; }
+.daily-news .archive-more { margin-top: 0.5em; }
+.daily-news .feedback { margin-top: 2.5em; border-top: 1px solid #ddd; padding-top: 1.2em; }
+.daily-news .feedback-row { display: flex; align-items: center; gap: 0.6em; flex-wrap: wrap; }
+.daily-news .fb-action { border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.4em; font-size: 0.88em; font-family: inherit; background: #fff; cursor: pointer; }
+.daily-news .fb-value { flex: 1; min-width: 160px; border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.6em; font-size: 0.9em; font-family: inherit; }
+.daily-news .fb-submit { background: #333; color: #fff; border: none; border-radius: 4px; padding: 0.4em 1em; font-size: 0.9em; font-family: inherit; cursor: pointer; }
+.daily-news .fb-submit:hover { background: #555; }
+.daily-news .fb-submit:disabled { background: #aaa; cursor: default; }
+.daily-news .fb-thanks { color: #888; font-size: 0.9em; }
+.daily-news .vote-btn { background: none; border: 1px solid #aaa; border-radius: 3px; padding: 0.3em 0.4em; cursor: pointer; color: #888; font-family: inherit; line-height: 0; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.daily-news .vote-btn .tri { display: block; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 8px solid currentColor; pointer-events: none; }
+@media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+.daily-news .vote-btn.voted { border-color: #d4a017; color: #d4a017; background: rgba(212,160,23,0.1); }
+@media (prefers-color-scheme: dark) {
+  .daily-news { color: #f0f0f0; }
+  .daily-news h1 { color: #f5f5f5; }
+  .daily-news h2 { color: #f0f0f0; border-bottom-color: #444; }
+  .daily-news .item-title a { color: #64b5f6; }
+  .daily-news .item-title a:hover { color: #f09228; }
+  .daily-news .item-desc { color: #ccc; }
+  .daily-news .item-meta { color: #aaa; }
+  .daily-news .page-meta { color: #aaa; }
+  .daily-news .archive { border-top-color: #444; }
+  .daily-news .archive a { color: #64b5f6; }
+  .daily-news .archive a:hover { color: #f09228; }
+  .daily-news .feedback { border-top-color: #444; }
+  .daily-news .fb-action { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-value { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-submit { background: #555; }
+  .daily-news .vote-btn { border-color: #888; color: #aaa; }
+  @media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+  .daily-news .vote-btn.voted { background: rgba(212,160,23,0.15); }
+}
+@media (max-width: 600px) {
+  .daily-news .vote-btn { padding: 0.25em 0.35em; }
+}
+</style>
+</head>
+<body>
+<div class="daily-news" data-feedback-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="beomjun" data-date="2026-07-03">
+<h1>Daily News — 2026-07-03</h1>
+<div class="user-banner"><div class="user-handle">Beomjun</div><div class="user-categories">Robotics · Language</div><div class="user-kws">VLA · robot foundation model · robot learning · dexterous manipulation · point-based policy · sim-to-real RL · embodied MLLM · world model · world-action model · LLM · VLM</div></div>
+<p class="page-meta">12 items · last 7 days · <a href="../">← all users</a> · <a href="list/">archive</a></p>
+<h2>News</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://www.anthropic.com/news/redeploying-fable-5">Redeploying Fable 5</a></span> <button class="vote-btn" data-id="24a872edf3" data-link="https://www.anthropic.com/news/redeploying-fable-5" data-source="https://www.anthropic.com/news/redeploying-fable-5" data-title="Redeploying Fable 5" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Anthropic · 2026-06-30</span><span class="item-desc">Fable 5 returns globally as of July 1 after its two-week suspension. Alongside the restoration, Anthropic is proposing an industry-wide framework for scoring jailbreak severity together with Amazon, Microsoft, Google, and other Glasswing partners.</span></li>
+  <li><div class="item-row"><span class="item-title"><a href="https://www.figure.ai/news/f-03-at-bmw">F.03 Arrives at BMW</a></span> <button class="vote-btn" data-id="f43923bfcf" data-link="https://www.figure.ai/news/f-03-at-bmw" data-source="https://www.figure.ai/news/f-03-at-bmw" data-title="F.03 Arrives at BMW" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Figure AI · 2026-06-30</span><span class="item-desc">Figure&#x27;s third-generation humanoid robot begins deployment at BMW manufacturing facilities. This follows Figure 02&#x27;s earlier integration that contributed to production of 30,000 cars, scaling up the humanoid-in-factory model with the newer, more capable platform.</span></li>
+</ul>
+<h2>Releases</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title"><a href="https://www.anthropic.com/news/claude-sonnet-5">Introducing Claude Sonnet 5</a></span> <button class="vote-btn" data-id="9b2ad380c4" data-link="https://www.anthropic.com/news/claude-sonnet-5" data-source="https://www.anthropic.com/news/claude-sonnet-5" data-title="Introducing Claude Sonnet 5" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Anthropic · 2026-06-30</span><span class="item-desc">Anthropic&#x27;s new Sonnet-class model delivering frontier performance across coding, agentic workflows, and professional tasks at scale. Positioned as the production workhorse tier, it brings stronger reasoning and tool use while maintaining Sonnet&#x27;s speed-cost profile.</span></li>
+  <li><div class="item-row"><span class="item-title"><a href="https://www.anthropic.com/news/claude-science-ai-workbench">Claude Science: AI workbench for scientists</a></span> <button class="vote-btn" data-id="9233f6a713" data-link="https://www.anthropic.com/news/claude-science-ai-workbench" data-source="https://www.anthropic.com/news/claude-science-ai-workbench" data-title="Claude Science: AI workbench for scientists" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Anthropic · 2026-06-30</span><span class="item-desc">A customizable app integrating tools and packages researchers use most often, producing auditable artifacts with flexible access to computing resources. Targets scientific workflows where reproducibility and computational transparency matter.</span></li>
+</ul>
+<h2>Papers</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.30534">Orca: The World is in Your Mind</a></span> <button class="vote-btn" data-id="acf854fcba" data-link="https://arxiv.org/abs/2606.30534" data-source="https://arxiv.org/abs/2606.30534" data-title="Orca: The World is in Your Mind" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF weekly · 2026-06-30</span><span class="item-desc">A general world foundation model that learns a unified latent space from multimodal signals via Next-State-Prediction modeling. Pre-trained on 125K hours of video and 160M event annotations, Orca&#x27;s frozen backbone drives downstream text generation, image prediction, and embodied action generation — outperforming similarly sized specialized baselines across all three readouts.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.00272">ASPIRE: Agentic Skills Discovery for Robotics</a></span> <button class="vote-btn" data-id="1e06dab79a" data-link="https://arxiv.org/abs/2607.00272" data-source="https://arxiv.org/abs/2607.00272" data-title="ASPIRE: Agentic Skills Discovery for Robotics" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-03</span><span class="item-desc">A continual learning system from NVIDIA Research and UT Austin that autonomously writes and refines robot control programs in a code-as-policy paradigm. ASPIRE compounds experience into a reusable skill library, discovering skills that transfer across tasks, sim-to-real settings, and different robot embodiments — without requiring human-authored primitives.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.00351">Unleashing More Actions via Action Compositional Training for VLA Models</a></span> <button class="vote-btn" data-id="a1570edd06" data-link="https://arxiv.org/abs/2607.00351" data-source="https://arxiv.org/abs/2607.00351" data-title="Unleashing More Actions via Action Compositional Training for VLA Models" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-03<span class="item-keywords"> · VLA</span></span><span class="item-desc">Standard VLA training causes severe overfitting to specific behavioral patterns, making models unable to generalize even when tasks only require novel combinations of known sub-skills. This work proposes action compositional training that teaches VLAs to combine sub-skills flexibly, improving out-of-distribution generalization without expanding the demonstration dataset.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.00666">Domain Arithmetic: One-Shot VLA Adaptation under Environmental Shifts</a></span> <button class="vote-btn" data-id="ca845ab4a7" data-link="https://arxiv.org/abs/2607.00666" data-source="https://arxiv.org/abs/2607.00666" data-title="Domain Arithmetic: One-Shot VLA Adaptation under Environmental Shifts" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-03<span class="item-keywords"> · VLA</span></span><span class="item-desc">VLA models often fail under environmental shifts like changed camera poses or different robot arms (e.g., Panda to UR5e). This analogy-based method adapts VLAs with just one demonstration per task in the target domain, drastically reducing the data collection burden compared to standard multi-demo fine-tuning.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.19297">Does VLA Even Know the Basics? Measuring Commonsense and World Knowledge Retention in Vision-Language-Action Models</a></span> <button class="vote-btn" data-id="b5cb50cedc" data-link="https://arxiv.org/abs/2606.19297" data-source="https://arxiv.org/abs/2606.19297" data-title="Does VLA Even Know the Basics? Measuring Commonsense and World Knowledge Retention in Vision-Language-Action Models" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF weekly · 2026-06-19<span class="item-keywords"> · VLA</span></span><span class="item-desc">VLAs are fine-tuned from powerful pretrained VLMs, but how much knowledge survives adaptation is unclear. This work introduces Act2Answer, a protocol that adapts VLM knowledge benchmarks to VLA evaluation by requiring agents to answer through action — disentangling missing knowledge from poor low-level control for the first time.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.00678">ABot-M0.5: Unified Mobility-and-Manipulation World Action Model</a></span> <button class="vote-btn" data-id="4a4d7a07db" data-link="https://arxiv.org/abs/2607.00678" data-source="https://arxiv.org/abs/2607.00678" data-title="ABot-M0.5: Unified Mobility-and-Manipulation World Action Model" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF daily · 2026-07-03</span><span class="item-desc">Current world action models are poorly aligned with mobile manipulation — they operate on coarse video chunks, entangle navigation and manipulation actions, and train inverse dynamics under supervision mismatched with autoregressive inference. ABot-M0.5 proposes a unified world action model explicitly designed for the structure of mobile manipulation tasks.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01067">Human-Centric Transferable Tactile Pre-Training for Dexterous Robotic Manipulation</a></span> <button class="vote-btn" data-id="2d12edcbd4" data-link="https://arxiv.org/abs/2607.01067" data-source="https://arxiv.org/abs/2607.01067" data-title="Human-Centric Transferable Tactile Pre-Training for Dexterous Robotic Manipulation" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-03<span class="item-keywords"> · VLA</span></span><span class="item-desc">Tactile datasets remain small and narrow in contact coverage, limiting VLA models with tactile modality to dynamics-agnostic post-training. This work pre-trains tactile representations from human-centric data to transfer contact-rich knowledge to dexterous robotic manipulation, lifting the data bottleneck that constrains tactile-augmented VLAs.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.00836">From World Models to World Action Models: A Concise Tutorial for Robotics</a></span> <button class="vote-btn" data-id="f1a86f1fe2" data-link="https://arxiv.org/abs/2607.00836" data-source="https://arxiv.org/abs/2607.00836" data-title="From World Models to World Action Models: A Concise Tutorial for Robotics" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-03</span><span class="item-desc">A design-space survey categorizing world models into observation-space and state-space variants and comparing their trade-offs in visual fidelity, spatial structure, physical interpretability, and controllability. Useful reference for anyone navigating the rapidly growing world model → world action model pipeline for robotic planning and control.</span></li>
+</ul>
+
+<div class="feedback" data-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="beomjun" data-date="2026-07-03"><div class="feedback-row"><select class="fb-action"><option value="feedback">Feedback</option><option value="edit_keyword">Edit keyword</option><option value="edit_watchlist">Edit watchlist</option><option value="tune_interest">Tune interest</option></select><input class="fb-value" type="text" placeholder="e.g. Papers section was great / too many LLM items" maxlength="500"><button class="fb-submit">Send</button></div></div>
+
+</div>
+
+<script>
+(function(){
+  var dn=document.querySelector('.daily-news');if(!dn)return;
+  var url=dn.dataset.feedbackUrl,user=dn.dataset.user,date=dn.dataset.date;
+  if(!url||!user)return;
+  var proxy='https://daily-news-api.bullbum1126.workers.dev/';
+  var myVotes={};
+  fetch(proxy+'?action=votes&user='+user)
+    .then(function(r){return r.json()})
+    .then(function(d){
+      myVotes=d.my_votes||{};
+      Object.keys(myVotes).forEach(function(id){
+        var b=document.querySelector('.vote-btn[data-id="'+id+'"]');
+        if(b)b.classList.add('voted');
+      });
+    }).catch(function(){});
+  dn.addEventListener('click',function(e){
+    var btn=e.target.closest('.vote-btn');if(!btn)return;
+    var id=btn.dataset.id,link=btn.dataset.link,source=btn.dataset.source||'',title=btn.dataset.title;
+    var wasVoted=!!myVotes[id];
+    if(wasVoted){delete myVotes[id];btn.classList.remove('voted');}
+    else{myVotes[id]=1;btn.classList.add('voted');}
+    fetch(proxy,{method:'POST',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:wasVoted?'unvote':'upvote',
+        value:link,source:source,item_id:id,title:title})
+    }).catch(function(){});
+  });
+})();
+</script>
+
+
+<script>
+(function(){
+  var w=document.querySelector('.feedback');if(!w)return;
+  var url=w.dataset.url,user=w.dataset.user,date=w.dataset.date;
+  var sel=w.querySelector('.fb-action'),val=w.querySelector('.fb-value'),
+      sub=w.querySelector('.fb-submit');
+  var ph={feedback:'e.g. Papers section was great / too many LLM items',
+    edit_keyword:'e.g. add VLA / remove quantum computing',
+    edit_watchlist:'e.g. watch Qwen3.7 release at github.com/QwenLM / unwatch Orca Hand opensource release',
+    tune_interest:'e.g. more open-source hardware / not interested in simulation-only papers'};
+  sel.addEventListener('change',function(){val.placeholder=ph[sel.value]||'';});
+  sub.addEventListener('click',function(){
+    var v=val.value.trim();if(!v)return;
+    sub.disabled=true;sub.textContent='...';
+    fetch(url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:sel.value,value:v})
+    }).then(function(){
+      w.innerHTML='<p class="fb-thanks">Received — takes effect tomorrow.</p>';
+    }).catch(function(){
+      w.innerHTML='<p class="fb-thanks">Received — thanks!</p>';
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
