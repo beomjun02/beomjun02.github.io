@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily News — 2026-07-03</title>
+<link rel="stylesheet" href="/stylesheet.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/earlyaccess/notosanskr.css">
+<style>
+.daily-news { max-width: 760px; margin: 2em auto; padding: 0 1.2em; }
+.daily-news h1 { font-size: 1.6em; margin-bottom: 0.5em; }
+.daily-news h2 { font-size: 1.15em; margin-top: 1.8em; border-bottom: 1px solid #ddd; padding-bottom: 0.3em; }
+.daily-news h3 { font-size: 1em; margin-top: 1em; }
+.daily-news ul { padding-left: 1.4em; }
+.daily-news li { margin-bottom: 1em; line-height: 1.5; }
+.daily-news .item-row { display: flex; align-items: center; gap: 0.4em; }
+.daily-news .item-title { font-weight: 500; flex: 1; min-width: 0; }
+.daily-news .item-meta { color: #888; font-size: 0.85em; display: block; margin-top: 0.15em; }
+.daily-news .item-desc { color: #555; font-size: 0.95em; display: block; margin-top: 0.25em; }
+.daily-news .item-keywords { color: #d4a017; }
+.daily-news .page-meta { color: #888; font-size: 0.85em; }
+.daily-news .user-banner { text-align: center; margin: 0 0 1.6em 0; line-height: 1.55; }
+.daily-news .user-handle { font-weight: 600; font-size: 1.15em; margin-bottom: 0.5em; }
+.daily-news .user-categories { color: #d4a017; font-size: 0.95em; font-weight: 600; margin-bottom: 0.5em; letter-spacing: 0.02em; }
+.daily-news .user-kws { color: #d4a017; font-size: 0.88em; line-height: 1.45; }
+.daily-news .archive { margin-top: 3em; border-top: 1px solid #ddd; padding-top: 1em; font-size: 0.9em; }
+.daily-news .archive ul { list-style: none; padding-left: 0; }
+.daily-news .archive li { margin-bottom: 0.3em; }
+.daily-news .archive-more { margin-top: 0.5em; }
+.daily-news .feedback { margin-top: 2.5em; border-top: 1px solid #ddd; padding-top: 1.2em; }
+.daily-news .feedback-row { display: flex; align-items: center; gap: 0.6em; flex-wrap: wrap; }
+.daily-news .fb-action { border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.4em; font-size: 0.88em; font-family: inherit; background: #fff; cursor: pointer; }
+.daily-news .fb-value { flex: 1; min-width: 160px; border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.6em; font-size: 0.9em; font-family: inherit; }
+.daily-news .fb-submit { background: #333; color: #fff; border: none; border-radius: 4px; padding: 0.4em 1em; font-size: 0.9em; font-family: inherit; cursor: pointer; }
+.daily-news .fb-submit:hover { background: #555; }
+.daily-news .fb-submit:disabled { background: #aaa; cursor: default; }
+.daily-news .fb-thanks { color: #888; font-size: 0.9em; }
+.daily-news .vote-btn { background: none; border: 1px solid #aaa; border-radius: 3px; padding: 0.3em 0.4em; cursor: pointer; color: #888; font-family: inherit; line-height: 0; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.daily-news .vote-btn .tri { display: block; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 8px solid currentColor; pointer-events: none; }
+@media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+.daily-news .vote-btn.voted { border-color: #d4a017; color: #d4a017; background: rgba(212,160,23,0.1); }
+@media (prefers-color-scheme: dark) {
+  .daily-news { color: #f0f0f0; }
+  .daily-news h1 { color: #f5f5f5; }
+  .daily-news h2 { color: #f0f0f0; border-bottom-color: #444; }
+  .daily-news .item-title a { color: #64b5f6; }
+  .daily-news .item-title a:hover { color: #f09228; }
+  .daily-news .item-desc { color: #ccc; }
+  .daily-news .item-meta { color: #aaa; }
+  .daily-news .page-meta { color: #aaa; }
+  .daily-news .archive { border-top-color: #444; }
+  .daily-news .archive a { color: #64b5f6; }
+  .daily-news .archive a:hover { color: #f09228; }
+  .daily-news .feedback { border-top-color: #444; }
+  .daily-news .fb-action { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-value { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-submit { background: #555; }
+  .daily-news .vote-btn { border-color: #888; color: #aaa; }
+  @media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+  .daily-news .vote-btn.voted { background: rgba(212,160,23,0.15); }
+}
+@media (max-width: 600px) {
+  .daily-news .vote-btn { padding: 0.25em 0.35em; }
+}
+</style>
+</head>
+<body>
+<div class="daily-news" data-feedback-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="sanghyeok" data-date="2026-07-03">
+<h1>Daily News — 2026-07-03</h1>
+<div class="user-banner"><div class="user-handle">Sanghyeok</div><div class="user-categories">Language · Robotics</div><div class="user-kws">Gui agent · on policy rl · LLM · Gui world model</div></div>
+<p class="page-meta">10 items · last 7 days · <a href="../">← all users</a> · <a href="list/">archive</a></p>
+
+
+<h2>Papers</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.00248">Seed2.0 Model Card: Towards Intelligence Frontier for Real-World Complexity</a></span> <button class="vote-btn" data-id="3d85dbe98d" data-link="https://arxiv.org/abs/2607.00248" data-source="https://arxiv.org/abs/2607.00248" data-title="Seed2.0 Model Card: Towards Intelligence Frontier for Real-World Complexity" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.AI · 2026-07-03<span class="item-keywords"> · LLM</span></span><span class="item-desc">ByteDance presents Seed2.0, a model series targeting long-tail knowledge and complex instruction following. The model substantially improves over its predecessor across realistic benchmarks, advancing the frontier on tasks requiring multi-step reasoning in real-world complexity.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.00501">A Task-State Representation for Long-Horizon Mobile GUI Agents</a></span> <button class="vote-btn" data-id="21e672b67c" data-link="https://arxiv.org/abs/2607.00501" data-source="https://arxiv.org/abs/2607.00501" data-title="A Task-State Representation for Long-Horizon Mobile GUI Agents" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CL · 2026-07-03<span class="item-keywords"> · Gui agent</span></span><span class="item-desc">Introduces Task-State Representation (TSR), a training-free framework that decouples persistent task state from transient screen observations in mobile GUI agents. As execution histories grow, standard thought-action-observation loops cause agents to forget requirements and hallucinate progress — TSR addresses this by maintaining an explicit, structured task state.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.00185">SLIM-RL: Risk-Budgeted Random-Masking RL for Diffusion LLMs Without Trajectory Slicing</a></span> <button class="vote-btn" data-id="c95d2c2ab9" data-link="https://arxiv.org/abs/2607.00185" data-source="https://arxiv.org/abs/2607.00185" data-title="SLIM-RL: Risk-Budgeted Random-Masking RL for Diffusion LLMs Without Trajectory Slicing" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CL · 2026-07-03<span class="item-keywords"> · on policy rl · LLM</span></span><span class="item-desc">Shows that trajectory-aware RL training for diffusion LLMs (like TraceRL) can be replaced by a simpler random-masking approach with a risk budget, eliminating the expensive trajectory-slicing step. SLIM-RL matches or beats TraceRL while being significantly cheaper, since it avoids slicing each rollout into K/s aligned samples.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.00447">Know When to Stop: Segment-Level Credit Assignment for Reducing Overthinking</a></span> <button class="vote-btn" data-id="639783696a" data-link="https://arxiv.org/abs/2607.00447" data-source="https://arxiv.org/abs/2607.00447" data-title="Know When to Stop: Segment-Level Credit Assignment for Reducing Overthinking" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CL · 2026-07-03<span class="item-keywords"> · LLM</span></span><span class="item-desc">Tackles overthinking in reasoning LLMs, where models generate extended chains of hedging, approach abandonment, and self-contradiction that waste tokens without improving answers. Proposes segment-level credit assignment to identify where self-reflection helps versus hurts, even when controlling for response length.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.00457">Multi-scale Mixture of World Models for Embodied Agents in Evolving Environments</a></span> <button class="vote-btn" data-id="7741f5604f" data-link="https://arxiv.org/abs/2607.00457" data-source="https://arxiv.org/abs/2607.00457" data-title="Multi-scale Mixture of World Models for Embodied Agents in Evolving Environments" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.AI · 2026-07-03<span class="item-keywords"> · Gui world model</span></span><span class="item-desc">Presents MuSix, a framework that applies scale-aware Mixture of Experts to world models for embodied agents. Addresses two challenges: routing without explicit scale awareness, and accommodating different rates at which knowledge at each scale becomes outdated as environments evolve.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01224">AutoMem: Automated Learning of Memory as a Cognitive Skill</a></span> <button class="vote-btn" data-id="d2af0dbdb2" data-link="https://arxiv.org/abs/2607.01224" data-source="https://arxiv.org/abs/2607.01224" data-title="AutoMem: Automated Learning of Memory as a Cognitive Skill" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.AI · 2026-07-03<span class="item-keywords"> · LLM</span></span><span class="item-desc">Treats memory management as a trainable skill for LLMs, promoting file-system operations to first-class memory actions. Draws on the cognitive science concept of metamemory — knowing what to encode, when to retrieve, and how to organize knowledge — and shows the skill improves along both structure and policy axes.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.00692">Self-GC: Self-Governing Context for Long-Horizon LLM Agents</a></span> <button class="vote-btn" data-id="d843190039" data-link="https://arxiv.org/abs/2607.00692" data-source="https://arxiv.org/abs/2607.00692" data-title="Self-GC: Self-Governing Context for Long-Horizon LLM Agents" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.AI · 2026-07-03<span class="item-keywords"> · LLM</span></span><span class="item-desc">Proposes a self-governing context management approach for long-horizon LLM agents that accumulate tool results, files, plans, and constraints. Unlike chronological pruning or final self-summary, Self-GC lets the agent manage its own context with awareness of future dependencies and exact evidence preservation.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.00836">From World Models to World Action Models: A Concise Tutorial for Robotics</a></span> <button class="vote-btn" data-id="f1a86f1fe2" data-link="https://arxiv.org/abs/2607.00836" data-source="https://arxiv.org/abs/2607.00836" data-title="From World Models to World Action Models: A Concise Tutorial for Robotics" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-03<span class="item-keywords"> · Gui world model</span></span><span class="item-desc">A design-space survey of world models as action-conditioned predictive models for robotics. Categorizes methods into observation-space and state-space variants, comparing trade-offs in visual fidelity, spatial structure, physical interpretability, and controllability across the embodied intelligence landscape.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01060">RoboWorld: Fast and Reliable Neural Simulators for Generalist Robot Policy Evaluation</a></span> <button class="vote-btn" data-id="53dfa6d00c" data-link="https://arxiv.org/abs/2607.01060" data-source="https://arxiv.org/abs/2607.01060" data-title="RoboWorld: Fast and Reliable Neural Simulators for Generalist Robot Policy Evaluation" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-03</span><span class="item-desc">Introduces an automated evaluation pipeline pairing a fast autoregressive video world model with task-progress assessment for evaluating generalist robot policies at scale. Bypasses the physical constraints of real-world deployment while addressing the reliability and speed limitations of current video world models.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/papers/2607.00917">Valdi: Value Diffusion World Models</a></span> <button class="vote-btn" data-id="fea067ba83" data-link="https://huggingface.co/papers/2607.00917" data-source="https://huggingface.co/papers/2607.00917" data-title="Valdi: Value Diffusion World Models" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF papers · 2026-07-03<span class="item-keywords"> · Gui world model</span></span><span class="item-desc">Combines end-to-end online training for Model Predictive Control with a latent diffusion dynamics model. A single diffusion step at both training and inference matches a deterministic MLP baseline on CarRacing, revealing a trade-off between predictive multimodality and control performance. Code available.</span></li>
+</ul>
+
+<div class="feedback" data-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="sanghyeok" data-date="2026-07-03"><div class="feedback-row"><select class="fb-action"><option value="feedback">Feedback</option><option value="edit_keyword">Edit keyword</option><option value="edit_watchlist">Edit watchlist</option><option value="tune_interest">Tune interest</option></select><input class="fb-value" type="text" placeholder="e.g. Papers section was great / too many LLM items" maxlength="500"><button class="fb-submit">Send</button></div></div>
+
+</div>
+
+<script>
+(function(){
+  var dn=document.querySelector('.daily-news');if(!dn)return;
+  var url=dn.dataset.feedbackUrl,user=dn.dataset.user,date=dn.dataset.date;
+  if(!url||!user)return;
+  var proxy='https://daily-news-api.bullbum1126.workers.dev/';
+  var myVotes={};
+  fetch(proxy+'?action=votes&user='+user)
+    .then(function(r){return r.json()})
+    .then(function(d){
+      myVotes=d.my_votes||{};
+      Object.keys(myVotes).forEach(function(id){
+        var b=document.querySelector('.vote-btn[data-id="'+id+'"]');
+        if(b)b.classList.add('voted');
+      });
+    }).catch(function(){});
+  dn.addEventListener('click',function(e){
+    var btn=e.target.closest('.vote-btn');if(!btn)return;
+    var id=btn.dataset.id,link=btn.dataset.link,source=btn.dataset.source||'',title=btn.dataset.title;
+    var wasVoted=!!myVotes[id];
+    if(wasVoted){delete myVotes[id];btn.classList.remove('voted');}
+    else{myVotes[id]=1;btn.classList.add('voted');}
+    fetch(proxy,{method:'POST',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:wasVoted?'unvote':'upvote',
+        value:link,source:source,item_id:id,title:title})
+    }).catch(function(){});
+  });
+})();
+</script>
+
+
+<script>
+(function(){
+  var w=document.querySelector('.feedback');if(!w)return;
+  var url=w.dataset.url,user=w.dataset.user,date=w.dataset.date;
+  var sel=w.querySelector('.fb-action'),val=w.querySelector('.fb-value'),
+      sub=w.querySelector('.fb-submit');
+  var ph={feedback:'e.g. Papers section was great / too many LLM items',
+    edit_keyword:'e.g. add VLA / remove quantum computing',
+    edit_watchlist:'e.g. watch Qwen3.7 release at github.com/QwenLM / unwatch Orca Hand opensource release',
+    tune_interest:'e.g. more open-source hardware / not interested in simulation-only papers'};
+  sel.addEventListener('change',function(){val.placeholder=ph[sel.value]||'';});
+  sub.addEventListener('click',function(){
+    var v=val.value.trim();if(!v)return;
+    sub.disabled=true;sub.textContent='...';
+    fetch(url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:sel.value,value:v})
+    }).then(function(){
+      w.innerHTML='<p class="fb-thanks">Received — takes effect tomorrow.</p>';
+    }).catch(function(){
+      w.innerHTML='<p class="fb-thanks">Received — thanks!</p>';
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
