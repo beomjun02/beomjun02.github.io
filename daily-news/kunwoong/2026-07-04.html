@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily News — 2026-07-04</title>
+<link rel="stylesheet" href="/stylesheet.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/earlyaccess/notosanskr.css">
+<style>
+.daily-news { max-width: 760px; margin: 2em auto; padding: 0 1.2em; }
+.daily-news h1 { font-size: 1.6em; margin-bottom: 0.5em; }
+.daily-news h2 { font-size: 1.15em; margin-top: 1.8em; border-bottom: 1px solid #ddd; padding-bottom: 0.3em; }
+.daily-news h3 { font-size: 1em; margin-top: 1em; }
+.daily-news ul { padding-left: 1.4em; }
+.daily-news li { margin-bottom: 1em; line-height: 1.5; }
+.daily-news .item-row { display: flex; align-items: center; gap: 0.4em; }
+.daily-news .item-title { font-weight: 500; flex: 1; min-width: 0; }
+.daily-news .item-meta { color: #888; font-size: 0.85em; display: block; margin-top: 0.15em; }
+.daily-news .item-desc { color: #555; font-size: 0.95em; display: block; margin-top: 0.25em; }
+.daily-news .item-keywords { color: #d4a017; }
+.daily-news .page-meta { color: #888; font-size: 0.85em; }
+.daily-news .user-banner { text-align: center; margin: 0 0 1.6em 0; line-height: 1.55; }
+.daily-news .user-handle { font-weight: 600; font-size: 1.15em; margin-bottom: 0.5em; }
+.daily-news .user-categories { color: #d4a017; font-size: 0.95em; font-weight: 600; margin-bottom: 0.5em; letter-spacing: 0.02em; }
+.daily-news .user-kws { color: #d4a017; font-size: 0.88em; line-height: 1.45; }
+.daily-news .archive { margin-top: 3em; border-top: 1px solid #ddd; padding-top: 1em; font-size: 0.9em; }
+.daily-news .archive ul { list-style: none; padding-left: 0; }
+.daily-news .archive li { margin-bottom: 0.3em; }
+.daily-news .archive-more { margin-top: 0.5em; }
+.daily-news .feedback { margin-top: 2.5em; border-top: 1px solid #ddd; padding-top: 1.2em; }
+.daily-news .feedback-row { display: flex; align-items: center; gap: 0.6em; flex-wrap: wrap; }
+.daily-news .fb-action { border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.4em; font-size: 0.88em; font-family: inherit; background: #fff; cursor: pointer; }
+.daily-news .fb-value { flex: 1; min-width: 160px; border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.6em; font-size: 0.9em; font-family: inherit; }
+.daily-news .fb-submit { background: #333; color: #fff; border: none; border-radius: 4px; padding: 0.4em 1em; font-size: 0.9em; font-family: inherit; cursor: pointer; }
+.daily-news .fb-submit:hover { background: #555; }
+.daily-news .fb-submit:disabled { background: #aaa; cursor: default; }
+.daily-news .fb-thanks { color: #888; font-size: 0.9em; }
+.daily-news .vote-btn { background: none; border: 1px solid #aaa; border-radius: 3px; padding: 0.3em 0.4em; cursor: pointer; color: #888; font-family: inherit; line-height: 0; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.daily-news .vote-btn .tri { display: block; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 8px solid currentColor; pointer-events: none; }
+@media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+.daily-news .vote-btn.voted { border-color: #d4a017; color: #d4a017; background: rgba(212,160,23,0.1); }
+@media (prefers-color-scheme: dark) {
+  .daily-news { color: #f0f0f0; }
+  .daily-news h1 { color: #f5f5f5; }
+  .daily-news h2 { color: #f0f0f0; border-bottom-color: #444; }
+  .daily-news .item-title a { color: #64b5f6; }
+  .daily-news .item-title a:hover { color: #f09228; }
+  .daily-news .item-desc { color: #ccc; }
+  .daily-news .item-meta { color: #aaa; }
+  .daily-news .page-meta { color: #aaa; }
+  .daily-news .archive { border-top-color: #444; }
+  .daily-news .archive a { color: #64b5f6; }
+  .daily-news .archive a:hover { color: #f09228; }
+  .daily-news .feedback { border-top-color: #444; }
+  .daily-news .fb-action { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-value { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-submit { background: #555; }
+  .daily-news .vote-btn { border-color: #888; color: #aaa; }
+  @media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+  .daily-news .vote-btn.voted { background: rgba(212,160,23,0.15); }
+}
+@media (max-width: 600px) {
+  .daily-news .vote-btn { padding: 0.25em 0.35em; }
+}
+</style>
+</head>
+<body>
+<div class="daily-news" data-feedback-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="kunwoong" data-date="2026-07-04">
+<h1>Daily News — 2026-07-04</h1>
+<div class="user-banner"><div class="user-handle">Kunwoong</div><div class="user-categories">Language · Vision</div><div class="user-kws">MoE · VLM · trustworthy · agent · fundamental · architecture · test-time · kv cache · VLM · video</div></div>
+<p class="page-meta">12 items · last 7 days · <a href="../">← all users</a> · <a href="list/">archive</a></p>
+<h2>Papers</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01520">The Risk of KV Cache Compression</a></span> <button class="vote-btn" data-id="5e7d107ca3" data-link="https://arxiv.org/abs/2607.01520" data-source="https://arxiv.org/abs/2607.01520" data-title="The Risk of KV Cache Compression" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.LG · 2026-07-03<span class="item-keywords"> · kv cache</span></span><span class="item-desc">Characterizes the <strong>minimax risk of KV cache compression</strong>, revealing when and how accurate compression is possible under <strong>causal masking</strong>. Derives novel design principles that map to prefill and autoregressive decoding while achieving <strong>minimax-optimal risk</strong>. Validated on LongBench.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01237">Kara: Efficient Reasoning LLM Serving via Sliding-Window KV Cache Compression</a></span> <button class="vote-btn" data-id="096e56cce9" data-link="https://arxiv.org/abs/2607.01237" data-source="https://arxiv.org/abs/2607.01237" data-title="Kara: Efficient Reasoning LLM Serving via Sliding-Window KV Cache Compression" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CL · 2026-07-03<span class="item-keywords"> · kv cache</span></span><span class="item-desc">Proposes <strong>sliding-window KV cache compression</strong> for reasoning LLMs, using <strong>bidirectional attention scoring</strong> within a window and a Token2Chunk module for flexible preservation. Integrates with <strong>PagedAttention/vLLM</strong> via KvLLM, reducing memory and improving throughput.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01775">Set Diffusion: Interpolating Token Orderings Between Autoregression and Diffusion</a></span> <button class="vote-btn" data-id="6c66d7576e" data-link="https://arxiv.org/abs/2607.01775" data-source="https://arxiv.org/abs/2607.01775" data-title="Set Diffusion: Interpolating Token Orderings Between Autoregression and Diffusion" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.LG · 2026-07-03<span class="item-keywords"> · architecture · kv cache</span></span><span class="item-desc">A new LM class that factorizes over <strong>flexible-position, flexible-length token sets</strong> with a <strong>set-causal diffusion architecture</strong> supporting <strong>KV cache updates</strong> after every inference step. Achieves better <strong>speed-quality tradeoffs</strong> on reasoning, summarization, and generation vs. prior diffusion LMs, with stronger infilling.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01444">On the Utility and Factual Reliability of Pruned MoE Models in the Biomedical Domain</a></span> <button class="vote-btn" data-id="3f95d823eb" data-link="https://arxiv.org/abs/2607.01444" data-source="https://arxiv.org/abs/2607.01444" data-title="On the Utility and Factual Reliability of Pruned MoE Models in the Biomedical Domain" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.LG · 2026-07-03<span class="item-keywords"> · MoE · trustworthy</span></span><span class="item-desc">Investigates how domain-specific <strong>expert pruning affects both utility AND reliability</strong> in <strong>MoE models</strong>. Moderate pruning preserves in-domain utility, but <strong>hallucination risks increase at extreme ratios</strong>. Cross-domain reliability <strong>degrades rapidly</strong> — evaluating pruned MoE solely on utility is inadequate for high-stakes deployment.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01710">Generic Expert Coverage for Pruning Sparse MoE Language Models</a></span> <button class="vote-btn" data-id="97696a6984" data-link="https://arxiv.org/abs/2607.01710" data-source="https://arxiv.org/abs/2607.01710" data-title="Generic Expert Coverage for Pruning Sparse MoE Language Models" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.AI · 2026-07-03<span class="item-keywords"> · MoE</span></span><span class="item-desc">Proposes <strong>coverage-aware MoE expert pruning</strong> using only <strong>generic text corpora</strong> (WikiText2, C4). Profiles <strong>per-expert utility across corpora</strong> and enforces a <strong>fixed-budget coverage rule</strong>. Improves accuracy and reduces perplexity degradation over REAP and ExpertSparsity, especially under <strong>aggressive 25-50% pruning</strong>.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01698">LASER: A Corrective Lens for LVLMs via Visual Attention Preservation and Sink Suppression</a></span> <button class="vote-btn" data-id="d41406b199" data-link="https://arxiv.org/abs/2607.01698" data-source="https://arxiv.org/abs/2607.01698" data-title="LASER: A Corrective Lens for LVLMs via Visual Attention Preservation and Sink Suppression" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CV · 2026-07-03<span class="item-keywords"> · VLM</span></span><span class="item-desc">Identifies two overlooked causes of <strong>visual forgetting in large VLMs</strong>: <strong>early-stage attention decay</strong> disrupting evidence acquisition and <strong>attention concentration on task-irrelevant visual sink tokens</strong>. LASER introduces Visual Grounding Reward + Sink Suppression Reward, consistently outperforming baselines on <strong>8 benchmarks</strong>.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01236">Safeguarding LLM Agents from Misalignment through Provenance Analysis</a></span> <button class="vote-btn" data-id="2046c61855" data-link="https://arxiv.org/abs/2607.01236" data-source="https://arxiv.org/abs/2607.01236" data-title="Safeguarding LLM Agents from Misalignment through Provenance Analysis" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CL · 2026-07-03<span class="item-keywords"> · agent · trustworthy</span></span><span class="item-desc">ProvenanceGuard formalizes <strong>agent misalignment detection</strong> as provenance tracing — checking if tool calls are <strong>supported by traceable evidence</strong>. Reduces misalignment error rate from <strong>42.9% to 1.8%</strong> on Agent-SafetyBench, while cutting intervention burden from <strong>30.5% to 12.8%</strong> on task-successful traces.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01239">Breaking Safety at the Token Boundary: BPE Tokenization Creates Exploitable Gaps in LLM Alignment</a></span> <button class="vote-btn" data-id="b237ef666b" data-link="https://arxiv.org/abs/2607.01239" data-source="https://arxiv.org/abs/2607.01239" data-title="Breaking Safety at the Token Boundary: BPE Tokenization Creates Exploitable Gaps in LLM Alignment" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CL · 2026-07-03<span class="item-keywords"> · trustworthy</span></span><span class="item-desc">Identifies a <strong>structural mechanism</strong>: BPE tokenization <strong>fragments safety-critical words</strong> into sub-word pieces, and alignment datasets contain <strong>zero fragmented inputs</strong>. Optimization targeting safety-token fragmentation <strong>flips refusal on 80-100% of refused prompts</strong> across 5 model families. No DPO configuration achieves stable ASR closure.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01612">Scaling with Confidence: C3RL for Adaptive Test-Time Scaling</a></span> <button class="vote-btn" data-id="e52f87063d" data-link="https://arxiv.org/abs/2607.01612" data-source="https://arxiv.org/abs/2607.01612" data-title="Scaling with Confidence: C3RL for Adaptive Test-Time Scaling" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.AI · 2026-07-03<span class="item-keywords"> · test-time</span></span><span class="item-desc">Proposes <strong>C3RL</strong>: RL integrating correctness, <strong>calibration</strong>, and reference accuracy rewards for <strong>well-calibrated verbalized confidence</strong>. Paired with <strong>CAS (Confidence-based Adaptive Test-Time Scaling)</strong> for compute allocation based on confidence, surpassing majority voting while reducing inference budget by up to <strong>12.33x</strong>.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01793">Safety Testing LLM Agents at Scale: Vera</a></span> <button class="vote-btn" data-id="896d08d152" data-link="https://arxiv.org/abs/2607.01793" data-source="https://arxiv.org/abs/2607.01793" data-title="Safety Testing LLM Agents at Scale: Vera" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.AI · 2026-07-03<span class="item-keywords"> · agent · trustworthy</span></span><span class="item-desc">End-to-end <strong>automated safety testing</strong> for LLM agents via literature-driven risk discovery, combinatorial composition across <strong>124 risk categories</strong>, and evidence-grounded verification from environment state (not model self-report). Average <strong>ASR reaches 93.9%</strong> under multi-channel attacks on OpenClaw, Hermes, Codex, Claude Code. Releases <strong>Vera-Bench with 1,600 executable safety cases</strong>.</span></li>
+</ul>
+
+<h2>News</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://www.anthropic.com/news">Anthropic: Fable 5 Cyber Safeguards and Industry Jailbreak Framework</a></span> <button class="vote-btn" data-id="1ccb2e90f7" data-link="https://www.anthropic.com/news" data-source="https://www.anthropic.com/news" data-title="Anthropic: Fable 5 Cyber Safeguards and Industry Jailbreak Framework" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Anthropic · 2026-07-02<span class="item-keywords"> · trustworthy</span></span><span class="item-desc">Details on <strong>Fable 5&amp;#x27;s cyber safety evaluation methodology</strong> and a proposed <strong>industry-wide framework for scoring jailbreak severity</strong>, developed with <strong>Amazon, Microsoft, Google</strong>, and other Glasswing partners. Signals an emerging <strong>cross-vendor standard</strong> for evaluating frontier model safety.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/blog">Does Your LLM Know When It&#x27;s About to Be Wrong?</a></span> <button class="vote-btn" data-id="74810d2448" data-link="https://huggingface.co/blog" data-source="https://huggingface.co/blog" data-title="Does Your LLM Know When It&#x27;s About to Be Wrong?" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF community · ~2026-07-01 · 20 upvotes<span class="item-keywords"> · trustworthy</span></span><span class="item-desc">Community article exploring <strong>LLM uncertainty awareness</strong> — whether models can predict their own failure modes before generating incorrect outputs. Relevant to <strong>trustworthy AI</strong> and calibration research.</span></li>
+</ul>
+
+<div class="feedback" data-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="kunwoong" data-date="2026-07-04"><div class="feedback-row"><select class="fb-action"><option value="feedback">Feedback</option><option value="edit_keyword">Edit keyword</option><option value="edit_watchlist">Edit watchlist</option><option value="tune_interest">Tune interest</option></select><input class="fb-value" type="text" placeholder="e.g. Papers section was great / too many LLM items" maxlength="500"><button class="fb-submit">Send</button></div></div>
+
+</div>
+
+<script>
+(function(){
+  var dn=document.querySelector('.daily-news');if(!dn)return;
+  var url=dn.dataset.feedbackUrl,user=dn.dataset.user,date=dn.dataset.date;
+  if(!url||!user)return;
+  var proxy='https://daily-news-api.bullbum1126.workers.dev/';
+  var myVotes={};
+  fetch(proxy+'?action=votes&user='+user)
+    .then(function(r){return r.json()})
+    .then(function(d){
+      myVotes=d.my_votes||{};
+      Object.keys(myVotes).forEach(function(id){
+        var b=document.querySelector('.vote-btn[data-id="'+id+'"]');
+        if(b)b.classList.add('voted');
+      });
+    }).catch(function(){});
+  dn.addEventListener('click',function(e){
+    var btn=e.target.closest('.vote-btn');if(!btn)return;
+    var id=btn.dataset.id,link=btn.dataset.link,source=btn.dataset.source||'',title=btn.dataset.title;
+    var wasVoted=!!myVotes[id];
+    if(wasVoted){delete myVotes[id];btn.classList.remove('voted');}
+    else{myVotes[id]=1;btn.classList.add('voted');}
+    fetch(proxy,{method:'POST',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:wasVoted?'unvote':'upvote',
+        value:link,source:source,item_id:id,title:title})
+    }).catch(function(){});
+  });
+})();
+</script>
+
+
+<script>
+(function(){
+  var w=document.querySelector('.feedback');if(!w)return;
+  var url=w.dataset.url,user=w.dataset.user,date=w.dataset.date;
+  var sel=w.querySelector('.fb-action'),val=w.querySelector('.fb-value'),
+      sub=w.querySelector('.fb-submit');
+  var ph={feedback:'e.g. Papers section was great / too many LLM items',
+    edit_keyword:'e.g. add VLA / remove quantum computing',
+    edit_watchlist:'e.g. watch Qwen3.7 release at github.com/QwenLM / unwatch Orca Hand opensource release',
+    tune_interest:'e.g. more open-source hardware / not interested in simulation-only papers'};
+  sel.addEventListener('change',function(){val.placeholder=ph[sel.value]||'';});
+  sub.addEventListener('click',function(){
+    var v=val.value.trim();if(!v)return;
+    sub.disabled=true;sub.textContent='...';
+    fetch(url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:sel.value,value:v})
+    }).then(function(){
+      w.innerHTML='<p class="fb-thanks">Received — takes effect tomorrow.</p>';
+    }).catch(function(){
+      w.innerHTML='<p class="fb-thanks">Received — thanks!</p>';
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
