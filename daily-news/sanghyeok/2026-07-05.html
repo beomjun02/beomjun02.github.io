@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily News — 2026-07-05</title>
+<link rel="stylesheet" href="/stylesheet.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/earlyaccess/notosanskr.css">
+<style>
+.daily-news { max-width: 760px; margin: 2em auto; padding: 0 1.2em; }
+.daily-news h1 { font-size: 1.6em; margin-bottom: 0.5em; }
+.daily-news h2 { font-size: 1.15em; margin-top: 1.8em; border-bottom: 1px solid #ddd; padding-bottom: 0.3em; }
+.daily-news h3 { font-size: 1em; margin-top: 1em; }
+.daily-news ul { padding-left: 1.4em; }
+.daily-news li { margin-bottom: 1em; line-height: 1.5; }
+.daily-news .item-row { display: flex; align-items: center; gap: 0.4em; }
+.daily-news .item-title { font-weight: 500; flex: 1; min-width: 0; }
+.daily-news .item-meta { color: #888; font-size: 0.85em; display: block; margin-top: 0.15em; }
+.daily-news .item-desc { color: #555; font-size: 0.95em; display: block; margin-top: 0.25em; }
+.daily-news .item-keywords { color: #d4a017; }
+.daily-news .page-meta { color: #888; font-size: 0.85em; }
+.daily-news .user-banner { text-align: center; margin: 0 0 1.6em 0; line-height: 1.55; }
+.daily-news .user-handle { font-weight: 600; font-size: 1.15em; margin-bottom: 0.5em; }
+.daily-news .user-categories { color: #d4a017; font-size: 0.95em; font-weight: 600; margin-bottom: 0.5em; letter-spacing: 0.02em; }
+.daily-news .user-kws { color: #d4a017; font-size: 0.88em; line-height: 1.45; }
+.daily-news .archive { margin-top: 3em; border-top: 1px solid #ddd; padding-top: 1em; font-size: 0.9em; }
+.daily-news .archive ul { list-style: none; padding-left: 0; }
+.daily-news .archive li { margin-bottom: 0.3em; }
+.daily-news .archive-more { margin-top: 0.5em; }
+.daily-news .feedback { margin-top: 2.5em; border-top: 1px solid #ddd; padding-top: 1.2em; }
+.daily-news .feedback-row { display: flex; align-items: center; gap: 0.6em; flex-wrap: wrap; }
+.daily-news .fb-action { border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.4em; font-size: 0.88em; font-family: inherit; background: #fff; cursor: pointer; }
+.daily-news .fb-value { flex: 1; min-width: 160px; border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.6em; font-size: 0.9em; font-family: inherit; }
+.daily-news .fb-submit { background: #333; color: #fff; border: none; border-radius: 4px; padding: 0.4em 1em; font-size: 0.9em; font-family: inherit; cursor: pointer; }
+.daily-news .fb-submit:hover { background: #555; }
+.daily-news .fb-submit:disabled { background: #aaa; cursor: default; }
+.daily-news .fb-thanks { color: #888; font-size: 0.9em; }
+.daily-news .vote-btn { background: none; border: 1px solid #aaa; border-radius: 3px; padding: 0.3em 0.4em; cursor: pointer; color: #888; font-family: inherit; line-height: 0; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.daily-news .vote-btn .tri { display: block; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 8px solid currentColor; pointer-events: none; }
+@media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+.daily-news .vote-btn.voted { border-color: #d4a017; color: #d4a017; background: rgba(212,160,23,0.1); }
+@media (prefers-color-scheme: dark) {
+  .daily-news { color: #f0f0f0; }
+  .daily-news h1 { color: #f5f5f5; }
+  .daily-news h2 { color: #f0f0f0; border-bottom-color: #444; }
+  .daily-news .item-title a { color: #64b5f6; }
+  .daily-news .item-title a:hover { color: #f09228; }
+  .daily-news .item-desc { color: #ccc; }
+  .daily-news .item-meta { color: #aaa; }
+  .daily-news .page-meta { color: #aaa; }
+  .daily-news .archive { border-top-color: #444; }
+  .daily-news .archive a { color: #64b5f6; }
+  .daily-news .archive a:hover { color: #f09228; }
+  .daily-news .feedback { border-top-color: #444; }
+  .daily-news .fb-action { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-value { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-submit { background: #555; }
+  .daily-news .vote-btn { border-color: #888; color: #aaa; }
+  @media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+  .daily-news .vote-btn.voted { background: rgba(212,160,23,0.15); }
+}
+@media (max-width: 600px) {
+  .daily-news .vote-btn { padding: 0.25em 0.35em; }
+}
+</style>
+</head>
+<body>
+<div class="daily-news" data-feedback-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="sanghyeok" data-date="2026-07-05">
+<h1>Daily News — 2026-07-05</h1>
+<div class="user-banner"><div class="user-handle">Sanghyeok</div><div class="user-categories">Language · Robotics</div><div class="user-kws">Gui agent · on policy rl · LLM · Gui world model</div></div>
+<p class="page-meta">11 items · last 7 days · <a href="../">← all users</a> · <a href="list/">archive</a></p>
+
+
+<h2>Papers</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01490">Don&#x27;t Let Gains FADE: Breaking Down Policy Gradient Weights in RL</a></span> <button class="vote-btn" data-id="d8cdd5344f" data-link="https://arxiv.org/abs/2607.01490" data-source="https://arxiv.org/abs/2607.01490" data-title="Don&#x27;t Let Gains FADE: Breaking Down Policy Gradient Weights in RL" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.LG · 2026-07-05<span class="item-keywords"> · on policy rl</span></span><span class="item-desc">Presents a unifying framework decomposing RL advantages along sign and difficulty axes, revealing that imbalanced updates cause entropy or weight geometry collapse. Their method FADE reads training dynamics to auto-schedule gradient weights, reaching peak pass@1 20K steps earlier than the best static baseline at 7B scale on LiveCodeBench and AIME.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01763">Denser ≠ Better: Limits of On-Policy Self-Distillation for Continual Post-Training</a></span> <button class="vote-btn" data-id="7436fc3c63" data-link="https://arxiv.org/abs/2607.01763" data-source="https://arxiv.org/abs/2607.01763" data-title="Denser ≠ Better: Limits of On-Policy Self-Distillation for Continual Post-Training" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.LG · 2026-07-05<span class="item-keywords"> · on policy rl</span></span><span class="item-desc">Challenges the assumption that on-policy self-distillation stabilizes continual post-training. SDPO accelerates in-domain specialization but collapses in continual settings, while GRPO preserves prior capabilities better. Dense self-distillation amplifies formatting artifacts through a self-reinforcing teacher–student loop.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01465">Beyond Next-Token Prediction: An RLVR Proof of Concept for Tool-Use Agents on Atlassian Workflows</a></span> <button class="vote-btn" data-id="7a7f7e88e4" data-link="https://arxiv.org/abs/2607.01465" data-source="https://arxiv.org/abs/2607.01465" data-title="Beyond Next-Token Prediction: An RLVR Proof of Concept for Tool-Use Agents on Atlassian Workflows" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.AI · 2026-07-05<span class="item-keywords"> · on policy rl</span></span><span class="item-desc">Applies RLVR (RL with Verifiable Rewards) to enterprise API tool use on Jira and Confluence. Synthetic environments emit rewards from tool-call traces without live APIs; Qwen3-4B reward jumps from 0.35–0.92 to 0.95–1.00 post-RL. A practical step toward outcome-optimized small models for niche APIs.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2606.28436">Dockerless: Environment-Free Program Verifier for Coding Agents</a></span> <button class="vote-btn" data-id="deba689276" data-link="https://arxiv.org/abs/2606.28436" data-source="https://arxiv.org/abs/2606.28436" data-title="Dockerless: Environment-Free Program Verifier for Coding Agents" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF weekly · 2026-06-28</span><span class="item-desc">Replaces Docker-based test execution with an agentic patch verifier that judges correctness via repository exploration. Outperforms the strongest open-source verifier by 14.3 AUC points; when used for SFT filtering and RL rewards, achieves 62.0% resolve rate on SWE-bench Verified — matching environment-based post-training without any execution.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01237">Kara: Efficient Reasoning LLM Serving via Sliding-Window KV Cache Compression</a></span> <button class="vote-btn" data-id="096e56cce9" data-link="https://arxiv.org/abs/2607.01237" data-source="https://arxiv.org/abs/2607.01237" data-title="Kara: Efficient Reasoning LLM Serving via Sliding-Window KV Cache Compression" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CL · 2026-07-05<span class="item-keywords"> · LLM</span></span><span class="item-desc">Addresses the throughput bottleneck from long chain-of-thought KV caches. A sliding-window compressor scores recently generated context via bidirectional attention, and a Token2Chunk module expands selected pairs into variable-sized chunks. KvLLM (built on vLLM) reduces KV memory and improves output throughput consistently.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01538">Can Language Models Actually Retrieve In-Context? Drowning in Documents at Million Token Scale</a></span> <button class="vote-btn" data-id="6f9bf9835a" data-link="https://arxiv.org/abs/2607.01538" data-source="https://arxiv.org/abs/2607.01538" data-title="Can Language Models Actually Retrieve In-Context? Drowning in Documents at Million Token Scale" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CL · 2026-07-05<span class="item-keywords"> · LLM</span></span><span class="item-desc">Systematic study of in-context retrieval at million-token scale. Identifies an attention dilution effect where irrelevant documents overwhelm the softmax denominator. Their 0.6B BlockSearch retriever matches dense retrieval on MS MARCO and NQ while being 7x smaller, and achieves 3x higher scores on tasks requiring non-standard similarity.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01767">Repair the Amplifier, Not the Symptom: Stable World-Model Correction for Agent Rollouts</a></span> <button class="vote-btn" data-id="aceb2c341a" data-link="https://arxiv.org/abs/2607.01767" data-source="https://arxiv.org/abs/2607.01767" data-title="Repair the Amplifier, Not the Symptom: Stable World-Model Correction for Agent Rollouts" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.AI · 2026-07-05<span class="item-keywords"> · Gui world model</span></span><span class="item-desc">Proposes WM-SAR for repairing world-model planning graphs in-place rather than costly full replanning. Works backward from subgraph amplification to identify error-amplifying nodes and sends only the causal subgraph to the LLM, achieving near-whole-graph stabilization under realistic token budgets.</span></li>
+  <li><div class="item-row"><span class="item-title"><a href="https://huggingface.co/papers/2606.30626">DOPD: Dual On-policy Distillation</a></span> <button class="vote-btn" data-id="8202b7a526" data-link="https://huggingface.co/papers/2606.30626" data-source="https://huggingface.co/papers/2606.30626" data-title="DOPD: Dual On-policy Distillation" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF weekly · 2026-06-30<span class="item-keywords"> · on policy rl</span></span><span class="item-desc">Identifies &quot;privilege illusion&quot; in on-policy distillation where information asymmetry is conflated with the capability gap. Proposes advantage-aware dual distillation that dynamically routes token-level supervision between privileged teacher and student, consistently outperforming vanilla OPD across LLM and VLM settings.</span></li>
+  <li><div class="item-row"><span class="item-title"><a href="https://huggingface.co/papers/2606.30534">Orca: The World is in Your Mind</a></span> <button class="vote-btn" data-id="afe1def3f3" data-link="https://huggingface.co/papers/2606.30534" data-source="https://huggingface.co/papers/2606.30534" data-title="Orca: The World is in Your Mind" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF weekly · 2026-06-30<span class="item-keywords"> · Gui world model</span></span><span class="item-desc">General world foundation model that learns a unified world latent space via Next-State-Prediction, pre-trained on 125K hours of video and 160M event annotations. Supports text generation, image prediction, and embodied action through lightweight frozen-backbone decoders — stronger world latent yields stronger downstream readouts.</span></li>
+  <li><div class="item-row"><span class="item-title"><a href="https://huggingface.co/papers/2606.30616">Scaling the Horizon, Not the Parameters: Reaching Trillion-Parameter Performance with a 35B Agent</a></span> <button class="vote-btn" data-id="0cb1b5dc2c" data-link="https://huggingface.co/papers/2606.30616" data-source="https://huggingface.co/papers/2606.30616" data-title="Scaling the Horizon, Not the Parameters: Reaching Trillion-Parameter Performance with a 35B Agent" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF weekly · 2026-06-30<span class="item-keywords"> · on policy rl</span></span><span class="item-desc">Introduces Agents-A1, a 35B MoE model trained on 45K-token agentic trajectories via three-stage domain-routed on-policy distillation. Matches or beats trillion-parameter models (Kimi-K2.6, DeepSeek-V4-pro) on long-horizon benchmarks including SEAL-0 (56.4), IFBench (80.6), and FrontierScience-Olympiad (79.0).</span></li>
+  <li><div class="item-row"><span class="item-title"><a href="https://huggingface.co/papers/2606.28733">Agentic Abstention: Do Agents Know When to Stop Instead of Act?</a></span> <button class="vote-btn" data-id="72b7ab2b7d" data-link="https://huggingface.co/papers/2606.28733" data-source="https://huggingface.co/papers/2606.28733" data-title="Agentic Abstention: Do Agents Know When to Stop Instead of Act?" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF weekly · 2026-06-28<span class="item-keywords"> · LLM</span></span><span class="item-desc">Formalizes when LLM agents should stop acting under uncertainty across web, terminal, and QA tasks. Evaluates 13 agent systems on 28K+ tasks, finding larger models sometimes perform worse at timely abstention. Their CONVOLVE context engineering method boosts Llama-3.3-70B&#x27;s timely recall from 26.7 to 57.4 without parameter updates.</span></li>
+</ul>
+
+<div class="feedback" data-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="sanghyeok" data-date="2026-07-05"><div class="feedback-row"><select class="fb-action"><option value="feedback">Feedback</option><option value="edit_keyword">Edit keyword</option><option value="edit_watchlist">Edit watchlist</option><option value="tune_interest">Tune interest</option></select><input class="fb-value" type="text" placeholder="e.g. Papers section was great / too many LLM items" maxlength="500"><button class="fb-submit">Send</button></div></div>
+
+</div>
+
+<script>
+(function(){
+  var dn=document.querySelector('.daily-news');if(!dn)return;
+  var url=dn.dataset.feedbackUrl,user=dn.dataset.user,date=dn.dataset.date;
+  if(!url||!user)return;
+  var proxy='https://daily-news-api.bullbum1126.workers.dev/';
+  var myVotes={};
+  fetch(proxy+'?action=votes&user='+user)
+    .then(function(r){return r.json()})
+    .then(function(d){
+      myVotes=d.my_votes||{};
+      Object.keys(myVotes).forEach(function(id){
+        var b=document.querySelector('.vote-btn[data-id="'+id+'"]');
+        if(b)b.classList.add('voted');
+      });
+    }).catch(function(){});
+  dn.addEventListener('click',function(e){
+    var btn=e.target.closest('.vote-btn');if(!btn)return;
+    var id=btn.dataset.id,link=btn.dataset.link,source=btn.dataset.source||'',title=btn.dataset.title;
+    var wasVoted=!!myVotes[id];
+    if(wasVoted){delete myVotes[id];btn.classList.remove('voted');}
+    else{myVotes[id]=1;btn.classList.add('voted');}
+    fetch(proxy,{method:'POST',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:wasVoted?'unvote':'upvote',
+        value:link,source:source,item_id:id,title:title})
+    }).catch(function(){});
+  });
+})();
+</script>
+
+
+<script>
+(function(){
+  var w=document.querySelector('.feedback');if(!w)return;
+  var url=w.dataset.url,user=w.dataset.user,date=w.dataset.date;
+  var sel=w.querySelector('.fb-action'),val=w.querySelector('.fb-value'),
+      sub=w.querySelector('.fb-submit');
+  var ph={feedback:'e.g. Papers section was great / too many LLM items',
+    edit_keyword:'e.g. add VLA / remove quantum computing',
+    edit_watchlist:'e.g. watch Qwen3.7 release at github.com/QwenLM / unwatch Orca Hand opensource release',
+    tune_interest:'e.g. more open-source hardware / not interested in simulation-only papers'};
+  sel.addEventListener('change',function(){val.placeholder=ph[sel.value]||'';});
+  sub.addEventListener('click',function(){
+    var v=val.value.trim();if(!v)return;
+    sub.disabled=true;sub.textContent='...';
+    fetch(url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:sel.value,value:v})
+    }).then(function(){
+      w.innerHTML='<p class="fb-thanks">Received — takes effect tomorrow.</p>';
+    }).catch(function(){
+      w.innerHTML='<p class="fb-thanks">Received — thanks!</p>';
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
