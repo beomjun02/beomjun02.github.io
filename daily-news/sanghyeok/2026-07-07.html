@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily News — 2026-07-07</title>
+<link rel="stylesheet" href="/stylesheet.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/earlyaccess/notosanskr.css">
+<style>
+.daily-news { max-width: 760px; margin: 2em auto; padding: 0 1.2em; }
+.daily-news h1 { font-size: 1.6em; margin-bottom: 0.5em; }
+.daily-news h2 { font-size: 1.15em; margin-top: 1.8em; border-bottom: 1px solid #ddd; padding-bottom: 0.3em; }
+.daily-news h3 { font-size: 1em; margin-top: 1em; }
+.daily-news ul { padding-left: 1.4em; }
+.daily-news li { margin-bottom: 1em; line-height: 1.5; }
+.daily-news .item-row { display: flex; align-items: center; gap: 0.4em; }
+.daily-news .item-title { font-weight: 500; flex: 1; min-width: 0; }
+.daily-news .item-meta { color: #888; font-size: 0.85em; display: block; margin-top: 0.15em; }
+.daily-news .item-desc { color: #555; font-size: 0.95em; display: block; margin-top: 0.25em; }
+.daily-news .item-keywords { color: #d4a017; }
+.daily-news .page-meta { color: #888; font-size: 0.85em; }
+.daily-news .user-banner { text-align: center; margin: 0 0 1.6em 0; line-height: 1.55; }
+.daily-news .user-handle { font-weight: 600; font-size: 1.15em; margin-bottom: 0.5em; }
+.daily-news .user-categories { color: #d4a017; font-size: 0.95em; font-weight: 600; margin-bottom: 0.5em; letter-spacing: 0.02em; }
+.daily-news .user-kws { color: #d4a017; font-size: 0.88em; line-height: 1.45; }
+.daily-news .archive { margin-top: 3em; border-top: 1px solid #ddd; padding-top: 1em; font-size: 0.9em; }
+.daily-news .archive ul { list-style: none; padding-left: 0; }
+.daily-news .archive li { margin-bottom: 0.3em; }
+.daily-news .archive-more { margin-top: 0.5em; }
+.daily-news .feedback { margin-top: 2.5em; border-top: 1px solid #ddd; padding-top: 1.2em; }
+.daily-news .feedback-row { display: flex; align-items: center; gap: 0.6em; flex-wrap: wrap; }
+.daily-news .fb-action { border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.4em; font-size: 0.88em; font-family: inherit; background: #fff; cursor: pointer; }
+.daily-news .fb-value { flex: 1; min-width: 160px; border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.6em; font-size: 0.9em; font-family: inherit; }
+.daily-news .fb-submit { background: #333; color: #fff; border: none; border-radius: 4px; padding: 0.4em 1em; font-size: 0.9em; font-family: inherit; cursor: pointer; }
+.daily-news .fb-submit:hover { background: #555; }
+.daily-news .fb-submit:disabled { background: #aaa; cursor: default; }
+.daily-news .fb-thanks { color: #888; font-size: 0.9em; }
+.daily-news .vote-btn { background: none; border: 1px solid #aaa; border-radius: 3px; padding: 0.3em 0.4em; cursor: pointer; color: #888; font-family: inherit; line-height: 0; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.daily-news .vote-btn .tri { display: block; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 8px solid currentColor; pointer-events: none; }
+@media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+.daily-news .vote-btn.voted { border-color: #d4a017; color: #d4a017; background: rgba(212,160,23,0.1); }
+@media (prefers-color-scheme: dark) {
+  .daily-news { color: #f0f0f0; }
+  .daily-news h1 { color: #f5f5f5; }
+  .daily-news h2 { color: #f0f0f0; border-bottom-color: #444; }
+  .daily-news .item-title a { color: #64b5f6; }
+  .daily-news .item-title a:hover { color: #f09228; }
+  .daily-news .item-desc { color: #ccc; }
+  .daily-news .item-meta { color: #aaa; }
+  .daily-news .page-meta { color: #aaa; }
+  .daily-news .archive { border-top-color: #444; }
+  .daily-news .archive a { color: #64b5f6; }
+  .daily-news .archive a:hover { color: #f09228; }
+  .daily-news .feedback { border-top-color: #444; }
+  .daily-news .fb-action { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-value { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-submit { background: #555; }
+  .daily-news .vote-btn { border-color: #888; color: #aaa; }
+  @media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+  .daily-news .vote-btn.voted { background: rgba(212,160,23,0.15); }
+}
+@media (max-width: 600px) {
+  .daily-news .vote-btn { padding: 0.25em 0.35em; }
+}
+</style>
+</head>
+<body>
+<div class="daily-news" data-feedback-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="sanghyeok" data-date="2026-07-07">
+<h1>Daily News — 2026-07-07</h1>
+<div class="user-banner"><div class="user-handle">Sanghyeok</div><div class="user-categories">Language · Robotics</div><div class="user-kws">Gui agent · LLM · Gui world model · worldmodel</div></div>
+<p class="page-meta">10 items · last 7 days · <a href="../">← all users</a> · <a href="list/">archive</a></p>
+
+
+<h2>Papers</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01938">PhysMani: Physics-principled 3D World Model for Dynamic Object Manipulation</a></span> <button class="vote-btn" data-id="63ad536e34" data-link="https://arxiv.org/abs/2607.01938" data-source="https://arxiv.org/abs/2607.01938" data-title="PhysMani: Physics-principled 3D World Model for Dynamic Object Manipulation" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-07<span class="item-keywords"> · worldmodel</span></span><span class="item-desc">Couples a physics-principled 3D Gaussian world model with a future-aware action policy. The world model learns a divergence-free Gaussian velocity field via online optimization for physically grounded future dynamics prediction. Introduces PhysMani-Bench (16 dynamic manipulation tasks) and demonstrates superior success rates over baselines in both simulation and real-robot experiments.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.02431">WorldSample: Closed-loop Real-robot RL with World Modelling</a></span> <button class="vote-btn" data-id="acce085a43" data-link="https://arxiv.org/abs/2607.02431" data-source="https://arxiv.org/abs/2607.02431" data-title="WorldSample: Closed-loop Real-robot RL with World Modelling" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-07<span class="item-keywords"> · worldmodel</span></span><span class="item-desc">A physically grounded data augmentation framework for real-robot RL that closes a real-synthetic loop between physical rollouts and a post-trained world model. Policy-Paced Learning regulates sample selection and scheduling to balance useful augmentation against value overestimation. Improves policy success rate by 28% while reducing training steps by 59%.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.02195">Bridge-WA: Predicting Where and How the World Changes for Robotic Action</a></span> <button class="vote-btn" data-id="761df4667e" data-link="https://arxiv.org/abs/2607.02195" data-source="https://arxiv.org/abs/2607.02195" data-title="Bridge-WA: Predicting Where and How the World Changes for Robotic Action" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-07<span class="item-keywords"> · worldmodel</span></span><span class="item-desc">A lightweight world-action framework that distills a frozen future-change teacher into three compact priors — future tokens, change maps, and motion-flow maps. By focusing action generation on where and how the scene will change, it suppresses nuisance appearance factors, yielding clear gains under out-of-distribution visual shifts across VLABench, RoboTwin2.0, LIBERO-Plus, and real-robot evaluations.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.02503">VT-WAM: Visual-Tactile World Action Model for Contact-Rich Manipulation</a></span> <button class="vote-btn" data-id="40b117db6a" data-link="https://arxiv.org/abs/2607.02503" data-source="https://arxiv.org/abs/2607.02503" data-title="VT-WAM: Visual-Tactile World Action Model for Contact-Rich Manipulation" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-07<span class="item-keywords"> · worldmodel</span></span><span class="item-desc">Jointly learns future visual prediction, tactile deformation prediction, and action prediction within a unified flow matching framework. Introduces asymmetric Mixture-of-Transformers attention and contact-gated guidance to steer action queries toward tactile evidence during contact phases. Achieves 71.67% average success across six real-world contact-rich tasks, outperforming Fast-WAM by 26.67%.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.02403">ACID: Action Consistency via Inverse Dynamics for Planning with World Models</a></span> <button class="vote-btn" data-id="547f366357" data-link="https://arxiv.org/abs/2607.02403" data-source="https://arxiv.org/abs/2607.02403" data-title="ACID: Action Consistency via Inverse Dynamics for Planning with World Models" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-07<span class="item-keywords"> · worldmodel</span></span><span class="item-desc">Introduces cycle action consistency into decision-time planning: the action inferred backward from a predicted transition by an inverse dynamics model should recover the originally conditioned action. A scale-invariant adaptive weight folds this per-step residual into the planning cost. Consistently improves planning across four world models and six tasks spanning rigid/deformable manipulation, articulated control, and visual navigation.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.01804">VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon</a></span> <button class="vote-btn" data-id="a34386c54e" data-link="https://arxiv.org/abs/2607.01804" data-source="https://arxiv.org/abs/2607.01804" data-title="VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-07</span><span class="item-desc">Addresses the blindly-execute problem in action-chunked VLA policies without modifying backbone weights. A lightweight Latent-space Vision Monitor continuously compares predicted and actual visual feature evolution, triggering corrective replanning via Online Gradient Guidance when deviations persist. Naturally induces an event-triggered adaptive action horizon, substantially improving robustness in long-horizon, contact-rich tasks.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.02466">TAP: Task-Agnostic Pretraining for VLAs</a></span> <button class="vote-btn" data-id="7abec9b0d7" data-link="https://arxiv.org/abs/2607.02466" data-source="https://arxiv.org/abs/2607.02466" data-title="TAP: Task-Agnostic Pretraining for VLAs" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-07</span><span class="item-desc">Argues that acquiring physical competence (how to move) and semantic alignment (what to do) should be decoupled — only the latter requires language supervision. TAP first learns motor priors from cheap, unlabeled interaction data via self-supervised inverse dynamics, then grounds them in language with minimal expert data. Matches models trained on 1M+ expert trajectories using orders of magnitude less labeled data, with a 10% absolute gain over standard behavior cloning.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.02501">Embodied.cpp: A Portable Inference Runtime for VLA and World-Action Models</a></span> <button class="vote-btn" data-id="84897e44d2" data-link="https://arxiv.org/abs/2607.02501" data-source="https://arxiv.org/abs/2607.02501" data-title="Embodied.cpp: A Portable Inference Runtime for VLA and World-Action Models" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-07</span><span class="item-desc">A C++ inference runtime enabling deployment of VLA and world-action models across heterogeneous edge devices. Organized into five layers (input adapters, sequence builders, backbone execution, head plugins, deployment adapters), it provides multi-rate execution and latency-first batch-1 inference. Achieves 100% and 91% task success on HY-VLA and pi0.5 respectively in closed-loop execution.</span></li>
+  <li><div class="item-row"><span class="item-title"><a href="https://huggingface.co/papers/2606.30534">Orca: The World is in Your Mind</a></span> <button class="vote-btn" data-id="afe1def3f3" data-link="https://huggingface.co/papers/2606.30534" data-source="https://huggingface.co/papers/2606.30534" data-title="Orca: The World is in Your Mind" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF papers · 2026-07-02<span class="item-keywords"> · worldmodel</span></span><span class="item-desc">General world foundation model that learns a unified world latent space via Next-State-Prediction, pre-trained on 125K hours of video and 160M event annotations. Supports text generation, image prediction, and embodied action through lightweight frozen-backbone decoders — stronger world latent yields stronger downstream readouts.</span></li>
+  <li><div class="item-row"><span class="item-title"><a href="https://arxiv.org/abs/2607.01531">OPINE-World: Programmatic World Modeling with Ontology-error-Prioritized Interactive Exploration</a></span> <button class="vote-btn" data-id="54774d89d6" data-link="https://arxiv.org/abs/2607.01531" data-source="https://arxiv.org/abs/2607.01531" data-title="OPINE-World: Programmatic World Modeling with Ontology-error-Prioritized Interactive Exploration" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.AI · 2026-07-04<span class="item-keywords"> · LLM</span></span><span class="item-desc">Addresses the gap between data-hungry neural world models and brittle program-synthesized ones. Uses LLMs to write world-model source code refined through counterexample-guided inductive synthesis (CEGIS), extended to pixel-rendered environments with an ontology-error-prioritized exploration strategy. Produces transferable, interpretable world models that are data-efficient.</span></li>
+</ul>
+
+<div class="feedback" data-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="sanghyeok" data-date="2026-07-07"><div class="feedback-row"><select class="fb-action"><option value="feedback">Feedback</option><option value="edit_keyword">Edit keyword</option><option value="edit_watchlist">Edit watchlist</option><option value="tune_interest">Tune interest</option></select><input class="fb-value" type="text" placeholder="e.g. Papers section was great / too many LLM items" maxlength="500"><button class="fb-submit">Send</button></div></div>
+
+</div>
+
+<script>
+(function(){
+  var dn=document.querySelector('.daily-news');if(!dn)return;
+  var url=dn.dataset.feedbackUrl,user=dn.dataset.user,date=dn.dataset.date;
+  if(!url||!user)return;
+  var proxy='https://daily-news-api.bullbum1126.workers.dev/';
+  var myVotes={};
+  fetch(proxy+'?action=votes&user='+user)
+    .then(function(r){return r.json()})
+    .then(function(d){
+      myVotes=d.my_votes||{};
+      Object.keys(myVotes).forEach(function(id){
+        var b=document.querySelector('.vote-btn[data-id="'+id+'"]');
+        if(b)b.classList.add('voted');
+      });
+    }).catch(function(){});
+  dn.addEventListener('click',function(e){
+    var btn=e.target.closest('.vote-btn');if(!btn)return;
+    var id=btn.dataset.id,link=btn.dataset.link,source=btn.dataset.source||'',title=btn.dataset.title;
+    var wasVoted=!!myVotes[id];
+    if(wasVoted){delete myVotes[id];btn.classList.remove('voted');}
+    else{myVotes[id]=1;btn.classList.add('voted');}
+    fetch(proxy,{method:'POST',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:wasVoted?'unvote':'upvote',
+        value:link,source:source,item_id:id,title:title})
+    }).catch(function(){});
+  });
+})();
+</script>
+
+
+<script>
+(function(){
+  var w=document.querySelector('.feedback');if(!w)return;
+  var url=w.dataset.url,user=w.dataset.user,date=w.dataset.date;
+  var sel=w.querySelector('.fb-action'),val=w.querySelector('.fb-value'),
+      sub=w.querySelector('.fb-submit');
+  var ph={feedback:'e.g. Papers section was great / too many LLM items',
+    edit_keyword:'e.g. add VLA / remove quantum computing',
+    edit_watchlist:'e.g. watch Qwen3.7 release at github.com/QwenLM / unwatch Orca Hand opensource release',
+    tune_interest:'e.g. more open-source hardware / not interested in simulation-only papers'};
+  sel.addEventListener('change',function(){val.placeholder=ph[sel.value]||'';});
+  sub.addEventListener('click',function(){
+    var v=val.value.trim();if(!v)return;
+    sub.disabled=true;sub.textContent='...';
+    fetch(url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:sel.value,value:v})
+    }).then(function(){
+      w.innerHTML='<p class="fb-thanks">Received — takes effect tomorrow.</p>';
+    }).catch(function(){
+      w.innerHTML='<p class="fb-thanks">Received — thanks!</p>';
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
