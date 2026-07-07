@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily News — 2026-07-08</title>
+<link rel="stylesheet" href="/stylesheet.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/earlyaccess/notosanskr.css">
+<style>
+.daily-news { max-width: 760px; margin: 2em auto; padding: 0 1.2em; }
+.daily-news h1 { font-size: 1.6em; margin-bottom: 0.5em; }
+.daily-news h2 { font-size: 1.15em; margin-top: 1.8em; border-bottom: 1px solid #ddd; padding-bottom: 0.3em; }
+.daily-news h3 { font-size: 1em; margin-top: 1em; }
+.daily-news ul { padding-left: 1.4em; }
+.daily-news li { margin-bottom: 1em; line-height: 1.5; }
+.daily-news .item-row { display: flex; align-items: center; gap: 0.4em; }
+.daily-news .item-title { font-weight: 500; flex: 1; min-width: 0; }
+.daily-news .item-meta { color: #888; font-size: 0.85em; display: block; margin-top: 0.15em; }
+.daily-news .item-desc { color: #555; font-size: 0.95em; display: block; margin-top: 0.25em; }
+.daily-news .item-keywords { color: #d4a017; }
+.daily-news .page-meta { color: #888; font-size: 0.85em; }
+.daily-news .user-banner { text-align: center; margin: 0 0 1.6em 0; line-height: 1.55; }
+.daily-news .user-handle { font-weight: 600; font-size: 1.15em; margin-bottom: 0.5em; }
+.daily-news .user-categories { color: #d4a017; font-size: 0.95em; font-weight: 600; margin-bottom: 0.5em; letter-spacing: 0.02em; }
+.daily-news .user-kws { color: #d4a017; font-size: 0.88em; line-height: 1.45; }
+.daily-news .archive { margin-top: 3em; border-top: 1px solid #ddd; padding-top: 1em; font-size: 0.9em; }
+.daily-news .archive ul { list-style: none; padding-left: 0; }
+.daily-news .archive li { margin-bottom: 0.3em; }
+.daily-news .archive-more { margin-top: 0.5em; }
+.daily-news .feedback { margin-top: 2.5em; border-top: 1px solid #ddd; padding-top: 1.2em; }
+.daily-news .feedback-row { display: flex; align-items: center; gap: 0.6em; flex-wrap: wrap; }
+.daily-news .fb-action { border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.4em; font-size: 0.88em; font-family: inherit; background: #fff; cursor: pointer; }
+.daily-news .fb-value { flex: 1; min-width: 160px; border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.6em; font-size: 0.9em; font-family: inherit; }
+.daily-news .fb-submit { background: #333; color: #fff; border: none; border-radius: 4px; padding: 0.4em 1em; font-size: 0.9em; font-family: inherit; cursor: pointer; }
+.daily-news .fb-submit:hover { background: #555; }
+.daily-news .fb-submit:disabled { background: #aaa; cursor: default; }
+.daily-news .fb-thanks { color: #888; font-size: 0.9em; }
+.daily-news .vote-btn { background: none; border: 1px solid #aaa; border-radius: 3px; padding: 0.3em 0.4em; cursor: pointer; color: #888; font-family: inherit; line-height: 0; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.daily-news .vote-btn .tri { display: block; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 8px solid currentColor; pointer-events: none; }
+@media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+.daily-news .vote-btn.voted { border-color: #d4a017; color: #d4a017; background: rgba(212,160,23,0.1); }
+@media (prefers-color-scheme: dark) {
+  .daily-news { color: #f0f0f0; }
+  .daily-news h1 { color: #f5f5f5; }
+  .daily-news h2 { color: #f0f0f0; border-bottom-color: #444; }
+  .daily-news .item-title a { color: #64b5f6; }
+  .daily-news .item-title a:hover { color: #f09228; }
+  .daily-news .item-desc { color: #ccc; }
+  .daily-news .item-meta { color: #aaa; }
+  .daily-news .page-meta { color: #aaa; }
+  .daily-news .archive { border-top-color: #444; }
+  .daily-news .archive a { color: #64b5f6; }
+  .daily-news .archive a:hover { color: #f09228; }
+  .daily-news .feedback { border-top-color: #444; }
+  .daily-news .fb-action { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-value { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-submit { background: #555; }
+  .daily-news .vote-btn { border-color: #888; color: #aaa; }
+  @media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+  .daily-news .vote-btn.voted { background: rgba(212,160,23,0.15); }
+}
+@media (max-width: 600px) {
+  .daily-news .vote-btn { padding: 0.25em 0.35em; }
+}
+</style>
+</head>
+<body>
+<div class="daily-news" data-feedback-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="daewon" data-date="2026-07-08">
+<h1>Daily News — 2026-07-08</h1>
+<div class="user-banner"><div class="user-handle">Daewon</div><div class="user-categories">Language · Robotics</div><div class="user-kws">agent · efficient inference · efficient training · token cost · speculative decoding · kv cache compression · sLM · elastic training · routing · efficiency · reasoning</div></div>
+<p class="page-meta">13 items · last 7 days · <a href="../">← all users</a> · <a href="list/">archive</a></p>
+<h2>News</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title"><a href="https://x.com/Etched/status/2071972062202343590">Etched comes out of stealth: custom inference ASIC with $1B+ in contracts</a></span> <button class="vote-btn" data-id="3f8ea1d7d5" data-link="https://x.com/Etched/status/2071972062202343590" data-source="https://x.com/Etched/status/2071972062202343590" data-title="Etched comes out of stealth: custom inference ASIC with $1B+ in contracts" title="upvote"><span class="tri"></span></button></div><span class="item-meta">@Etched · 2026-07-01<span class="item-keywords"> · efficient inference</span></span><span class="item-desc">Etched revealed its purpose-built inference chip after a successful A0 tapeout, $800M raised, and over $1B in customer contracts. Early benchmarks show SOTA throughput, latency, and power efficiency on inference workloads. Tri Dao notes the 2-year design-to-silicon timeline could bring inference cost down 10x.</span></li>
+  <li><div class="item-row"><span class="item-title"><a href="https://x.com/vipulved/status/2072321276094673083">Together AI raises $800M Series C at $8.3B valuation</a></span> <button class="vote-btn" data-id="459042a428" data-link="https://x.com/vipulved/status/2072321276094673083" data-source="https://x.com/vipulved/status/2072321276094673083" data-title="Together AI raises $800M Series C at $8.3B valuation" title="upvote"><span class="tri"></span></button></div><span class="item-meta">@vipulved · 2026-07-03<span class="item-keywords"> · efficient inference</span></span><span class="item-desc">Together Compute secured $800M to build what it calls the world&#x27;s most efficient platform for generative AI. Tri Dao notes they&#x27;re now serving 400T tokens per month, signaling massive and growing demand for open-model inference infrastructure.</span></li>
+</ul>
+<h2>Releases</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.02770">Gemma 4 Technical Report</a></span> <button class="vote-btn" data-id="7ee2b905c2" data-link="https://arxiv.org/abs/2607.02770" data-source="https://arxiv.org/abs/2607.02770" data-title="Gemma 4 Technical Report" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CL · 2026-07-07<span class="item-keywords"> · sLM · efficient inference</span></span><span class="item-desc">Google&#x27;s new open-weight multimodal model family spanning dense and MoE architectures from 2.3B to 31B parameters, with a unified encoder-free 12B variant and integrated thinking mode. Rivals larger frontier models on STEM, multimodal, and long-context benchmarks while improving inference speed and memory efficiency.</span></li>
+  <li><div class="item-row"><span class="item-title"><a href="https://x.com/Alibaba_Qwen/status/2069720365442719867">Qwen-AgentWorld-35B-A3B: language world model for general agents</a></span> <button class="vote-btn" data-id="306199d825" data-link="https://x.com/Alibaba_Qwen/status/2069720365442719867" data-source="https://x.com/Alibaba_Qwen/status/2069720365442719867" data-title="Qwen-AgentWorld-35B-A3B: language world model for general agents" title="upvote"><span class="tri"></span></button></div><span class="item-meta">@Alibaba_Qwen · 2026-06-27<span class="item-keywords"> · agent</span></span><span class="item-desc">Open-source MoE model (35B total, 3B active, 256K context) that treats environment modeling as the training objective from day one. Simulates 7 agent environments (MCP, Search, Terminal, SWE, Web, OS, Android) within a single model, with gains across 7 benchmarks including 3 entirely unseen during training. Accompanied by AgentWorldBench.</span></li>
+</ul>
+<h2>Papers</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.02893">Variable Bit-width Quantization: Learning Per-Group Precision for &quot;Bigger-but-Smaller&quot; Language Models</a></span> <button class="vote-btn" data-id="1530dc51d2" data-link="https://arxiv.org/abs/2607.02893" data-source="https://arxiv.org/abs/2607.02893" data-title="Variable Bit-width Quantization: Learning Per-Group Precision for &quot;Bigger-but-Smaller&quot; Language Models" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.LG · 2026-07-07<span class="item-keywords"> · efficient inference</span></span><span class="item-desc">Each group of 64 weights learns its own bit-width from {1, 2, 4, 8} via Gumbel-Softmax, discovering strongly heterogeneous precision allocations within projection types. A 1.46B model at 1.82 mean bits matches a 593M FP16 control at 3.7x less storage; quality-per-byte is 3.9–8.4x more efficient than FP16.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.02980">HiLS: Hierarchical Sparse Attention Done Right</a></span> <button class="vote-btn" data-id="bb9c88a702" data-link="https://arxiv.org/abs/2607.02980" data-source="https://arxiv.org/abs/2607.02980" data-title="HiLS: Hierarchical Sparse Attention Done Right" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CL · 2026-07-07<span class="item-keywords"> · kv cache compression</span></span><span class="item-desc">End-to-end learned chunk-wise sparse attention that factorizes retrieval and fusion hierarchically, optimizing chunk selection directly under the LM loss. Matches or exceeds full attention in-domain while extrapolating over 64x the training context length with 90% retrieval accuracy.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.03948">Online Linear Programming for Multi-Objective Routing in LLM Serving</a></span> <button class="vote-btn" data-id="5759a16f13" data-link="https://arxiv.org/abs/2607.03948" data-source="https://arxiv.org/abs/2607.03948" data-title="Online Linear Programming for Multi-Objective Routing in LLM Serving" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.AI · 2026-07-07<span class="item-keywords"> · routing</span></span><span class="item-desc">Formulates LLM request routing as online LP with interpretable SLO-weighted rewards under batch-size and KV-cache constraints. A bid-price control policy with warm-started projected dual updates delivers substantial improvements over heuristic baselines across latency, TTFT, throughput, and tail performance.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.03057">LACE-SVD: Loss-Aware SVD with Cumulative Error Correction for LLM Compression</a></span> <button class="vote-btn" data-id="aeadb0a1e8" data-link="https://arxiv.org/abs/2607.03057" data-source="https://arxiv.org/abs/2607.03057" data-title="LACE-SVD: Loss-Aware SVD with Cumulative Error Correction for LLM Compression" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.LG · 2026-07-07<span class="item-keywords"> · efficient inference</span></span><span class="item-desc">Allocates SVD rank budgets by estimating each layer&#x27;s loss sensitivity, then corrects cumulative error propagation through the residual stream with closed-form updates. At compression ratio 0.6, LLaMA-7B achieves WikiText-2 PPL 32.57 vs. 46.18 for the prior SOTA (Dobi-SVD).</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.03726">SelfMem: Self-Optimizing Memory for AI Agents</a></span> <button class="vote-btn" data-id="8faa5e2de0" data-link="https://arxiv.org/abs/2607.03726" data-source="https://arxiv.org/abs/2607.03726" data-title="SelfMem: Self-Optimizing Memory for AI Agents" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CL · 2026-07-07<span class="item-keywords"> · agent</span></span><span class="item-desc">Instead of fixed memory strategies, SelfMem provides memory tools and feedback signals that let agents explore and refine their own memory approach. Outperforms all retrieval, compression, and agent-memory baselines on BEAM by 48.7% at 100K tokens and 41.9% at 1M tokens.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.02807">SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery</a></span> <button class="vote-btn" data-id="583b5aa857" data-link="https://arxiv.org/abs/2607.02807" data-source="https://arxiv.org/abs/2607.02807" data-title="SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.AI · 2026-07-07<span class="item-keywords"> · agent</span></span><span class="item-desc">A Shepherd Agent steers a population of Search Agents across separate git branches to prevent convergence onto a single approach. Discovers better or comparable solutions to SOTA LLM-guided evolution on 13/15 open-ended optimization tasks via orchestrator-guided adaptive parallelism.</span></li>
+  <li><div class="item-row"><span class="item-title"><a href="https://arxiv.org/abs/2606.31315">BlockPilot: Instance-Adaptive Policy Learning for Diffusion-based Speculative Decoding</a></span> <button class="vote-btn" data-id="9c47e5a6ef" data-link="https://arxiv.org/abs/2606.31315" data-source="https://arxiv.org/abs/2606.31315" data-title="BlockPilot: Instance-Adaptive Policy Learning for Diffusion-based Speculative Decoding" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv · 2026-07-02<span class="item-keywords"> · speculative decoding</span></span><span class="item-desc">Learns per-instance denoising schedules for diffusion-based speculative decoding, adapting the number of diffusion steps and block size to each query. Generates multiple candidate tokens simultaneously, enabling lossless acceleration beyond standard autoregressive drafting.</span></li>
+  <li><div class="item-row"><span class="item-title"><a href="https://arxiv.org/abs/2606.31145">SeKV: Resolution-Adaptive KV Cache with Hierarchical Semantic Memory</a></span> <button class="vote-btn" data-id="a88b458ac3" data-link="https://arxiv.org/abs/2606.31145" data-source="https://arxiv.org/abs/2606.31145" data-title="SeKV: Resolution-Adaptive KV Cache with Hierarchical Semantic Memory" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv · 2026-07-02<span class="item-keywords"> · kv cache compression</span></span><span class="item-desc">Addresses the linear memory bottleneck of KV caches by organizing them into a hierarchical semantic structure with resolution-adaptive compression. Keeps full GPU caching feasible for long contexts without the sharp accuracy drops of uniform eviction methods.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.03502">Reading Between the Dots: Decoding Hidden Computation across Filler Tokens</a></span> <button class="vote-btn" data-id="2b34a52704" data-link="https://arxiv.org/abs/2607.03502" data-source="https://arxiv.org/abs/2607.03502" data-title="Reading Between the Dots: Decoding Hidden Computation across Filler Tokens" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CL · 2026-07-07<span class="item-keywords"> · reasoning</span></span><span class="item-desc">Frontier LLMs perform structured multi-step reasoning over content-free filler tokens (dots, counting sequences) with no visible chain-of-thought. An unsupervised decoding pipeline recovers intermediate values from hidden states with 80–95% accuracy, showing that hidden computation is directly readable from the residual stream.</span></li>
+</ul>
+
+<div class="feedback" data-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="daewon" data-date="2026-07-08"><div class="feedback-row"><select class="fb-action"><option value="feedback">Feedback</option><option value="edit_keyword">Edit keyword</option><option value="edit_watchlist">Edit watchlist</option><option value="tune_interest">Tune interest</option></select><input class="fb-value" type="text" placeholder="e.g. Papers section was great / too many LLM items" maxlength="500"><button class="fb-submit">Send</button></div></div>
+
+</div>
+
+<script>
+(function(){
+  var dn=document.querySelector('.daily-news');if(!dn)return;
+  var url=dn.dataset.feedbackUrl,user=dn.dataset.user,date=dn.dataset.date;
+  if(!url||!user)return;
+  var proxy='https://daily-news-api.bullbum1126.workers.dev/';
+  var myVotes={};
+  fetch(proxy+'?action=votes&user='+user)
+    .then(function(r){return r.json()})
+    .then(function(d){
+      myVotes=d.my_votes||{};
+      Object.keys(myVotes).forEach(function(id){
+        var b=document.querySelector('.vote-btn[data-id="'+id+'"]');
+        if(b)b.classList.add('voted');
+      });
+    }).catch(function(){});
+  dn.addEventListener('click',function(e){
+    var btn=e.target.closest('.vote-btn');if(!btn)return;
+    var id=btn.dataset.id,link=btn.dataset.link,source=btn.dataset.source||'',title=btn.dataset.title;
+    var wasVoted=!!myVotes[id];
+    if(wasVoted){delete myVotes[id];btn.classList.remove('voted');}
+    else{myVotes[id]=1;btn.classList.add('voted');}
+    fetch(proxy,{method:'POST',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:wasVoted?'unvote':'upvote',
+        value:link,source:source,item_id:id,title:title})
+    }).catch(function(){});
+  });
+})();
+</script>
+
+
+<script>
+(function(){
+  var w=document.querySelector('.feedback');if(!w)return;
+  var url=w.dataset.url,user=w.dataset.user,date=w.dataset.date;
+  var sel=w.querySelector('.fb-action'),val=w.querySelector('.fb-value'),
+      sub=w.querySelector('.fb-submit');
+  var ph={feedback:'e.g. Papers section was great / too many LLM items',
+    edit_keyword:'e.g. add VLA / remove quantum computing',
+    edit_watchlist:'e.g. watch Qwen3.7 release at github.com/QwenLM / unwatch Orca Hand opensource release',
+    tune_interest:'e.g. more open-source hardware / not interested in simulation-only papers'};
+  sel.addEventListener('change',function(){val.placeholder=ph[sel.value]||'';});
+  sub.addEventListener('click',function(){
+    var v=val.value.trim();if(!v)return;
+    sub.disabled=true;sub.textContent='...';
+    fetch(url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:sel.value,value:v})
+    }).then(function(){
+      w.innerHTML='<p class="fb-thanks">Received — takes effect tomorrow.</p>';
+    }).catch(function(){
+      w.innerHTML='<p class="fb-thanks">Received — thanks!</p>';
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
