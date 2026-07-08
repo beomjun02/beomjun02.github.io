@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily News — 2026-07-09</title>
+<link rel="stylesheet" href="/stylesheet.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/earlyaccess/notosanskr.css">
+<style>
+.daily-news { max-width: 760px; margin: 2em auto; padding: 0 1.2em; }
+.daily-news h1 { font-size: 1.6em; margin-bottom: 0.5em; }
+.daily-news h2 { font-size: 1.15em; margin-top: 1.8em; border-bottom: 1px solid #ddd; padding-bottom: 0.3em; }
+.daily-news h3 { font-size: 1em; margin-top: 1em; }
+.daily-news ul { padding-left: 1.4em; }
+.daily-news li { margin-bottom: 1em; line-height: 1.5; }
+.daily-news .item-row { display: flex; align-items: center; gap: 0.4em; }
+.daily-news .item-title { font-weight: 500; flex: 1; min-width: 0; }
+.daily-news .item-meta { color: #888; font-size: 0.85em; display: block; margin-top: 0.15em; }
+.daily-news .item-desc { color: #555; font-size: 0.95em; display: block; margin-top: 0.25em; }
+.daily-news .item-keywords { color: #d4a017; }
+.daily-news .page-meta { color: #888; font-size: 0.85em; }
+.daily-news .user-banner { text-align: center; margin: 0 0 1.6em 0; line-height: 1.55; }
+.daily-news .user-handle { font-weight: 600; font-size: 1.15em; margin-bottom: 0.5em; }
+.daily-news .user-categories { color: #d4a017; font-size: 0.95em; font-weight: 600; margin-bottom: 0.5em; letter-spacing: 0.02em; }
+.daily-news .user-kws { color: #d4a017; font-size: 0.88em; line-height: 1.45; }
+.daily-news .archive { margin-top: 3em; border-top: 1px solid #ddd; padding-top: 1em; font-size: 0.9em; }
+.daily-news .archive ul { list-style: none; padding-left: 0; }
+.daily-news .archive li { margin-bottom: 0.3em; }
+.daily-news .archive-more { margin-top: 0.5em; }
+.daily-news .feedback { margin-top: 2.5em; border-top: 1px solid #ddd; padding-top: 1.2em; }
+.daily-news .feedback-row { display: flex; align-items: center; gap: 0.6em; flex-wrap: wrap; }
+.daily-news .fb-action { border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.4em; font-size: 0.88em; font-family: inherit; background: #fff; cursor: pointer; }
+.daily-news .fb-value { flex: 1; min-width: 160px; border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.6em; font-size: 0.9em; font-family: inherit; }
+.daily-news .fb-submit { background: #333; color: #fff; border: none; border-radius: 4px; padding: 0.4em 1em; font-size: 0.9em; font-family: inherit; cursor: pointer; }
+.daily-news .fb-submit:hover { background: #555; }
+.daily-news .fb-submit:disabled { background: #aaa; cursor: default; }
+.daily-news .fb-thanks { color: #888; font-size: 0.9em; }
+.daily-news .vote-btn { background: none; border: 1px solid #aaa; border-radius: 3px; padding: 0.3em 0.4em; cursor: pointer; color: #888; font-family: inherit; line-height: 0; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.daily-news .vote-btn .tri { display: block; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 8px solid currentColor; pointer-events: none; }
+@media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+.daily-news .vote-btn.voted { border-color: #d4a017; color: #d4a017; background: rgba(212,160,23,0.1); }
+@media (prefers-color-scheme: dark) {
+  .daily-news { color: #f0f0f0; }
+  .daily-news h1 { color: #f5f5f5; }
+  .daily-news h2 { color: #f0f0f0; border-bottom-color: #444; }
+  .daily-news .item-title a { color: #64b5f6; }
+  .daily-news .item-title a:hover { color: #f09228; }
+  .daily-news .item-desc { color: #ccc; }
+  .daily-news .item-meta { color: #aaa; }
+  .daily-news .page-meta { color: #aaa; }
+  .daily-news .archive { border-top-color: #444; }
+  .daily-news .archive a { color: #64b5f6; }
+  .daily-news .archive a:hover { color: #f09228; }
+  .daily-news .feedback { border-top-color: #444; }
+  .daily-news .fb-action { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-value { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-submit { background: #555; }
+  .daily-news .vote-btn { border-color: #888; color: #aaa; }
+  @media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+  .daily-news .vote-btn.voted { background: rgba(212,160,23,0.15); }
+}
+@media (max-width: 600px) {
+  .daily-news .vote-btn { padding: 0.25em 0.35em; }
+}
+</style>
+</head>
+<body>
+<div class="daily-news" data-feedback-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="junyoung" data-date="2026-07-09">
+<h1>Daily News — 2026-07-09</h1>
+<div class="user-banner"><div class="user-handle">Junyoung</div><div class="user-categories">Robotics · Language</div><div class="user-kws">VLA · robot foundation model · robot learning · dexterous manipulation · WAM · reasoning · RL · synthetic data · human data · efficiency · LLM · VLM · reasoning · RL · agent</div></div>
+<p class="page-meta">11 items · last 7 days · <a href="../">← all users</a> · <a href="list/">archive</a></p>
+
+<h2>Releases</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/papers/2607.02770">Gemma 4 Technical Report</a></span> <button class="vote-btn" data-id="c19a79d954" data-link="https://huggingface.co/papers/2607.02770" data-source="https://huggingface.co/papers/2607.02770" data-title="Gemma 4 Technical Report" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Google · 2026-07-08<span class="item-keywords"> · LLM</span></span><span class="item-desc">Google releases Gemma 4, a family of open-weight multimodal LLMs from 2.3B to 31B parameters with dense and MoE architectures. Features include a thinking mode for reasoning traces, a unified encoder-free architecture (12B) that ingests raw audio and image patches, improved long-context efficiency via local-to-global attention and KV cache sharing, and multi-token prediction drafters for faster inference.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/papers/2607.05352">Multiplayer Interactive World Models with Representation Autoencoders</a></span> <button class="vote-btn" data-id="760f7398ee" data-link="https://huggingface.co/papers/2607.05352" data-source="https://huggingface.co/papers/2607.05352" data-title="Multiplayer Interactive World Models with Representation Autoencoders" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF Trending · 2026-07-08<span class="item-keywords"> · worldmodel</span></span><span class="item-desc">First multiplayer world model for highly dynamic environments — a 5B-parameter latent diffusion model trained on 10,000 hours of Rocket League gameplay generates four-player matches at 20 fps on a single B200 GPU. Rollouts stay stable for hours despite training on short clips. Dataset, code, and live demo publicly released.</span></li>
+</ul>
+<h2>Papers</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.05722">Nemotron-Labs-Diffusion: A Tri-Mode Language Model Unifying Autoregressive, Diffusion, and Self-Speculation Decoding</a></span> <button class="vote-btn" data-id="c3ae38d25b" data-link="https://arxiv.org/abs/2607.05722" data-source="https://arxiv.org/abs/2607.05722" data-title="Nemotron-Labs-Diffusion: A Tri-Mode Language Model Unifying Autoregressive, Diffusion, and Self-Speculation Decoding" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CL · 2026-07-09<span class="item-keywords"> · LLM</span></span><span class="item-desc">NVIDIA introduces a tri-mode LM that unifies autoregressive, diffusion, and self-speculation decoding in a single architecture. Trained with a joint AR-diffusion objective, it can switch modes to sustain high throughput across deployment settings. The study shows AR and diffusion objectives are complementary, improving quality on both fronts.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/papers/2607.02980">Hierarchical Sparse Attention Done Right: Toward Infinite Context Modeling</a></span> <button class="vote-btn" data-id="2eadf86f5f" data-link="https://huggingface.co/papers/2607.02980" data-source="https://huggingface.co/papers/2607.02980" data-title="Hierarchical Sparse Attention Done Right: Toward Infinite Context Modeling" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF Daily · 2026-07-08<span class="item-keywords"> · LLM</span></span><span class="item-desc">Tencent&#x27;s HiLS introduces end-to-end learnable chunk-wise sparse attention that matches full attention at in-domain lengths while extrapolating over 64x the training context with 90% retrieval accuracy. Existing full-attention models can be converted with lightweight continued pretraining, gaining ultra-long-context capabilities and faster inference.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/papers/2607.06560">Vision as Unified Multimodal Generation</a></span> <button class="vote-btn" data-id="3096eb5a57" data-link="https://huggingface.co/papers/2607.06560" data-source="https://huggingface.co/papers/2607.06560" data-title="Vision as Unified Multimodal Generation" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF Daily · 2026-07-08</span><span class="item-desc">SenseTime&#x27;s SenseNova-Vision treats all computer vision tasks as unified multimodal generation, matching specialized systems across detection, OCR, segmentation, depth, surface normals, and camera pose estimation — all from a single model with no task-specific heads. Built on Bagel, it takes natural-language instructions and generates text, images, or mixed outputs.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.06559">RynnWorld-4D: 4D Embodied World Models for Robotic Manipulation</a></span> <button class="vote-btn" data-id="3a059b1682" data-link="https://arxiv.org/abs/2607.06559" data-source="https://arxiv.org/abs/2607.06559" data-title="RynnWorld-4D: 4D Embodied World Models for Robotic Manipulation" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-09<span class="item-keywords"> · worldmodel</span></span><span class="item-desc">Proposes synchronized RGB, depth, and optical flow (RGB-DF) as a physically grounded 4D representation for world models in robotic manipulation. This multi-modal synergy captures underlying 4D dynamics, going beyond 2D pixel videos to align visual prediction with the geometric structure needed for precise control.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/papers/2607.06291">AlayaWorld: Long-Horizon and Playable Video World Generation</a></span> <button class="vote-btn" data-id="10274a0b0e" data-link="https://huggingface.co/papers/2607.06291" data-source="https://huggingface.co/papers/2607.06291" data-title="AlayaWorld: Long-Horizon and Playable Video World Generation" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF Daily · 2026-07-08<span class="item-keywords"> · worldmodel</span></span><span class="item-desc">Full-stack open-source framework for interactive generative worlds using autoregressive DiT, supporting open-ended real-time interaction (navigation, combat, spell casting). Generates 720p video at 24 fps with 4 denoising steps, incorporating 3D cache for spatial consistency and error bank for long-horizon stability.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.06558">RynnWorld-Teleop: An Action-Conditioned World Model for Digital Teleoperation</a></span> <button class="vote-btn" data-id="f9c05411b7" data-link="https://arxiv.org/abs/2607.06558" data-source="https://arxiv.org/abs/2607.06558" data-title="RynnWorld-Teleop: An Action-Conditioned World Model for Digital Teleoperation" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-09<span class="item-keywords"> · worldmodel</span></span><span class="item-desc">Introduces digital teleoperation — replacing the real robot with a generative world model so operators can collect trajectory data without physical hardware. Decouples data collection from physical constraints, enabling massive diverse trajectory scaling by letting operators teleop through a learned visual simulator.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.06349">A Definition and Roadmap for World Models</a></span> <button class="vote-btn" data-id="11138a4267" data-link="https://arxiv.org/abs/2607.06349" data-source="https://arxiv.org/abs/2607.06349" data-title="A Definition and Roadmap for World Models" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.AI · 2026-07-09<span class="item-keywords"> · worldmodel</span></span><span class="item-desc">Position paper providing a unified definition for world models across model-based RL, video generation, embodied robotics, and physical AI. Addresses the lack of consensus on what constitutes a &quot;world model&quot; and maps out a roadmap for the field, covering internal simulators that learn environment structure and dynamics.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.05966">Imagined Rollouts are Kinematic, Not Dynamic: A Diagnosis of Long-Horizon World-Model Failure</a></span> <button class="vote-btn" data-id="a21878f76e" data-link="https://arxiv.org/abs/2607.05966" data-source="https://arxiv.org/abs/2607.05966" data-title="Imagined Rollouts are Kinematic, Not Dynamic: A Diagnosis of Long-Horizon World-Model Failure" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.RO · 2026-07-09<span class="item-keywords"> · worldmodel</span></span><span class="item-desc">Reframes long-horizon world model failure beyond &quot;compounding error&quot; by introducing a kinematic-vs-dynamic distinction. Proposes the imagined Kinematic-Consistency Error diagnostic showing that world models tend to imagine kinematically (geometrically plausible but physically incorrect), explaining a key failure mode in long-horizon planning.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.06140">CurateEvo: Data-Curation Evolving for Agentic Post-Training</a></span> <button class="vote-btn" data-id="e03250e605" data-link="https://arxiv.org/abs/2607.06140" data-source="https://arxiv.org/abs/2607.06140" data-title="CurateEvo: Data-Curation Evolving for Agentic Post-Training" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CL · 2026-07-09<span class="item-keywords"> · LLM</span></span><span class="item-desc">Proposes a failure-driven data curation pipeline for LLM agent post-training that treats curation as an evolving process rather than a fixed preprocessing step. Addresses the gap in existing agentic training pipelines that focus on data augmentation while neglecting filtering, refinement, and adaptation to downstream failures.</span></li>
+</ul>
+
+<div class="feedback" data-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="junyoung" data-date="2026-07-09"><div class="feedback-row"><select class="fb-action"><option value="feedback">Feedback</option><option value="edit_keyword">Edit keyword</option><option value="edit_watchlist">Edit watchlist</option><option value="tune_interest">Tune interest</option></select><input class="fb-value" type="text" placeholder="e.g. Papers section was great / too many LLM items" maxlength="500"><button class="fb-submit">Send</button></div></div>
+
+</div>
+
+<script>
+(function(){
+  var dn=document.querySelector('.daily-news');if(!dn)return;
+  var url=dn.dataset.feedbackUrl,user=dn.dataset.user,date=dn.dataset.date;
+  if(!url||!user)return;
+  var proxy='https://daily-news-api.bullbum1126.workers.dev/';
+  var myVotes={};
+  fetch(proxy+'?action=votes&user='+user)
+    .then(function(r){return r.json()})
+    .then(function(d){
+      myVotes=d.my_votes||{};
+      Object.keys(myVotes).forEach(function(id){
+        var b=document.querySelector('.vote-btn[data-id="'+id+'"]');
+        if(b)b.classList.add('voted');
+      });
+    }).catch(function(){});
+  dn.addEventListener('click',function(e){
+    var btn=e.target.closest('.vote-btn');if(!btn)return;
+    var id=btn.dataset.id,link=btn.dataset.link,source=btn.dataset.source||'',title=btn.dataset.title;
+    var wasVoted=!!myVotes[id];
+    if(wasVoted){delete myVotes[id];btn.classList.remove('voted');}
+    else{myVotes[id]=1;btn.classList.add('voted');}
+    fetch(proxy,{method:'POST',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:wasVoted?'unvote':'upvote',
+        value:link,source:source,item_id:id,title:title})
+    }).catch(function(){});
+  });
+})();
+</script>
+
+
+<script>
+(function(){
+  var w=document.querySelector('.feedback');if(!w)return;
+  var url=w.dataset.url,user=w.dataset.user,date=w.dataset.date;
+  var sel=w.querySelector('.fb-action'),val=w.querySelector('.fb-value'),
+      sub=w.querySelector('.fb-submit');
+  var ph={feedback:'e.g. Papers section was great / too many LLM items',
+    edit_keyword:'e.g. add VLA / remove quantum computing',
+    edit_watchlist:'e.g. watch Qwen3.7 release at github.com/QwenLM / unwatch Orca Hand opensource release',
+    tune_interest:'e.g. more open-source hardware / not interested in simulation-only papers'};
+  sel.addEventListener('change',function(){val.placeholder=ph[sel.value]||'';});
+  sub.addEventListener('click',function(){
+    var v=val.value.trim();if(!v)return;
+    sub.disabled=true;sub.textContent='...';
+    fetch(url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:sel.value,value:v})
+    }).then(function(){
+      w.innerHTML='<p class="fb-thanks">Received — takes effect tomorrow.</p>';
+    }).catch(function(){
+      w.innerHTML='<p class="fb-thanks">Received — thanks!</p>';
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
