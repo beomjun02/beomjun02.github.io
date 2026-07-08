@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily News — 2026-07-09</title>
+<link rel="stylesheet" href="/stylesheet.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/earlyaccess/notosanskr.css">
+<style>
+.daily-news { max-width: 760px; margin: 2em auto; padding: 0 1.2em; }
+.daily-news h1 { font-size: 1.6em; margin-bottom: 0.5em; }
+.daily-news h2 { font-size: 1.15em; margin-top: 1.8em; border-bottom: 1px solid #ddd; padding-bottom: 0.3em; }
+.daily-news h3 { font-size: 1em; margin-top: 1em; }
+.daily-news ul { padding-left: 1.4em; }
+.daily-news li { margin-bottom: 1em; line-height: 1.5; }
+.daily-news .item-row { display: flex; align-items: center; gap: 0.4em; }
+.daily-news .item-title { font-weight: 500; flex: 1; min-width: 0; }
+.daily-news .item-meta { color: #888; font-size: 0.85em; display: block; margin-top: 0.15em; }
+.daily-news .item-desc { color: #555; font-size: 0.95em; display: block; margin-top: 0.25em; }
+.daily-news .item-keywords { color: #d4a017; }
+.daily-news .page-meta { color: #888; font-size: 0.85em; }
+.daily-news .user-banner { text-align: center; margin: 0 0 1.6em 0; line-height: 1.55; }
+.daily-news .user-handle { font-weight: 600; font-size: 1.15em; margin-bottom: 0.5em; }
+.daily-news .user-categories { color: #d4a017; font-size: 0.95em; font-weight: 600; margin-bottom: 0.5em; letter-spacing: 0.02em; }
+.daily-news .user-kws { color: #d4a017; font-size: 0.88em; line-height: 1.45; }
+.daily-news .archive { margin-top: 3em; border-top: 1px solid #ddd; padding-top: 1em; font-size: 0.9em; }
+.daily-news .archive ul { list-style: none; padding-left: 0; }
+.daily-news .archive li { margin-bottom: 0.3em; }
+.daily-news .archive-more { margin-top: 0.5em; }
+.daily-news .feedback { margin-top: 2.5em; border-top: 1px solid #ddd; padding-top: 1.2em; }
+.daily-news .feedback-row { display: flex; align-items: center; gap: 0.6em; flex-wrap: wrap; }
+.daily-news .fb-action { border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.4em; font-size: 0.88em; font-family: inherit; background: #fff; cursor: pointer; }
+.daily-news .fb-value { flex: 1; min-width: 160px; border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.6em; font-size: 0.9em; font-family: inherit; }
+.daily-news .fb-submit { background: #333; color: #fff; border: none; border-radius: 4px; padding: 0.4em 1em; font-size: 0.9em; font-family: inherit; cursor: pointer; }
+.daily-news .fb-submit:hover { background: #555; }
+.daily-news .fb-submit:disabled { background: #aaa; cursor: default; }
+.daily-news .fb-thanks { color: #888; font-size: 0.9em; }
+.daily-news .vote-btn { background: none; border: 1px solid #aaa; border-radius: 3px; padding: 0.3em 0.4em; cursor: pointer; color: #888; font-family: inherit; line-height: 0; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.daily-news .vote-btn .tri { display: block; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 8px solid currentColor; pointer-events: none; }
+@media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+.daily-news .vote-btn.voted { border-color: #d4a017; color: #d4a017; background: rgba(212,160,23,0.1); }
+@media (prefers-color-scheme: dark) {
+  .daily-news { color: #f0f0f0; }
+  .daily-news h1 { color: #f5f5f5; }
+  .daily-news h2 { color: #f0f0f0; border-bottom-color: #444; }
+  .daily-news .item-title a { color: #64b5f6; }
+  .daily-news .item-title a:hover { color: #f09228; }
+  .daily-news .item-desc { color: #ccc; }
+  .daily-news .item-meta { color: #aaa; }
+  .daily-news .page-meta { color: #aaa; }
+  .daily-news .archive { border-top-color: #444; }
+  .daily-news .archive a { color: #64b5f6; }
+  .daily-news .archive a:hover { color: #f09228; }
+  .daily-news .feedback { border-top-color: #444; }
+  .daily-news .fb-action { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-value { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-submit { background: #555; }
+  .daily-news .vote-btn { border-color: #888; color: #aaa; }
+  @media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+  .daily-news .vote-btn.voted { background: rgba(212,160,23,0.15); }
+}
+@media (max-width: 600px) {
+  .daily-news .vote-btn { padding: 0.25em 0.35em; }
+}
+</style>
+</head>
+<body>
+<div class="daily-news" data-feedback-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="beomjun" data-date="2026-07-09">
+<h1>Daily News — 2026-07-09</h1>
+<div class="user-banner"><div class="user-handle">Beomjun</div><div class="user-categories">Robotics · Language</div><div class="user-kws">VLA · robot foundation model · robot learning · dexterous manipulation · point-based policy · sim-to-real RL · embodied MLLM · world model · world-action model · LLM · VLM</div></div>
+<p class="page-meta">12 items · last 7 days · <a href="../">← all users</a> · <a href="list/">archive</a></p>
+<h2>News</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/ruima/status/2074616639841239500">DeepSeek &amp; Zhipu developing custom inference chips</a></span> <button class="vote-btn" data-id="2210f8f5aa" data-link="https://x.com/ruima/status/2074616639841239500" data-source="https://x.com/ruima/status/2074616639841239500" data-title="DeepSeek &amp; Zhipu developing custom inference chips" title="upvote"><span class="tri"></span></button></div><span class="item-meta">@ruima · 2026-07-07</span><span class="item-desc">Both Chinese AI labs are pursuing in-house chip design for inference, joining Baidu (whose chip arm is valued higher than its parent and nearing IPO) and Alibaba in the race for vertical integration. This signals that Chinese AI companies see controlling their own silicon as a strategic imperative, not just a cost optimization.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/ClementDelangue/status/2074617687724998717">Clement Delangue calls for US open-source model releases</a></span> <button class="vote-btn" data-id="9b2357990c" data-link="https://x.com/ClementDelangue/status/2074617687724998717" data-source="https://x.com/ClementDelangue/status/2074617687724998717" data-title="Clement Delangue calls for US open-source model releases" title="upvote"><span class="tri"></span></button></div><span class="item-meta">@ClementDelangue · 2026-07-07</span><span class="item-desc">The HuggingFace CEO urges Elon Musk and Cursor to release their models in open-source, framing it as a &quot;massive contribution to the field and to the US&quot; in response to Chinese open-source models pulling ahead. The call highlights growing tension between US and Chinese open-weight ecosystems.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/chris_j_paxton/status/2074764233124835707">Auki targets 100K+ grocery store-manager robots by 2030</a></span> <button class="vote-btn" data-id="1bbf6ead9b" data-link="https://x.com/chris_j_paxton/status/2074764233124835707" data-source="https://x.com/chris_j_paxton/status/2074764233124835707" data-title="Auki targets 100K+ grocery store-manager robots by 2030" title="upvote"><span class="tri"></span></button></div><span class="item-meta">@chris_j_paxton · 2026-07-08</span><span class="item-desc">Auki predicts deploying over 100,000 perception robots in grocery retail alone by end of 2030, with millions of people seeing an Auki robot monthly by next Christmas. The company argues that deploying robots for perception tasks will create jobs rather than replace human workers.</span></li>
+</ul>
+<h2>Releases</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/LeRobotHF/status/2074774832638534041">LingBot-VLA 2.0: causal world modeling for open-source robotics</a></span> <button class="vote-btn" data-id="32676d86bf" data-link="https://x.com/LeRobotHF/status/2074774832638534041" data-source="https://x.com/LeRobotHF/status/2074774832638534041" data-title="LingBot-VLA 2.0: causal world modeling for open-source robotics" title="upvote"><span class="tri"></span></button></div><span class="item-meta">LeRobot/HuggingFace · 2026-07-08<span class="item-keywords"> · VLA · world model</span></span><span class="item-desc">An open-source VLA foundation model that natively unifies visual dynamics prediction and action inference, enabling complex long-horizon tasks with high efficiency. Advances the LingBot-VLA line with improvements in generalization, data efficiency, and practical deployment.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://research.nvidia.com/labs/gear/publications/">DreamDojo: generalist robot world model from human videos (ICML 2026 Spotlight)</a></span> <button class="vote-btn" data-id="46f526789f" data-link="https://research.nvidia.com/labs/gear/publications/" data-source="https://research.nvidia.com/labs/gear/publications/" data-title="DreamDojo: generalist robot world model from human videos (ICML 2026 Spotlight)" title="upvote"><span class="tri"></span></button></div><span class="item-meta">NVIDIA GEAR Lab · 2026-07-09<span class="item-keywords"> · world model · robot learning</span></span><span class="item-desc">A generalist robot world model trained on large-scale human video data, presented as a spotlight at ICML 2026. Led by Jim Fan, Yuke Zhu, and Joel Jang with code and project page released alongside the paper.</span></li>
+</ul>
+<h2>Papers</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.06559">RynnWorld-4D: 4D Embodied World Models for Robotic Manipulation</a></span> <button class="vote-btn" data-id="3a059b1682" data-link="https://arxiv.org/abs/2607.06559" data-source="https://arxiv.org/abs/2607.06559" data-title="RynnWorld-4D: 4D Embodied World Models for Robotic Manipulation" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv · 2026-07-09<span class="item-keywords"> · world model</span></span><span class="item-desc">Argues that synchronized RGB, depth, and optical flow (RGB-DF) provide a physically grounded representation for robotic manipulation, and builds a 4D embodied world model that anticipates how 3D structure moves under interaction. Ranked #1 on HuggingFace papers daily.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.06564">Lift3D-VLA: Lifting VLA Models to 3D Geometry and Dynamics-Aware Manipulation</a></span> <button class="vote-btn" data-id="c88db8a3c9" data-link="https://arxiv.org/abs/2607.06564" data-source="https://arxiv.org/abs/2607.06564" data-title="Lift3D-VLA: Lifting VLA Models to 3D Geometry and Dynamics-Aware Manipulation" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv · 2026-07-09<span class="item-keywords"> · VLA</span></span><span class="item-desc">Incorporates explicit 3D geometric understanding and spatial reasoning into VLA models for more effective robotic manipulation in physical environments. Addresses the gap between VLA generalization and the geometric demands of real-world manipulation.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.06323">LAMP: Latent Motion Prior-Guided Real-World Learning for Dexterous Hand Manipulation</a></span> <button class="vote-btn" data-id="c9a475b2bd" data-link="https://arxiv.org/abs/2607.06323" data-source="https://arxiv.org/abs/2607.06323" data-title="LAMP: Latent Motion Prior-Guided Real-World Learning for Dexterous Hand Manipulation" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv · 2026-07-09<span class="item-keywords"> · dexterous manipulation</span></span><span class="item-desc">Combines imitation learning with online RL for high-dimensional dexterous hands by using latent motion priors to avoid contact-breaking exploration failures. Reduces the brittleness of real-world learning for dexterous manipulation by constraining the action space to demonstrated motion patterns.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.05966">Imagined Rollouts are Kinematic, Not Dynamic: A Diagnosis of Long-Horizon World-Model Failure</a></span> <button class="vote-btn" data-id="a21878f76e" data-link="https://arxiv.org/abs/2607.05966" data-source="https://arxiv.org/abs/2607.05966" data-title="Imagined Rollouts are Kinematic, Not Dynamic: A Diagnosis of Long-Horizon World-Model Failure" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv · 2026-07-09<span class="item-keywords"> · world model</span></span><span class="item-desc">Proposes that long-horizon world model failures stem from models imagining kinematically (plausible-looking motion) rather than dynamically (physically accurate forces and contacts). Offers a concrete diagnostic reframing beyond the generic &quot;compounding error&quot; explanation.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.06558">RynnWorld-Teleop: An Action-Conditioned World Model for Digital Teleoperation</a></span> <button class="vote-btn" data-id="f9c05411b7" data-link="https://arxiv.org/abs/2607.06558" data-source="https://arxiv.org/abs/2607.06558" data-title="RynnWorld-Teleop: An Action-Conditioned World Model for Digital Teleoperation" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv · 2026-07-09<span class="item-keywords"> · world model · robot learning</span></span><span class="item-desc">Introduces digital teleoperation — a paradigm that decouples robot data collection from physical hardware and workspaces via an action-conditioned world model. Operators generate trajectory data without being bound to specific robots, potentially unlocking scalable data collection.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.06442">SIEVE: Structure-Aware Data Selection for Imitation Learning with VLA Models</a></span> <button class="vote-btn" data-id="022f75aade" data-link="https://arxiv.org/abs/2607.06442" data-source="https://arxiv.org/abs/2607.06442" data-title="SIEVE: Structure-Aware Data Selection for Imitation Learning with VLA Models" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv · 2026-07-09<span class="item-keywords"> · VLA</span></span><span class="item-desc">Addresses the problem that more demonstration data does not necessarily yield better VLA policies due to redundancy, noise, and uneven coverage. Proposes structure-aware selection that assesses demonstrations holistically rather than at isolated granularities.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.06370">Training-Free Acceleration for Vision-Language-Action Models with Action Caching and Refinement</a></span> <button class="vote-btn" data-id="ab7eaf0c81" data-link="https://arxiv.org/abs/2607.06370" data-source="https://arxiv.org/abs/2607.06370" data-title="Training-Free Acceleration for Vision-Language-Action Models with Action Caching and Refinement" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv · 2026-07-09<span class="item-keywords"> · VLA</span></span><span class="item-desc">Speeds up flow-matching-based VLA models at inference time without retraining by caching and refining action sequences. Targets the deployment bottleneck where generating precise, smooth action trajectories is computationally expensive.</span></li>
+</ul>
+
+<div class="feedback" data-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="beomjun" data-date="2026-07-09"><div class="feedback-row"><select class="fb-action"><option value="feedback">Feedback</option><option value="edit_keyword">Edit keyword</option><option value="edit_watchlist">Edit watchlist</option><option value="tune_interest">Tune interest</option></select><input class="fb-value" type="text" placeholder="e.g. Papers section was great / too many LLM items" maxlength="500"><button class="fb-submit">Send</button></div></div>
+
+</div>
+
+<script>
+(function(){
+  var dn=document.querySelector('.daily-news');if(!dn)return;
+  var url=dn.dataset.feedbackUrl,user=dn.dataset.user,date=dn.dataset.date;
+  if(!url||!user)return;
+  var proxy='https://daily-news-api.bullbum1126.workers.dev/';
+  var myVotes={};
+  fetch(proxy+'?action=votes&user='+user)
+    .then(function(r){return r.json()})
+    .then(function(d){
+      myVotes=d.my_votes||{};
+      Object.keys(myVotes).forEach(function(id){
+        var b=document.querySelector('.vote-btn[data-id="'+id+'"]');
+        if(b)b.classList.add('voted');
+      });
+    }).catch(function(){});
+  dn.addEventListener('click',function(e){
+    var btn=e.target.closest('.vote-btn');if(!btn)return;
+    var id=btn.dataset.id,link=btn.dataset.link,source=btn.dataset.source||'',title=btn.dataset.title;
+    var wasVoted=!!myVotes[id];
+    if(wasVoted){delete myVotes[id];btn.classList.remove('voted');}
+    else{myVotes[id]=1;btn.classList.add('voted');}
+    fetch(proxy,{method:'POST',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:wasVoted?'unvote':'upvote',
+        value:link,source:source,item_id:id,title:title})
+    }).catch(function(){});
+  });
+})();
+</script>
+
+
+<script>
+(function(){
+  var w=document.querySelector('.feedback');if(!w)return;
+  var url=w.dataset.url,user=w.dataset.user,date=w.dataset.date;
+  var sel=w.querySelector('.fb-action'),val=w.querySelector('.fb-value'),
+      sub=w.querySelector('.fb-submit');
+  var ph={feedback:'e.g. Papers section was great / too many LLM items',
+    edit_keyword:'e.g. add VLA / remove quantum computing',
+    edit_watchlist:'e.g. watch Qwen3.7 release at github.com/QwenLM / unwatch Orca Hand opensource release',
+    tune_interest:'e.g. more open-source hardware / not interested in simulation-only papers'};
+  sel.addEventListener('change',function(){val.placeholder=ph[sel.value]||'';});
+  sub.addEventListener('click',function(){
+    var v=val.value.trim();if(!v)return;
+    sub.disabled=true;sub.textContent='...';
+    fetch(url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:sel.value,value:v})
+    }).then(function(){
+      w.innerHTML='<p class="fb-thanks">Received — takes effect tomorrow.</p>';
+    }).catch(function(){
+      w.innerHTML='<p class="fb-thanks">Received — thanks!</p>';
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
