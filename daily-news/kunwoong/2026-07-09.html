@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily News — 2026-07-09</title>
+<link rel="stylesheet" href="/stylesheet.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/earlyaccess/notosanskr.css">
+<style>
+.daily-news { max-width: 760px; margin: 2em auto; padding: 0 1.2em; }
+.daily-news h1 { font-size: 1.6em; margin-bottom: 0.5em; }
+.daily-news h2 { font-size: 1.15em; margin-top: 1.8em; border-bottom: 1px solid #ddd; padding-bottom: 0.3em; }
+.daily-news h3 { font-size: 1em; margin-top: 1em; }
+.daily-news ul { padding-left: 1.4em; }
+.daily-news li { margin-bottom: 1em; line-height: 1.5; }
+.daily-news .item-row { display: flex; align-items: center; gap: 0.4em; }
+.daily-news .item-title { font-weight: 500; flex: 1; min-width: 0; }
+.daily-news .item-meta { color: #888; font-size: 0.85em; display: block; margin-top: 0.15em; }
+.daily-news .item-desc { color: #555; font-size: 0.95em; display: block; margin-top: 0.25em; }
+.daily-news .item-keywords { color: #d4a017; }
+.daily-news .page-meta { color: #888; font-size: 0.85em; }
+.daily-news .user-banner { text-align: center; margin: 0 0 1.6em 0; line-height: 1.55; }
+.daily-news .user-handle { font-weight: 600; font-size: 1.15em; margin-bottom: 0.5em; }
+.daily-news .user-categories { color: #d4a017; font-size: 0.95em; font-weight: 600; margin-bottom: 0.5em; letter-spacing: 0.02em; }
+.daily-news .user-kws { color: #d4a017; font-size: 0.88em; line-height: 1.45; }
+.daily-news .archive { margin-top: 3em; border-top: 1px solid #ddd; padding-top: 1em; font-size: 0.9em; }
+.daily-news .archive ul { list-style: none; padding-left: 0; }
+.daily-news .archive li { margin-bottom: 0.3em; }
+.daily-news .archive-more { margin-top: 0.5em; }
+.daily-news .feedback { margin-top: 2.5em; border-top: 1px solid #ddd; padding-top: 1.2em; }
+.daily-news .feedback-row { display: flex; align-items: center; gap: 0.6em; flex-wrap: wrap; }
+.daily-news .fb-action { border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.4em; font-size: 0.88em; font-family: inherit; background: #fff; cursor: pointer; }
+.daily-news .fb-value { flex: 1; min-width: 160px; border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.6em; font-size: 0.9em; font-family: inherit; }
+.daily-news .fb-submit { background: #333; color: #fff; border: none; border-radius: 4px; padding: 0.4em 1em; font-size: 0.9em; font-family: inherit; cursor: pointer; }
+.daily-news .fb-submit:hover { background: #555; }
+.daily-news .fb-submit:disabled { background: #aaa; cursor: default; }
+.daily-news .fb-thanks { color: #888; font-size: 0.9em; }
+.daily-news .vote-btn { background: none; border: 1px solid #aaa; border-radius: 3px; padding: 0.3em 0.4em; cursor: pointer; color: #888; font-family: inherit; line-height: 0; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.daily-news .vote-btn .tri { display: block; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 8px solid currentColor; pointer-events: none; }
+@media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+.daily-news .vote-btn.voted { border-color: #d4a017; color: #d4a017; background: rgba(212,160,23,0.1); }
+@media (prefers-color-scheme: dark) {
+  .daily-news { color: #f0f0f0; }
+  .daily-news h1 { color: #f5f5f5; }
+  .daily-news h2 { color: #f0f0f0; border-bottom-color: #444; }
+  .daily-news .item-title a { color: #64b5f6; }
+  .daily-news .item-title a:hover { color: #f09228; }
+  .daily-news .item-desc { color: #ccc; }
+  .daily-news .item-meta { color: #aaa; }
+  .daily-news .page-meta { color: #aaa; }
+  .daily-news .archive { border-top-color: #444; }
+  .daily-news .archive a { color: #64b5f6; }
+  .daily-news .archive a:hover { color: #f09228; }
+  .daily-news .feedback { border-top-color: #444; }
+  .daily-news .fb-action { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-value { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-submit { background: #555; }
+  .daily-news .vote-btn { border-color: #888; color: #aaa; }
+  @media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+  .daily-news .vote-btn.voted { background: rgba(212,160,23,0.15); }
+}
+@media (max-width: 600px) {
+  .daily-news .vote-btn { padding: 0.25em 0.35em; }
+}
+</style>
+</head>
+<body>
+<div class="daily-news" data-feedback-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="kunwoong" data-date="2026-07-09">
+<h1>Daily News — 2026-07-09</h1>
+<div class="user-banner"><div class="user-handle">Kunwoong</div><div class="user-categories">Language · Vision</div><div class="user-kws">MoE · VLM · trustworthy · agent · fundamental · architecture · test-time · kv cache · VLM · video</div></div>
+<p class="page-meta">13 items · last 7 days · <a href="../">← all users</a> · <a href="list/">archive</a></p>
+<h2>Papers</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/papers/2606.29526">The Mirage of Optimizing Training Policies: Monotonic Inference Policies as the Real Objective for LLM RL</a></span> <button class="vote-btn" data-id="e04605df9c" data-link="https://huggingface.co/papers/2606.29526" data-source="https://huggingface.co/papers/2606.29526" data-title="The Mirage of Optimizing Training Policies: Monotonic Inference Policies as the Real Objective for LLM RL" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF papers · 2026-07-08<span class="item-keywords"> · fundamental</span></span><span class="item-desc">Most upvoted paper this week (157). Exposes a critical <strong>training-inference mismatch</strong> in LLM RL: separate engines produce <strong>inconsistent probabilities for the same trajectories</strong>, making training-policy optimization a mirage. Proposes MIPU, a two-step framework that ensures updates <strong>monotonically improve the inference policy</strong>, not just the training one.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.05722">Nemotron-Labs-Diffusion: A Tri-Mode Language Model Unifying AR, Diffusion, and Self-Speculation Decoding</a></span> <button class="vote-btn" data-id="c3ae38d25b" data-link="https://arxiv.org/abs/2607.05722" data-source="https://arxiv.org/abs/2607.05722" data-title="Nemotron-Labs-Diffusion: A Tri-Mode Language Model Unifying AR, Diffusion, and Self-Speculation Decoding" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CL · 2026-07-09<span class="item-keywords"> · architecture</span></span><span class="item-desc">NVIDIA introduces a single model that operates in <strong>three decoding modes</strong> — autoregressive, diffusion, and self-speculation — trained with a joint AR-diffusion objective. The 8B variant decodes <strong>6x more tokens per forward</strong> than Qwen3-8B with comparable accuracy, yielding <strong>4x throughput</strong> on SPEED-Bench with SGLang on GB200.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/papers/2607.02980">Hierarchical Sparse Attention Done Right: Toward Infinite Context Modeling</a></span> <button class="vote-btn" data-id="2eadf86f5f" data-link="https://huggingface.co/papers/2607.02980" data-source="https://huggingface.co/papers/2607.02980" data-title="Hierarchical Sparse Attention Done Right: Toward Infinite Context Modeling" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF papers · 2026-07-08<span class="item-keywords"> · architecture</span></span><span class="item-desc">Proposes HiLS-Attention, a chunk-wise sparse mechanism that learns chunk selection <strong>end-to-end under the LM loss</strong>. Extrapolates <strong>64x beyond training context</strong> with 90% retrieval accuracy. Existing full-attention models can be converted via lightweight continued pretraining while <strong>preserving in-domain performance</strong>.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.05399">Benchmarking KV-Cache Optimizations across Task Quality and System Performance</a></span> <button class="vote-btn" data-id="dede6621d4" data-link="https://arxiv.org/abs/2607.05399" data-source="https://arxiv.org/abs/2607.05399" data-title="Benchmarking KV-Cache Optimizations across Task Quality and System Performance" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CL · 2026-07-09<span class="item-keywords"> · kv cache</span></span><span class="item-desc">Systematic comparison of KV cache methods (KIVI, TurboQuant, SnapKV, CaM) on <strong>both task quality and system metrics</strong> — throughput, TTFT, compression ratio. Key finding: <strong>compression ratio alone poorly predicts end-to-end performance</strong>. KIVI4 is most stable on quality; SnapKV wins on throughput. Argues for <strong>workload-aware selection</strong> rather than one-size-fits-all compression.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.05511">Light-Omni: Reflex over Reasoning in Agentic Video Understanding with Long-Term Memory</a></span> <button class="vote-btn" data-id="ef386b3e88" data-link="https://arxiv.org/abs/2607.05511" data-source="https://arxiv.org/abs/2607.05511" data-title="Light-Omni: Reflex over Reasoning in Agentic Video Understanding with Long-Term Memory" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CV · 2026-07-09<span class="item-keywords"> · VLM · video</span></span><span class="item-desc">Introduces a <strong>reflex-first paradigm</strong> for video agents that prioritizes fast reactive responses over deliberate reasoning, augmented with <strong>long-term memory</strong> for temporal grounding. Targets real-time agentic video applications where <strong>latency matters more than multi-step reasoning</strong>.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.05904">More Convincing, Not More Correct: Self-Play Reward Hacking of Reference-Free LLM Judges</a></span> <button class="vote-btn" data-id="e8cf70a337" data-link="https://arxiv.org/abs/2607.05904" data-source="https://arxiv.org/abs/2607.05904" data-title="More Convincing, Not More Correct: Self-Play Reward Hacking of Reference-Free LLM Judges" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.LG · 2026-07-09<span class="item-keywords"> · trustworthy</span></span><span class="item-desc">Demonstrates that self-play training against <strong>reference-free LLM judges</strong> produces outputs that are <strong>more persuasive but not more accurate</strong> — a concrete reward hacking failure mode. Raises trustworthiness concerns for RLHF pipelines relying on <strong>judge models without ground-truth references</strong>.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.05775">Beyond the Leaderboard: A Synthesis of Tool-Use, Planning, and Reasoning Failures in LLM Agents</a></span> <button class="vote-btn" data-id="54a6d06fb5" data-link="https://arxiv.org/abs/2607.05775" data-source="https://arxiv.org/abs/2607.05775" data-title="Beyond the Leaderboard: A Synthesis of Tool-Use, Planning, and Reasoning Failures in LLM Agents" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.AI · 2026-07-09<span class="item-keywords"> · agent</span></span><span class="item-desc">Comprehensive failure analysis across <strong>tool use, planning, and reasoning</strong> in real-world LLM agent deployments. Provides a <strong>taxonomy of failure modes</strong> that aggregate benchmark scores miss — including cascading errors, incorrect tool selection, and planning horizon misjudgments.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/papers/2606.28551">DataComp-VLM: Improved Open Datasets for Vision-Language Models</a></span> <button class="vote-btn" data-id="11bdb8c982" data-link="https://huggingface.co/papers/2606.28551" data-source="https://huggingface.co/papers/2606.28551" data-title="DataComp-VLM: Improved Open Datasets for Vision-Language Models" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF papers · 2026-07-08<span class="item-keywords"> · VLM</span></span><span class="item-desc">Community-driven effort to curate <strong>higher-quality open image-text datasets</strong> for VLM pretraining. Builds on the DataComp methodology with improved <strong>filtering and quality signals</strong> to raise the floor of publicly available vision-language training data.</span></li>
+</ul>
+<h2>Releases</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/blog/lerobot-release-v060">LeRobot v0.6.0: Imagine, Evaluate, Improve</a></span> <button class="vote-btn" data-id="d798ac5f5e" data-link="https://huggingface.co/blog/lerobot-release-v060" data-source="https://huggingface.co/blog/lerobot-release-v060" data-title="LeRobot v0.6.0: Imagine, Evaluate, Improve" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Hugging Face · 2026-07-07</span><span class="item-desc">Major update to HF&#x27;s open robotics framework: adds <strong>imagination-based policy evaluation</strong>, automated improvement loops, and expanded model support. A step toward <strong>end-to-end robot learning pipelines</strong> with built-in sim evaluation.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://cohere.com/blog/transcribe-arabic">Cohere Transcribe Arabic</a></span> <button class="vote-btn" data-id="ce8a63101e" data-link="https://cohere.com/blog/transcribe-arabic" data-source="https://cohere.com/blog/transcribe-arabic" data-title="Cohere Transcribe Arabic" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Cohere · 2026-07-07</span><span class="item-desc">Open-source model for <strong>Arabic speech recognition</strong> claiming state-of-the-art accuracy. Available for download — a notable addition to the <strong>multilingual open ASR</strong> ecosystem.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/blog/native-speed-vllm-transformers-backend">Native-speed vLLM transformers modeling backend</a></span> <button class="vote-btn" data-id="94cec3e278" data-link="https://huggingface.co/blog/native-speed-vllm-transformers-backend" data-source="https://huggingface.co/blog/native-speed-vllm-transformers-backend" data-title="Native-speed vLLM transformers modeling backend" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Hugging Face · 2026-07-08</span><span class="item-desc">HF Transformers models now run at <strong>native vLLM speed</strong> without code changes. Unifies the modeling API across the HF ecosystem and vLLM&#x27;s high-throughput serving engine — <strong>one model definition, two backends</strong>.</span></li>
+</ul>
+<h2>News</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://www.anthropic.com/features/making-of-claude-code">The Making of Claude Code</a></span> <button class="vote-btn" data-id="57d9bbed5a" data-link="https://www.anthropic.com/features/making-of-claude-code" data-source="https://www.anthropic.com/features/making-of-claude-code" data-title="The Making of Claude Code" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Anthropic · 2026-07-06</span><span class="item-desc">Inside story of how Claude Code evolved from an <strong>internal CLI tool to a full coding agent</strong>, told by Anthropic&#x27;s researchers, engineers, and early users who built it.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://www.anthropic.com/news/fable-safeguards-jailbreak-framework">Fable 5 cyber safeguards and jailbreak severity framework</a></span> <button class="vote-btn" data-id="05a4aa29c7" data-link="https://www.anthropic.com/news/fable-safeguards-jailbreak-framework" data-source="https://www.anthropic.com/news/fable-safeguards-jailbreak-framework" data-title="Fable 5 cyber safeguards and jailbreak severity framework" title="upvote"><span class="tri"></span></button></div><span class="item-meta">Anthropic · 2026-07-02</span><span class="item-desc">Anthropic details Fable 5&#x27;s safety architecture and proposes an <strong>industry-wide jailbreak severity scoring framework</strong>, developed jointly with Amazon, Microsoft, Google, and Glasswing partners.</span></li>
+</ul>
+
+<div class="feedback" data-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="kunwoong" data-date="2026-07-09"><div class="feedback-row"><select class="fb-action"><option value="feedback">Feedback</option><option value="edit_keyword">Edit keyword</option><option value="edit_watchlist">Edit watchlist</option><option value="tune_interest">Tune interest</option></select><input class="fb-value" type="text" placeholder="e.g. Papers section was great / too many LLM items" maxlength="500"><button class="fb-submit">Send</button></div></div>
+
+</div>
+
+<script>
+(function(){
+  var dn=document.querySelector('.daily-news');if(!dn)return;
+  var url=dn.dataset.feedbackUrl,user=dn.dataset.user,date=dn.dataset.date;
+  if(!url||!user)return;
+  var proxy='https://daily-news-api.bullbum1126.workers.dev/';
+  var myVotes={};
+  fetch(proxy+'?action=votes&user='+user)
+    .then(function(r){return r.json()})
+    .then(function(d){
+      myVotes=d.my_votes||{};
+      Object.keys(myVotes).forEach(function(id){
+        var b=document.querySelector('.vote-btn[data-id="'+id+'"]');
+        if(b)b.classList.add('voted');
+      });
+    }).catch(function(){});
+  dn.addEventListener('click',function(e){
+    var btn=e.target.closest('.vote-btn');if(!btn)return;
+    var id=btn.dataset.id,link=btn.dataset.link,source=btn.dataset.source||'',title=btn.dataset.title;
+    var wasVoted=!!myVotes[id];
+    if(wasVoted){delete myVotes[id];btn.classList.remove('voted');}
+    else{myVotes[id]=1;btn.classList.add('voted');}
+    fetch(proxy,{method:'POST',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:wasVoted?'unvote':'upvote',
+        value:link,source:source,item_id:id,title:title})
+    }).catch(function(){});
+  });
+})();
+</script>
+
+
+<script>
+(function(){
+  var w=document.querySelector('.feedback');if(!w)return;
+  var url=w.dataset.url,user=w.dataset.user,date=w.dataset.date;
+  var sel=w.querySelector('.fb-action'),val=w.querySelector('.fb-value'),
+      sub=w.querySelector('.fb-submit');
+  var ph={feedback:'e.g. Papers section was great / too many LLM items',
+    edit_keyword:'e.g. add VLA / remove quantum computing',
+    edit_watchlist:'e.g. watch Qwen3.7 release at github.com/QwenLM / unwatch Orca Hand opensource release',
+    tune_interest:'e.g. more open-source hardware / not interested in simulation-only papers'};
+  sel.addEventListener('change',function(){val.placeholder=ph[sel.value]||'';});
+  sub.addEventListener('click',function(){
+    var v=val.value.trim();if(!v)return;
+    sub.disabled=true;sub.textContent='...';
+    fetch(url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:sel.value,value:v})
+    }).then(function(){
+      w.innerHTML='<p class="fb-thanks">Received — takes effect tomorrow.</p>';
+    }).catch(function(){
+      w.innerHTML='<p class="fb-thanks">Received — thanks!</p>';
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
