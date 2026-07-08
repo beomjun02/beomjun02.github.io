@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily News — 2026-07-09</title>
+<link rel="stylesheet" href="/stylesheet.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/earlyaccess/notosanskr.css">
+<style>
+.daily-news { max-width: 760px; margin: 2em auto; padding: 0 1.2em; }
+.daily-news h1 { font-size: 1.6em; margin-bottom: 0.5em; }
+.daily-news h2 { font-size: 1.15em; margin-top: 1.8em; border-bottom: 1px solid #ddd; padding-bottom: 0.3em; }
+.daily-news h3 { font-size: 1em; margin-top: 1em; }
+.daily-news ul { padding-left: 1.4em; }
+.daily-news li { margin-bottom: 1em; line-height: 1.5; }
+.daily-news .item-row { display: flex; align-items: center; gap: 0.4em; }
+.daily-news .item-title { font-weight: 500; flex: 1; min-width: 0; }
+.daily-news .item-meta { color: #888; font-size: 0.85em; display: block; margin-top: 0.15em; }
+.daily-news .item-desc { color: #555; font-size: 0.95em; display: block; margin-top: 0.25em; }
+.daily-news .item-keywords { color: #d4a017; }
+.daily-news .page-meta { color: #888; font-size: 0.85em; }
+.daily-news .user-banner { text-align: center; margin: 0 0 1.6em 0; line-height: 1.55; }
+.daily-news .user-handle { font-weight: 600; font-size: 1.15em; margin-bottom: 0.5em; }
+.daily-news .user-categories { color: #d4a017; font-size: 0.95em; font-weight: 600; margin-bottom: 0.5em; letter-spacing: 0.02em; }
+.daily-news .user-kws { color: #d4a017; font-size: 0.88em; line-height: 1.45; }
+.daily-news .archive { margin-top: 3em; border-top: 1px solid #ddd; padding-top: 1em; font-size: 0.9em; }
+.daily-news .archive ul { list-style: none; padding-left: 0; }
+.daily-news .archive li { margin-bottom: 0.3em; }
+.daily-news .archive-more { margin-top: 0.5em; }
+.daily-news .feedback { margin-top: 2.5em; border-top: 1px solid #ddd; padding-top: 1.2em; }
+.daily-news .feedback-row { display: flex; align-items: center; gap: 0.6em; flex-wrap: wrap; }
+.daily-news .fb-action { border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.4em; font-size: 0.88em; font-family: inherit; background: #fff; cursor: pointer; }
+.daily-news .fb-value { flex: 1; min-width: 160px; border: 1px solid #ddd; border-radius: 4px; padding: 0.35em 0.6em; font-size: 0.9em; font-family: inherit; }
+.daily-news .fb-submit { background: #333; color: #fff; border: none; border-radius: 4px; padding: 0.4em 1em; font-size: 0.9em; font-family: inherit; cursor: pointer; }
+.daily-news .fb-submit:hover { background: #555; }
+.daily-news .fb-submit:disabled { background: #aaa; cursor: default; }
+.daily-news .fb-thanks { color: #888; font-size: 0.9em; }
+.daily-news .vote-btn { background: none; border: 1px solid #aaa; border-radius: 3px; padding: 0.3em 0.4em; cursor: pointer; color: #888; font-family: inherit; line-height: 0; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.daily-news .vote-btn .tri { display: block; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 8px solid currentColor; pointer-events: none; }
+@media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+.daily-news .vote-btn.voted { border-color: #d4a017; color: #d4a017; background: rgba(212,160,23,0.1); }
+@media (prefers-color-scheme: dark) {
+  .daily-news { color: #f0f0f0; }
+  .daily-news h1 { color: #f5f5f5; }
+  .daily-news h2 { color: #f0f0f0; border-bottom-color: #444; }
+  .daily-news .item-title a { color: #64b5f6; }
+  .daily-news .item-title a:hover { color: #f09228; }
+  .daily-news .item-desc { color: #ccc; }
+  .daily-news .item-meta { color: #aaa; }
+  .daily-news .page-meta { color: #aaa; }
+  .daily-news .archive { border-top-color: #444; }
+  .daily-news .archive a { color: #64b5f6; }
+  .daily-news .archive a:hover { color: #f09228; }
+  .daily-news .feedback { border-top-color: #444; }
+  .daily-news .fb-action { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-value { background: #1a1a1a; color: #f0f0f0; border-color: #555; }
+  .daily-news .fb-submit { background: #555; }
+  .daily-news .vote-btn { border-color: #888; color: #aaa; }
+  @media (hover: hover) { .daily-news .vote-btn:hover { border-color: #d4a017; color: #d4a017; } }
+  .daily-news .vote-btn.voted { background: rgba(212,160,23,0.15); }
+}
+@media (max-width: 600px) {
+  .daily-news .vote-btn { padding: 0.25em 0.35em; }
+}
+</style>
+</head>
+<body>
+<div class="daily-news" data-feedback-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="woomin" data-date="2026-07-09">
+<h1>Daily News — 2026-07-09</h1>
+<div class="user-banner"><div class="user-handle">Woomin</div><div class="user-categories">Language · Robotics</div><div class="user-kws">Inference efficiency · per-layer embeddings · speculative decoding · inference algorithms · long context · multi-agent systems · gui agents · reasoning · LLM agents · Inference Efficiency · LLM · World Models</div></div>
+<p class="page-meta">13 items · last 7 days · <a href="../">← all users</a> · <a href="list/">archive</a></p>
+<h2>News</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/OpenAI/status/2074704958419792299">OpenAI GPT-5.6 Sol launches Thursday with Terra and Luna</a></span> <button class="vote-btn" data-id="119d67f655" data-link="https://x.com/OpenAI/status/2074704958419792299" data-source="https://x.com/OpenAI/status/2074704958419792299" data-title="OpenAI GPT-5.6 Sol launches Thursday with Terra and Luna" title="upvote"><span class="tri"></span></button></div><span class="item-meta">@OpenAI · 2026-07-08</span><span class="item-desc">GPT-5.6 Sol, alongside two companion models Terra and Luna, will launch publicly this Thursday. OpenAI is expanding preview access globally ahead of the release, their largest model family launch to date.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/OpenAI/status/2074907025537224840">OpenAI GPT-Live: next-gen voice models for ChatGPT</a></span> <button class="vote-btn" data-id="763a5ed405" data-link="https://x.com/OpenAI/status/2074907025537224840" data-source="https://x.com/OpenAI/status/2074907025537224840" data-title="OpenAI GPT-Live: next-gen voice models for ChatGPT" title="upvote"><span class="tri"></span></button></div><span class="item-meta">@OpenAI · 2026-07-08</span><span class="item-desc">A new generation of voice models enabling natural, real-time conversation in ChatGPT. GPT-Live can delegate complex queries to frontier models behind the scenes, rolling out across iOS, Android, and web.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/OpenAI/status/2074958149426241894">OpenAI audits SWE-Bench Pro, finds ~70% noise ceiling</a></span> <button class="vote-btn" data-id="749160beac" data-link="https://x.com/OpenAI/status/2074958149426241894" data-source="https://x.com/OpenAI/status/2074958149426241894" data-title="OpenAI audits SWE-Bench Pro, finds ~70% noise ceiling" title="upvote"><span class="tri"></span></button></div><span class="item-meta">@OpenAI · 2026-07-08<span class="item-keywords"> · reasoning</span></span><span class="item-desc">OpenAI&#x27;s audit of SWE-Bench Pro, a widely-used coding benchmark, found it no longer reliably measures frontier capability due to saturation at ~70%. They are retracting their recommendation for the research community.</span></li>
+  <li><div class="item-row"><span class="item-title"><a href="https://x.com/AIatMeta/status/2074577662840832382">Meta launches Muse Image and Muse Video</a></span> <button class="vote-btn" data-id="a0a9a46486" data-link="https://x.com/AIatMeta/status/2074577662840832382" data-source="https://x.com/AIatMeta/status/2074577662840832382" data-title="Meta launches Muse Image and Muse Video" title="upvote"><span class="tri"></span></button></div><span class="item-meta">@AIatMeta · 2026-07-07</span><span class="item-desc">Meta Superintelligence Labs&#x27; first media generation models. Muse Image is agentic — it pairs with Muse Spark to search the web, reason through prompts, and self-refine via chain-of-thought. Already ranked #2 in the Image Arena behind GPT Image 2, outperforming Grok Imagine and MAI Image.</span></li>
+</ul>
+<h2>Releases</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://x.com/MistralAI/status/2074856309438980145">Mistral Robostral Navigate: 8B robotics navigation model</a></span> <button class="vote-btn" data-id="26143c1b12" data-link="https://x.com/MistralAI/status/2074856309438980145" data-source="https://x.com/MistralAI/status/2074856309438980145" data-title="Mistral Robostral Navigate: 8B robotics navigation model" title="upvote"><span class="tri"></span></button></div><span class="item-meta">@MistralAI · 2026-07-08</span><span class="item-desc">Mistral&#x27;s first embodied AI model: an 8B navigation model that guides robots to perform natural-language tasks using a single RGB camera. State-of-the-art on R2R-CE, trained on ~400K simulation trajectories across 6K scenes with a 22x prefix-caching training efficiency gain.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/papers/2607.05147">DSpark: Confidence-Scheduled Speculative Decoding</a></span> <button class="vote-btn" data-id="0c2cfd3705" data-link="https://huggingface.co/papers/2607.05147" data-source="https://huggingface.co/papers/2607.05147" data-title="DSpark: Confidence-Scheduled Speculative Decoding" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF Papers · 2026-07-08<span class="item-keywords"> · speculative decoding</span></span><span class="item-desc">Open-sourced speculative decoding framework that accelerates per-user generation speeds by 60–85% over MTP-1 baselines in DeepSeek-V4&#x27;s live serving. Uses confidence-scheduled verification and semi-autoregressive generation with intra-block token dependency modeling.</span></li>
+</ul>
+<h2>Papers</h2>
+<ul>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.06514">FreqDepthKV: Frequency-Guided KV Cache Compression for Long-Context LLM Inference</a></span> <button class="vote-btn" data-id="54e38bf3e4" data-link="https://arxiv.org/abs/2607.06514" data-source="https://arxiv.org/abs/2607.06514" data-title="FreqDepthKV: Frequency-Guided KV Cache Compression for Long-Context LLM Inference" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.AI · 2026-07-09<span class="item-keywords"> · Inference efficiency</span></span><span class="item-desc">Inference-time KV cache compression that factorizes adjacent-layer states into shared low-frequency depth components and sparse high-frequency residuals. A lightweight online probe assigns heads to shared, residual, or exact cache modes, achieving strong compression while preserving retrieval accuracy.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.05708">Akashic: Low-Overhead LLM Inference with MemAttention</a></span> <button class="vote-btn" data-id="bd0d122302" data-link="https://arxiv.org/abs/2607.05708" data-source="https://arxiv.org/abs/2607.05708" data-title="Akashic: Low-Overhead LLM Inference with MemAttention" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.AI · 2026-07-09<span class="item-keywords"> · long context</span></span><span class="item-desc">A memory system for LLM agents that organizes accumulated multi-turn context into structured layers via MemAttention, reducing prefill cost for long agent sessions. Addresses the growing problem of context accumulation across tool invocations and cross-session workflows.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.05399">Benchmarking KV-Cache Optimizations for Long-Context Serving</a></span> <button class="vote-btn" data-id="dede6621d4" data-link="https://arxiv.org/abs/2607.05399" data-source="https://arxiv.org/abs/2607.05399" data-title="Benchmarking KV-Cache Optimizations for Long-Context Serving" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CL · 2026-07-09<span class="item-keywords"> · Inference efficiency</span></span><span class="item-desc">First workload-aware benchmark comparing KV-cache compression techniques — quantization (KIVI, TurboQuant), pruning (SnapKV), and merging (CaM) — on consistent models, tasks, budgets, and serving stacks. Covers LongBench-style multi-document QA and single-document tasks.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.06157">LLM Agents for Deliberative Collaboration Under Partial Observability</a></span> <button class="vote-btn" data-id="97b42ab9e3" data-link="https://arxiv.org/abs/2607.06157" data-source="https://arxiv.org/abs/2607.06157" data-title="LLM Agents for Deliberative Collaboration Under Partial Observability" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CL · 2026-07-09<span class="item-keywords"> · multi-agent systems</span></span><span class="item-desc">Formalizes deliberative multi-agent collaboration as a cooperative joint decision problem with partial, asymmetric observations. Introduces a scalable benchmark for evaluating how LLM agents align information and reach agreements through communication.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.05969">MemDefrag: Latent Memory Defragmentation for LLMs</a></span> <button class="vote-btn" data-id="9217c63553" data-link="https://arxiv.org/abs/2607.05969" data-source="https://arxiv.org/abs/2607.05969" data-title="MemDefrag: Latent Memory Defragmentation for LLMs" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.CL · 2026-07-09<span class="item-keywords"> · per-layer embeddings</span></span><span class="item-desc">Addresses performance degradation in per-layer hidden state memory systems (MemoryLLM, M+) during updates, caused by positional encoding misalignment. Probes layer-wise attention to discover a tracing mechanism that distinguishes target memory fragments from irrelevant ones.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://arxiv.org/abs/2607.05458">Learning to Control LLM Agent Harnesses with Offline RL</a></span> <button class="vote-btn" data-id="4354e845d0" data-link="https://arxiv.org/abs/2607.05458" data-source="https://arxiv.org/abs/2607.05458" data-title="Learning to Control LLM Agent Harnesses with Offline RL" title="upvote"><span class="tri"></span></button></div><span class="item-meta">arXiv cs.LG · 2026-07-09<span class="item-keywords"> · LLM agents</span></span><span class="item-desc">Treats the execution harness around LLM agents as a learnable control layer rather than fixed infrastructure. Formalizes harness operation as a finite-horizon MDP where a lightweight controller selects structural execution actions while the LLM executor stays frozen.</span></li>
+  <li><div class="item-row"><span class="item-title">🆕 <a href="https://huggingface.co/papers/2607.06559">RynnWorld-4D: 4D Embodied World Models for Robotic Manipulation</a></span> <button class="vote-btn" data-id="4641477303" data-link="https://huggingface.co/papers/2607.06559" data-source="https://huggingface.co/papers/2607.06559" data-title="RynnWorld-4D: 4D Embodied World Models for Robotic Manipulation" title="upvote"><span class="tri"></span></button></div><span class="item-meta">HF Papers · 2026-07-08<span class="item-keywords"> · World Models</span></span><span class="item-desc">Generates future RGB, depth, and optical flow simultaneously from a single RGB-D image and language instruction via unified diffusion. The tri-branch architecture with 3D RoPE achieves state-of-the-art on real-world dexterous bimanual manipulation tasks, particularly those demanding spatial precision.</span></li>
+</ul>
+
+<div class="feedback" data-url="https://script.google.com/macros/s/AKfycby45j4hqNc-E1yfdopvhO9ILkcq9GTV59UxjTy851o4z1lkvOu7t_LIGt8w6dsrL-B9/exec" data-user="woomin" data-date="2026-07-09"><div class="feedback-row"><select class="fb-action"><option value="feedback">Feedback</option><option value="edit_keyword">Edit keyword</option><option value="edit_watchlist">Edit watchlist</option><option value="tune_interest">Tune interest</option></select><input class="fb-value" type="text" placeholder="e.g. Papers section was great / too many LLM items" maxlength="500"><button class="fb-submit">Send</button></div></div>
+
+</div>
+
+<script>
+(function(){
+  var dn=document.querySelector('.daily-news');if(!dn)return;
+  var url=dn.dataset.feedbackUrl,user=dn.dataset.user,date=dn.dataset.date;
+  if(!url||!user)return;
+  var proxy='https://daily-news-api.bullbum1126.workers.dev/';
+  var myVotes={};
+  fetch(proxy+'?action=votes&user='+user)
+    .then(function(r){return r.json()})
+    .then(function(d){
+      myVotes=d.my_votes||{};
+      Object.keys(myVotes).forEach(function(id){
+        var b=document.querySelector('.vote-btn[data-id="'+id+'"]');
+        if(b)b.classList.add('voted');
+      });
+    }).catch(function(){});
+  dn.addEventListener('click',function(e){
+    var btn=e.target.closest('.vote-btn');if(!btn)return;
+    var id=btn.dataset.id,link=btn.dataset.link,source=btn.dataset.source||'',title=btn.dataset.title;
+    var wasVoted=!!myVotes[id];
+    if(wasVoted){delete myVotes[id];btn.classList.remove('voted');}
+    else{myVotes[id]=1;btn.classList.add('voted');}
+    fetch(proxy,{method:'POST',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:wasVoted?'unvote':'upvote',
+        value:link,source:source,item_id:id,title:title})
+    }).catch(function(){});
+  });
+})();
+</script>
+
+
+<script>
+(function(){
+  var w=document.querySelector('.feedback');if(!w)return;
+  var url=w.dataset.url,user=w.dataset.user,date=w.dataset.date;
+  var sel=w.querySelector('.fb-action'),val=w.querySelector('.fb-value'),
+      sub=w.querySelector('.fb-submit');
+  var ph={feedback:'e.g. Papers section was great / too many LLM items',
+    edit_keyword:'e.g. add VLA / remove quantum computing',
+    edit_watchlist:'e.g. watch Qwen3.7 release at github.com/QwenLM / unwatch Orca Hand opensource release',
+    tune_interest:'e.g. more open-source hardware / not interested in simulation-only papers'};
+  sel.addEventListener('change',function(){val.placeholder=ph[sel.value]||'';});
+  sub.addEventListener('click',function(){
+    var v=val.value.trim();if(!v)return;
+    sub.disabled=true;sub.textContent='...';
+    fetch(url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},
+      body:JSON.stringify({user:user,date:date,action:sel.value,value:v})
+    }).then(function(){
+      w.innerHTML='<p class="fb-thanks">Received — takes effect tomorrow.</p>';
+    }).catch(function(){
+      w.innerHTML='<p class="fb-thanks">Received — thanks!</p>';
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
