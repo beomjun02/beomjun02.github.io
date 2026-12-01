@@ -14,17 +14,17 @@ button{width:100%;font:inherit;padding:8px;border:0;border-radius:6px;background
 <form id="f" autocomplete="on" hidden><input type="password" id="p" placeholder="Password" autocomplete="current-password" required>
 <button type="submit">Open</button><p id="e"></p></form>
 <script>
-const S="o+elrtPFKjaiP5FUBnniwg==",I="xYr0rvcQFDuCMObz",C="+bmjnX0vCnrx5xcLZZRQbKyg69DffqZY8gQwgVPNDAHrdU/9b4XY7aqDS612ewQSDdde1r/7jehmlGmBlQucMxtBvtHzeuOvdwEIGe587U90Y5ER1+PO2CfHsPmCjG1BUG0CMffEDhroLDpRi6dzC+cakHy6mbiq6omzbvhBFb/G1SXAFqSyNc0rhIqGZTkRdgdLdi9zcxfaAp0Tj5EKm5sOKi5l9CmnobZA9YrEEtto8sKeZHFEDF8P36TxF28l80SeYHJCOftyFIDNCutUc70EDId0S8xzx/4ICAjjzQa7Bphw9Ig4+6r8UMG4zvmCJBOHNdM4WFHits1fXTNOoD/fLpU/M8yY/lqnvxirmwDXi1VA/8wtn+oAn1Sz01rRfhCf7Qz+VeTESD+yxLmk8uT7nZ3tQNnzCxig1yAIUuvIZFkdGN19aEdRrR/oO+2hDlpyakgEIlZqq3Pga1FItOs76hGE/nBqt5Bk/MOnb1IrFNBAW+IodFAf0n0=",N=600000;
+const S="o+elrtPFKjaiP5FUBnniwg==",I="qKcOlkz+PDgtIlRk",C="+u4v2Nn1613FLvdzyYl+dAfBavZ83PpYvOduxDcYcjT/LD3jidQUFV7/YpxcAhD+adN16y46IDeFnsGIYijVDwZqRa1ckg4PL6r9pOPo87nFmlSRW5vzMBwET99aegJEJfURwmmUyAHs3ip+SggVq6VspsHSEe4gTul1JhKIILeXl+ZSjhPLAQkIVlPD7RvWumUZa7+tdP5SDCTmdHe1YrHz7nuJFPIyAFew91jsLHFV+EdlJrwEY+oMuzNoAETcPIhhEpxJBJwzOPj3ZNrg3HS+F1GUIkSVo7i21RnoWI/Og+qRlP80YJ7js2HOqAynG+32Qh0mU8wMlAb2GEoBRPRgiv3Uw21Pq7f0zLrnarfaL43qLCHPxqyhRP+2okBBSwF+HHM9ECF2e/vxjpmce2ho/5yh7w6F9uHzhpNHjn8Hqyp8fHwJuLgjMJdB1Lz8NBzLWsbdVEd/HNWTXmB26BLeNuFx7h+ushC4fauGWPxDXZ67R/CMI+ZKTtk=",N=600000;
 const d=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
-async function open(k){const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));let h=new TextDecoder().decode(pt);
+async function xcOpen(k){const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));let h=new TextDecoder().decode(pt);
 if(h.indexOf("<!--xc:")>=0){try{const r=(await (await fetch("/agent-lab/_shared/code.bin",{cache:"no-cache"})).text()).trim().split(".");const b=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:d(r[0])},k,d(r[1]))));h=h.replace("<!--xc:head-->",()=>b.head).replace("<!--xc:body-->",()=>b.body).replace("<!--xc:end-->",()=>b.end);}catch(e){}}
 document.open();document.write(h);document.close();const t=h.split("<title>")[1];if(t)document.title=t.split("<"+"/title>")[0];}
-async function derive(p){const b=await crypto.subtle.importKey("raw",new TextEncoder().encode(p),"PBKDF2",false,["deriveKey"]);return crypto.subtle.deriveKey({name:"PBKDF2",salt:d(S),iterations:N,hash:"SHA-256"},b,{name:"AES-GCM",length:256},true,["decrypt"]);}
-function ask(){const f=document.getElementById("f");f.hidden=false;document.getElementById("p").focus();}
+async function xcDerive(p){const b=await crypto.subtle.importKey("raw",new TextEncoder().encode(p),"PBKDF2",false,["deriveKey"]);return crypto.subtle.deriveKey({name:"PBKDF2",salt:d(S),iterations:N,hash:"SHA-256"},b,{name:"AES-GCM",length:256},true,["decrypt"]);}
+function xcAsk(){const f=document.getElementById("f");f.hidden=false;document.getElementById("p").focus();}
 (async()=>{let s=null;try{s=localStorage.getItem("xk")}catch(e){}
-if(!s)return ask();try{const k=await crypto.subtle.importKey("raw",d(s),"AES-GCM",false,["decrypt"]);await open(k);}catch(e){try{localStorage.removeItem("xk")}catch(_){}ask();}})();
+if(!s)return xcAsk();try{const k=await crypto.subtle.importKey("raw",d(s),"AES-GCM",false,["decrypt"]);await xcOpen(k);}catch(e){try{localStorage.removeItem("xk")}catch(_){}xcAsk();}})();
 document.getElementById("f").onsubmit=async ev=>{ev.preventDefault();const e=document.getElementById("e");e.textContent="";
-try{const k=await derive(document.getElementById("p").value);await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));
+try{const k=await xcDerive(document.getElementById("p").value);await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));
 try{const raw=new Uint8Array(await crypto.subtle.exportKey("raw",k));localStorage.setItem("xk",btoa(String.fromCharCode(...raw)))}catch(_){}
-await open(k);}catch(x){e.textContent="Wrong password.";}};
+await xcOpen(k);}catch(x){e.textContent="Wrong password.";}};
 </script></body></html>

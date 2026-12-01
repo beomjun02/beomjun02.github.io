@@ -14,17 +14,17 @@ button{width:100%;font:inherit;padding:8px;border:0;border-radius:6px;background
 <form id="f" autocomplete="on" hidden><input type="password" id="p" placeholder="Password" autocomplete="current-password" required>
 <button type="submit">Open</button><p id="e"></p></form>
 <script>
-const S="o+elrtPFKjaiP5FUBnniwg==",I="G/HQJIlMhYde9FbG",C="RkC/HTTiuo5NKWM9xg/Z0Hg6pwTzRV/6bqvKxOk+jZevoSrOU7Dx4eSXi4VXLVZZown6Mq84ZAIbHRfG7TRTKHPlHnRcq0Mu91pTlkRI/pwPt6Hi9EUf/s2RqeZg2EbMDk74jJRkHQlT3ukJKMVD0YN18MOnmJ9/5n2zFEhZW0TKOMiTc2OgdqIdVwBXOACvEsr5xrBkNkMuwTxPtkUzp0WOp8S+YoFce5GVp53ZkYXMH+KLxCYeJQCFSLeeV3Ycwsmj6uIEH34wFBt4jbjFIANF1/ezW+uP8+jT+bTFqd5xnYz3m6GzaBdhe0nbj7RdQPU60P9flUh5WeBwEWX4MKPpKrnEeYRhEADCVJ1UiLF0n7+4tpB/qNzaxYZeeKRJ3PzPv4qLSRB00sPZE5mrlbzZVv+OkXjBFRO9NQV3XwknB9s7Mkq/FP6yELTInApPvfOJlcxsM1xwzJLH8p/UM2SJ6TZkSmAJGgNejMeigI7NqHPtKuIT+vg=",N=600000;
+const S="o+elrtPFKjaiP5FUBnniwg==",I="rcUDKlO3YyC/SyTY",C="Nbj+N5T/TVFX+YobSqjjqhDCIQ5CkT7iRipItsyvx6hhfgkMJrzAemqJZFYkh5UuyiQ26rRvXKAZ5qMOfikubSUdEjBcwGkoEZq1uC7t7HQBO6UGwDCeJmr4tysuONkSpkX62emhzLGUXnU03CVUtsCAs7p5cC8NkS+MLaiWNexmTr7f+l6dKAVGNQ/oJJ+A7HNoGB/xsBQAAisag+iVRMGtTKjLpaOgvROOCelr32TUnsP8sTW+vpDqWBd+008slrUQdLIkCPp8wWej1W+o2rEMnfgRkaOmWezwDATJyj1H/5G1SeWTJTPrRJXmg5V452hkhVI76joNSxZqW/6g9qH1989Jhcx/q/VaAe+8foouThe9j0ZVnkLkdspIxS0BUJHGA9ZYKgnQXIdQ9eeEookZD2miKSaJJlgBNVa7Q9w+XxIeAfgZQbAkFkztawgnt8iLUTdOhqBIb9VD20r7ojLJypHFiPkWxTodvY2yK7rWZdwRvz+rKYI=",N=600000;
 const d=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
-async function open(k){const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));let h=new TextDecoder().decode(pt);
+async function xcOpen(k){const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));let h=new TextDecoder().decode(pt);
 if(h.indexOf("<!--xc:")>=0){try{const r=(await (await fetch("/agent-lab/_shared/code.bin",{cache:"no-cache"})).text()).trim().split(".");const b=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:d(r[0])},k,d(r[1]))));h=h.replace("<!--xc:head-->",()=>b.head).replace("<!--xc:body-->",()=>b.body).replace("<!--xc:end-->",()=>b.end);}catch(e){}}
 document.open();document.write(h);document.close();const t=h.split("<title>")[1];if(t)document.title=t.split("<"+"/title>")[0];}
-async function derive(p){const b=await crypto.subtle.importKey("raw",new TextEncoder().encode(p),"PBKDF2",false,["deriveKey"]);return crypto.subtle.deriveKey({name:"PBKDF2",salt:d(S),iterations:N,hash:"SHA-256"},b,{name:"AES-GCM",length:256},true,["decrypt"]);}
-function ask(){const f=document.getElementById("f");f.hidden=false;document.getElementById("p").focus();}
+async function xcDerive(p){const b=await crypto.subtle.importKey("raw",new TextEncoder().encode(p),"PBKDF2",false,["deriveKey"]);return crypto.subtle.deriveKey({name:"PBKDF2",salt:d(S),iterations:N,hash:"SHA-256"},b,{name:"AES-GCM",length:256},true,["decrypt"]);}
+function xcAsk(){const f=document.getElementById("f");f.hidden=false;document.getElementById("p").focus();}
 (async()=>{let s=null;try{s=localStorage.getItem("xk")}catch(e){}
-if(!s)return ask();try{const k=await crypto.subtle.importKey("raw",d(s),"AES-GCM",false,["decrypt"]);await open(k);}catch(e){try{localStorage.removeItem("xk")}catch(_){}ask();}})();
+if(!s)return xcAsk();try{const k=await crypto.subtle.importKey("raw",d(s),"AES-GCM",false,["decrypt"]);await xcOpen(k);}catch(e){try{localStorage.removeItem("xk")}catch(_){}xcAsk();}})();
 document.getElementById("f").onsubmit=async ev=>{ev.preventDefault();const e=document.getElementById("e");e.textContent="";
-try{const k=await derive(document.getElementById("p").value);await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));
+try{const k=await xcDerive(document.getElementById("p").value);await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));
 try{const raw=new Uint8Array(await crypto.subtle.exportKey("raw",k));localStorage.setItem("xk",btoa(String.fromCharCode(...raw)))}catch(_){}
-await open(k);}catch(x){e.textContent="Wrong password.";}};
+await xcOpen(k);}catch(x){e.textContent="Wrong password.";}};
 </script></body></html>

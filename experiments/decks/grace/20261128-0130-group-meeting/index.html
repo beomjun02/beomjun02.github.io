@@ -14,17 +14,17 @@ button{width:100%;font:inherit;padding:8px;border:0;border-radius:6px;background
 <form id="f" autocomplete="on" hidden><input type="password" id="p" placeholder="Password" autocomplete="current-password" required>
 <button type="submit">Open</button><p id="e"></p></form>
 <script>
-const S="o+elrtPFKjaiP5FUBnniwg==",I="iJ3QsEInarQTOLNp",C="NsxWUY0t0OWexDXjGgkWH7aoyo0ak3OgeQQD+tyv4IpZt1ZAnXiDzutpwzRtwPg/Td3Ldzi57Tr13DipIZwxo+Eq2o9TPlQzSToJPiT+WWrV3tqfwVh8BmLACKN/lXBYJGg70JhUuxEA6psBONphFM2ppAbpY+cCmw6bWNtB6wJowO09P0tfcLkBbrD6K2T9DuefLEGfR1SlOENnyP9x4WM/Ac8SblC9DNpP4ez8iqNP8NcT59Crv5kMSu/9mmp5ddYYSCZ1rX2J7D99F/PNH2ZHoLznIYYXoQ7O5Iv/FfqtCw5zjewLg7H744E+FtEmVYVGFtUsvSfNRioFyTPENheVB9HQcyjWC5ZVfGhjolpzU3mWC1uVyYA1We3BeTRv+N4hdVsgNIw4wszOEhuFrcXel+mJApCggiETbCgE5iDtgIFW37QMFBn+Qq7z/zf/JDSCG7kEODIY2rl58wthehVYo5tKoztn7ioSMZtRNklTi1k6BcA=",N=600000;
+const S="o+elrtPFKjaiP5FUBnniwg==",I="tOHhWGTUz6A0Bcog",C="nyBV5K3ctAHx8VSe9eJcKFkq47PiQc/UsCVwUFR9C8SvgcCn55V9YY0bsNy6nliWopNtmOjocNyBWGhih9SdwIzv2cqIRs/vA/laZROi0EKXCg+cYvZDtA/WidRI2HLxMNbPBgfp+i/7Qhe+wnQ0DotdeutYI1rodeQS+DxO+v3c2G8Ol5KJS1BBmXFxRL8dEYwYzdaEArk0G+Bq3VXQrMtBkJfcV3cgYYcePiS3/ER+v/JCQ6HUC0HMTKoCjy4DKGfoiCtJtsv60mVWc8yNw7Z/svcISBG2TJOZZMcoRmif5YjKtYbgKvyZIe2imrgkrkh1PtZI56ciB7+5NZE6pYPfP+P0r0toA3qaoElL2JVZu1dnWKiYDx32dAq+EYoi9tavU1eo1WqT0TX32GKCtXBZpDLjz1JLwXNwUbjQLQIxxwyBH5sjvqNeJ740bGbdbmTknHV3oPFtUPNDzjUO2tOJdUFWiJzpyzuvXbTOs+IxhEkebNY=",N=600000;
 const d=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
-async function open(k){const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));let h=new TextDecoder().decode(pt);
+async function xcOpen(k){const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));let h=new TextDecoder().decode(pt);
 if(h.indexOf("<!--xc:")>=0){try{const r=(await (await fetch("/agent-lab/_shared/code.bin",{cache:"no-cache"})).text()).trim().split(".");const b=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:d(r[0])},k,d(r[1]))));h=h.replace("<!--xc:head-->",()=>b.head).replace("<!--xc:body-->",()=>b.body).replace("<!--xc:end-->",()=>b.end);}catch(e){}}
 document.open();document.write(h);document.close();const t=h.split("<title>")[1];if(t)document.title=t.split("<"+"/title>")[0];}
-async function derive(p){const b=await crypto.subtle.importKey("raw",new TextEncoder().encode(p),"PBKDF2",false,["deriveKey"]);return crypto.subtle.deriveKey({name:"PBKDF2",salt:d(S),iterations:N,hash:"SHA-256"},b,{name:"AES-GCM",length:256},true,["decrypt"]);}
-function ask(){const f=document.getElementById("f");f.hidden=false;document.getElementById("p").focus();}
+async function xcDerive(p){const b=await crypto.subtle.importKey("raw",new TextEncoder().encode(p),"PBKDF2",false,["deriveKey"]);return crypto.subtle.deriveKey({name:"PBKDF2",salt:d(S),iterations:N,hash:"SHA-256"},b,{name:"AES-GCM",length:256},true,["decrypt"]);}
+function xcAsk(){const f=document.getElementById("f");f.hidden=false;document.getElementById("p").focus();}
 (async()=>{let s=null;try{s=localStorage.getItem("xk")}catch(e){}
-if(!s)return ask();try{const k=await crypto.subtle.importKey("raw",d(s),"AES-GCM",false,["decrypt"]);await open(k);}catch(e){try{localStorage.removeItem("xk")}catch(_){}ask();}})();
+if(!s)return xcAsk();try{const k=await crypto.subtle.importKey("raw",d(s),"AES-GCM",false,["decrypt"]);await xcOpen(k);}catch(e){try{localStorage.removeItem("xk")}catch(_){}xcAsk();}})();
 document.getElementById("f").onsubmit=async ev=>{ev.preventDefault();const e=document.getElementById("e");e.textContent="";
-try{const k=await derive(document.getElementById("p").value);await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));
+try{const k=await xcDerive(document.getElementById("p").value);await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));
 try{const raw=new Uint8Array(await crypto.subtle.exportKey("raw",k));localStorage.setItem("xk",btoa(String.fromCharCode(...raw)))}catch(_){}
-await open(k);}catch(x){e.textContent="Wrong password.";}};
+await xcOpen(k);}catch(x){e.textContent="Wrong password.";}};
 </script></body></html>

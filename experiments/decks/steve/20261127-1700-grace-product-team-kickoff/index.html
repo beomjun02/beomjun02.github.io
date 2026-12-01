@@ -14,17 +14,17 @@ button{width:100%;font:inherit;padding:8px;border:0;border-radius:6px;background
 <form id="f" autocomplete="on" hidden><input type="password" id="p" placeholder="Password" autocomplete="current-password" required>
 <button type="submit">Open</button><p id="e"></p></form>
 <script>
-const S="o+elrtPFKjaiP5FUBnniwg==",I="Kpu4gWO/30RwA552",C="w9sV0nH6YYf9MzmV2HJOvqBFP4xSfpS01q9tRnpbwT5vlFXbt/emsMnh8OceDwIYRsc+j4TMrCv+UHuJxZWzOx9bETEwh3Z9nBmy+qdV0Acmk8Lz3LYYe9r9ML5J5g0ZG86YVQ0sH084qzs71I7FfPCfJkuPCDUowvS+67bBqRmVbbhJ+RYrzBWl0xdcAg/uRA3XIpLXjQqH/9zXiRbxrEON8Y/+MBD/J0uDGmnkY+9C5/qUZ4wXmCWaPGVetQ7AGPWQlX72fqZyJbrnxr0qW6hveeIkuRH21dM+8vYkSUtiTVOMSNnH+AdNvJPDgIGMCdsGDq3VwJNCEQFHZg+1rHZgRL68Xebu/K7DBDrjLzEIkd+V0iZ5oNJZ7D/yLhbui18f2qkRehzMxTL0WO4h0k1PIzXykl+OLDs2McZKWeBQdsXiWWr8Gqlh1a7A7fEeYIsXAkm1l8J/M2zTFL0VsdXSrHtVz8k11YC6sIs1JpvGRtaQLc7GIIRmHOiFtmdjBr+ddRd7yFwSoXbMuC8UyHCPz/WtSUzjrr7WZF8=",N=600000;
+const S="o+elrtPFKjaiP5FUBnniwg==",I="S75k4wDktCP8rwyL",C="8ew2wA4GBY9ZNBU/sXaqo78QHJeeaqqcBAPDFvX8Ay5pyq4/mWVhx2nJz1n+6b6S3ad6TtEjUJFn+JM3wgMn6skbm0w/SnliUxi48WNL2Zm4ketI/ZIl9yt6zlqk97969vaaJkr4qiAHsWTOwYYd9LxXtyjqyFBhybfCgIUoS3uQK7qcjlQKQgZAnVRw8enVJPcj5xi5mXngibltoHmSr7pZwSCloixPY/bLSfabIhfTQTQjoIbDrbYckuX+WD1s9k3PqMRGXmOnE8PMNzUnLOkuU3A45MN8CsKRjOO9FF5y8viO+Ubl/yyniFssWu9sH1unAhUlp2UFEMmbkY3Ar2ALKDlEyV42yRzhQMWQo1CJiT5aN8DQyWVR0F+vGXOZsUdZ3/HEMdbp+orR4fnIc3VRz6oorqXHk5yAmBy0C9MS+xt1b9oItj2VtP4Y8/3IXgrxM5OPRQ4BySYWCybnAmIMBSdJk/ex2a+x6H/HfEIK3RKUpF956zlM6iQudMdGNW6QWbpjQydDCyNsTPSpwaYMrXzYcHNlEAs34YI=",N=600000;
 const d=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
-async function open(k){const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));let h=new TextDecoder().decode(pt);
+async function xcOpen(k){const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));let h=new TextDecoder().decode(pt);
 if(h.indexOf("<!--xc:")>=0){try{const r=(await (await fetch("/agent-lab/_shared/code.bin",{cache:"no-cache"})).text()).trim().split(".");const b=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:d(r[0])},k,d(r[1]))));h=h.replace("<!--xc:head-->",()=>b.head).replace("<!--xc:body-->",()=>b.body).replace("<!--xc:end-->",()=>b.end);}catch(e){}}
 document.open();document.write(h);document.close();const t=h.split("<title>")[1];if(t)document.title=t.split("<"+"/title>")[0];}
-async function derive(p){const b=await crypto.subtle.importKey("raw",new TextEncoder().encode(p),"PBKDF2",false,["deriveKey"]);return crypto.subtle.deriveKey({name:"PBKDF2",salt:d(S),iterations:N,hash:"SHA-256"},b,{name:"AES-GCM",length:256},true,["decrypt"]);}
-function ask(){const f=document.getElementById("f");f.hidden=false;document.getElementById("p").focus();}
+async function xcDerive(p){const b=await crypto.subtle.importKey("raw",new TextEncoder().encode(p),"PBKDF2",false,["deriveKey"]);return crypto.subtle.deriveKey({name:"PBKDF2",salt:d(S),iterations:N,hash:"SHA-256"},b,{name:"AES-GCM",length:256},true,["decrypt"]);}
+function xcAsk(){const f=document.getElementById("f");f.hidden=false;document.getElementById("p").focus();}
 (async()=>{let s=null;try{s=localStorage.getItem("xk")}catch(e){}
-if(!s)return ask();try{const k=await crypto.subtle.importKey("raw",d(s),"AES-GCM",false,["decrypt"]);await open(k);}catch(e){try{localStorage.removeItem("xk")}catch(_){}ask();}})();
+if(!s)return xcAsk();try{const k=await crypto.subtle.importKey("raw",d(s),"AES-GCM",false,["decrypt"]);await xcOpen(k);}catch(e){try{localStorage.removeItem("xk")}catch(_){}xcAsk();}})();
 document.getElementById("f").onsubmit=async ev=>{ev.preventDefault();const e=document.getElementById("e");e.textContent="";
-try{const k=await derive(document.getElementById("p").value);await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));
+try{const k=await xcDerive(document.getElementById("p").value);await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));
 try{const raw=new Uint8Array(await crypto.subtle.exportKey("raw",k));localStorage.setItem("xk",btoa(String.fromCharCode(...raw)))}catch(_){}
-await open(k);}catch(x){e.textContent="Wrong password.";}};
+await xcOpen(k);}catch(x){e.textContent="Wrong password.";}};
 </script></body></html>

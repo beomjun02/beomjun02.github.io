@@ -14,17 +14,17 @@ button{width:100%;font:inherit;padding:8px;border:0;border-radius:6px;background
 <form id="f" autocomplete="on" hidden><input type="password" id="p" placeholder="Password" autocomplete="current-password" required>
 <button type="submit">Open</button><p id="e"></p></form>
 <script>
-const S="o+elrtPFKjaiP5FUBnniwg==",I="iqVhAY0ltg+58RUd",C="bRC5E3kuWMq9QmLI17gDuBsLFVC4DQcl3iQ4Tw9U4aKsVjtXWlRZOb5gJOcLJHRjCM+PaRty/+RDN8Wy2hOfBx8Jjc6tuG0BI35degEYu/SzhBNlyuB1s1OVbzyZnWTVxjiVM3k0HxJbG7Bq5Dms7W+BETJg3Rtl77nFfTZDAvEm3jcb3MlZK1TQEHEBRJXIETVBxI0b5c6fA8BxpoLIwSj1j7cXhTL+IN9TvRaKVQjO6nbDhxa8jKY4e32vlW9RdyitwFaKfZ+ff1PvdZFl6pSjek5E1JazNc+pVmes6HL/LgjgpRWZYG1ip12S6NsuKDohEhZFUDe1HZaEcAuHNB5l4WDzo5q0CWa3p6BmbtqaWOSe7nRRBof2QZvUWm8JEMDemSTX+Phc2eJCLnbPmjI5NoFhfbuGkCU9Ibvtn6KMGQgL3wQsfVpfNf+kr9UBOX7Uf4CcpDIoLw5HwFJNP3pncqx/p0EccQ973bE=",N=600000;
+const S="o+elrtPFKjaiP5FUBnniwg==",I="NiAiJc4k+Y+O7CO2",C="5MvEKFvM7lGBZUgo7F6Ar7zRuHEVI5jP+fTZZxITL8lzS1dcsbsm7/jIK6j4pinCUkhcUKq/ynl9PIJoqx2gMFRGir6OFNULmWwFEg0L41fQkZA2cE1dbYGCOT3w0fX+LmRyx6zvNnZLZ1gJtny9/MUJifXeZG4zANSwUqx7OiHat1TZdCwKXpnEN2FcJ+6kfoPcW4Xz3paNCsC2xLKoeFljdE0o6vbItIgUtwZiNTEcFhZlyeI8VjlA9Srjgf/coPRAOGnf772UwqNAEVRjtBc66g/jbFW5WSe0NaHA8bt5DFZhj4YBPQd5LDnPWxZRqNzfft8Ts7x7mWfRwY/tKoqPjd680PUS1N6FL45tnTOC3PictoGKTCgcmaRBsIrVe+Me5uj3V5YLaZ49rx5MjoCBsZYjrGC2IirThex/vIUbDoS38VpapQ3NiF7Hucwd86RPFFfFFE/Ugwf/XczCg4YkUlRYWSdbH7l/G7s=",N=600000;
 const d=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
-async function open(k){const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));let h=new TextDecoder().decode(pt);
+async function xcOpen(k){const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));let h=new TextDecoder().decode(pt);
 if(h.indexOf("<!--xc:")>=0){try{const r=(await (await fetch("/agent-lab/_shared/code.bin",{cache:"no-cache"})).text()).trim().split(".");const b=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:d(r[0])},k,d(r[1]))));h=h.replace("<!--xc:head-->",()=>b.head).replace("<!--xc:body-->",()=>b.body).replace("<!--xc:end-->",()=>b.end);}catch(e){}}
 document.open();document.write(h);document.close();const t=h.split("<title>")[1];if(t)document.title=t.split("<"+"/title>")[0];}
-async function derive(p){const b=await crypto.subtle.importKey("raw",new TextEncoder().encode(p),"PBKDF2",false,["deriveKey"]);return crypto.subtle.deriveKey({name:"PBKDF2",salt:d(S),iterations:N,hash:"SHA-256"},b,{name:"AES-GCM",length:256},true,["decrypt"]);}
-function ask(){const f=document.getElementById("f");f.hidden=false;document.getElementById("p").focus();}
+async function xcDerive(p){const b=await crypto.subtle.importKey("raw",new TextEncoder().encode(p),"PBKDF2",false,["deriveKey"]);return crypto.subtle.deriveKey({name:"PBKDF2",salt:d(S),iterations:N,hash:"SHA-256"},b,{name:"AES-GCM",length:256},true,["decrypt"]);}
+function xcAsk(){const f=document.getElementById("f");f.hidden=false;document.getElementById("p").focus();}
 (async()=>{let s=null;try{s=localStorage.getItem("xk")}catch(e){}
-if(!s)return ask();try{const k=await crypto.subtle.importKey("raw",d(s),"AES-GCM",false,["decrypt"]);await open(k);}catch(e){try{localStorage.removeItem("xk")}catch(_){}ask();}})();
+if(!s)return xcAsk();try{const k=await crypto.subtle.importKey("raw",d(s),"AES-GCM",false,["decrypt"]);await xcOpen(k);}catch(e){try{localStorage.removeItem("xk")}catch(_){}xcAsk();}})();
 document.getElementById("f").onsubmit=async ev=>{ev.preventDefault();const e=document.getElementById("e");e.textContent="";
-try{const k=await derive(document.getElementById("p").value);await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));
+try{const k=await xcDerive(document.getElementById("p").value);await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));
 try{const raw=new Uint8Array(await crypto.subtle.exportKey("raw",k));localStorage.setItem("xk",btoa(String.fromCharCode(...raw)))}catch(_){}
-await open(k);}catch(x){e.textContent="Wrong password.";}};
+await xcOpen(k);}catch(x){e.textContent="Wrong password.";}};
 </script></body></html>
