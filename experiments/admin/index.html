@@ -14,7 +14,7 @@ button{width:100%;font:inherit;padding:8px;border:0;border-radius:6px;background
 <form id="f" autocomplete="on" hidden><input type="password" id="p" placeholder="Password" autocomplete="current-password" required>
 <button type="submit">Open</button><p id="e"></p></form>
 <script>
-const S="o+elrtPFKjaiP5FUBnniwg==",I="R6jzgzMEOtlkJ1+D",C="a8ISvuuSbYOwSuzwd5CQM9P22Ple68qqrHSp9ihBKGtzKE2DERcvSE8dweJ70QvW300sPnWUsSFuA24CeTir3aDi+5v1oak/qXCBe7FuOOm51N+F8o7ZK9HxHWDaPv5cpRtn5q4iFkfD1DKlFFDNWwZtkonif+Oek7kSiGhIM4yIL5WHFQzfr2i9r6CXcDo/38JfG0Q+BBhy0gnZ3NqL6+vG1kAni5McWTuubyiELH4gk9oxqHF2RKyeXukl88xZ3N5g31L7wl/ykshxLtPEhbzobLR1ThmYPXowKJdC5f/+92aDOywH/EYdaMHYd8eXfyLyk7qT/wg3rPL8Rf22y5vXAsmnI8YApi+vcZiYrh0=",N=600000;
+const S="o+elrtPFKjaiP5FUBnniwg==",I="iYQS7PT9B4zgKgIs",C="KY5PLj3cNRUDcrc0yMMZr1BL3pNkommbT876NLB3netd/ePhYJ+fvUDMjBMkMGl1s+bWX7GlZ5lQqymUUhiGgp3PvuVknwCOeJA5v3qABjUVn1Zf0KEpSUWT3YEW1J1n2hYioi65aYMSMBwog2E8ZjbE49Juo8h0955B3Wg3QgtzNoWW+rHlPUc19agFXdkNKP5KNe/MBmX2NHi2Wq5AUM8b6TT1EgfwW7MMWJ8mADzKNJia4kJhNC7JkLrcpVxwr8kydiH2cAvs8RYQYzzvKmeBLDxtqtTiAzpOOtbJXhDXT12bcTO61bQ82dsrl4sPUGvMKwHgCHwScqKi6ypgs8LsW+iVqNubgCSwZy0FtiA=",N=600000;
 const d=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 async function xcOpen(k){const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));let h=new TextDecoder().decode(pt);
 if(h.indexOf("<!--xc:")>=0){try{const r=(await (await fetch("/agent-lab/_shared/code.bin",{cache:"no-cache"})).text()).trim().split(".");const b=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:d(r[0])},k,d(r[1]))));h=h.replace("<!--xc:head-->",()=>b.head).replace("<!--xc:body-->",()=>b.body).replace("<!--xc:end-->",()=>b.end);}catch(e){}}
